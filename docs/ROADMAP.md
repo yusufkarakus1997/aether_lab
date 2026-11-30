@@ -10,8 +10,8 @@ mühendislik, matematik ve bilimsel araştırma yeteneklerini geliştirmek.
 | Sürüm | Ad | Durum | Kanıt |
 |---|---|---|---|
 | V0.1 | Origin of Life | ✅ tamamlandı | `git tag v0.1`, [V0.1_RAPOR.md](V0.1_RAPOR.md) |
-| V0.2 | The First Brain | ✅ tamamlandı (commit bekliyor) | [V0.2_RAPOR.md](V0.2_RAPOR.md), 130 test |
-| V0.3 | Genesis | ⏸ başlamadı; kullanıcı onayı bekleniyor | — |
+| V0.2 | The First Brain | ✅ tamamlandı | `git tag v0.2`, [V0.2_RAPOR.md](V0.2_RAPOR.md), 130 test |
+| V0.3 | Genesis | ✅ tamamlandı | `git tag v0.3`, [V0.3_RAPOR.md](V0.3_RAPOR.md), 173 test |
 | V0.4 | Civilization | ⏸ | — |
 | V0.5 | Morphogenesis | ⏸ | — |
 | V0.6 | Embodiment | ⏸ | — |

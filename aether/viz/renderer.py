@@ -33,6 +33,7 @@ from aether.sensors import Perception
 from aether.stats import kaplan_meier, median_survival
 from aether.viz import theme
 from aether.viz.charts import LineChart, step_points
+from aether.viz.evolution import EvolutionInspector, EvolutionPanel, heat_overlay, lineage_color
 from aether.viz.inspector import BrainInspector, card
 from aether.world import World
 
@@ -70,6 +71,11 @@ class UIState:
     selected: int | None = None
     message: str = ""
     mouse: tuple[int, int] | None = None  # tuval koordinatında fare (tooltip için)
+    # V0.3 ekosistem modu
+    inspector_mode: str = "brain"  # "brain" | "evo"  (G tuşu)
+    lineage_colors: bool = True  # canlı rengi: soy (L tuşu) ya da enerji
+    show_heat: bool = False  # besin yoğunluğu ısı haritası (F tuşu)
+    selected_id: int | None = None  # seçili BİREY kimliği (ölse de kayıtta kalır)
 
 
 class Renderer:
@@ -93,6 +99,9 @@ class Renderer:
         self.chart_surv = LineChart(pygame.Rect(x, 468, w, 130), "Hayatta kalma S(t) · Kaplan–Meier")
         self.ledger_box = pygame.Rect(x, 604, w, 138)
         self.inspector = BrainInspector(self.INSPECTOR, self.font, self.font_bold, self.font_small)
+        self.evo_panel = EvolutionPanel(self.PANEL, self.font, self.font_bold, self.font_small)
+        self.evo_inspector = EvolutionInspector(self.INSPECTOR, self.font, self.font_bold, self.font_small)
+        self._heat = (None, None)  # (besin alanı kimliği, yüzey)
 
     # ------------------------------------------------------------ dönüşümler
     def set_world(self, cfg: SimConfig) -> None:
@@ -116,16 +125,24 @@ class Renderer:
 
     # ------------------------------------------------------------------ çizim
     def draw(self, world: World, ui: UIState, perception: Perception) -> None:
+        evo = hasattr(world, "registry")
         self.screen.fill(theme.BG)
         self._draw_world(world, ui, perception)
         self._draw_top_bar(world, ui)
-        self._draw_panel(world)
-        self.inspector.draw(self.screen, world, ui, perception)
-        self._draw_bottom_bar()
+        if evo:
+            self.evo_panel.draw(self.screen, world)
+        else:
+            self._draw_panel(world)
+        if evo and ui.inspector_mode == "evo":
+            self.evo_inspector.draw(self.screen, world, ui)
+        else:
+            self.inspector.draw(self.screen, world, ui, perception)
+        self._draw_bottom_bar(evo)
         if world.extinct:
-            self._draw_center_box(
-                ["TÜM CANLILAR ÖLDÜ", "", f"t = {world.time:.1f} s", "R: yeniden başlat · N: yeni seed · B: beyin"]
-            )
+            lines = ["TÜM CANLILAR ÖLDÜ", "", f"t = {world.time:.1f} s"]
+            lines += (["Popülasyon yok oldu: geçerli bir deney sonucu (yeni canlı eklenmez).", "R: yeniden · N: yeni seed"]
+                      if evo else ["R: yeniden başlat · N: yeni seed · B: beyin"])
+            self._draw_center_box(lines)
         elif ui.show_help:
             self._draw_center_box(HELP_LINES, align_left=True)
 
@@ -160,6 +177,12 @@ class Renderer:
                     pygame.draw.line(scr, theme.ACCENT, self.to_screen(*pop.pos[i]), self.to_screen(*pop.pos[k]), 1)
                     pygame.draw.circle(scr, theme.ACCENT, self.to_screen(*pop.pos[k]), max(3, round(pop.radius * s)) + 3, 1)
 
+        if ui.show_heat and hasattr(world.food, "density_grid"):
+            key = id(world.food)
+            if self._heat[0] != key:
+                self._heat = (key, heat_overlay(self.world_rect.size, world.food.density_grid(50, 35)))
+            scr.blit(self._heat[1], self.world_rect.topleft)
+
         fr = max(2, round(cfg.food_radius * s))
         for x, y in world.food.pos:
             pygame.draw.circle(scr, theme.FOOD, self.to_screen(x, y), fr)
@@ -174,7 +197,10 @@ class Renderer:
                 if now - pop.death_time[i] < CORPSE_SECONDS:
                     pygame.draw.circle(scr, theme.TEXT_DIM, c, r, 1)
                 continue
-            col = theme.energy_color(pop.energy[i] / cfg.energy_max)
+            if ui.lineage_colors and hasattr(world, "registry") and world.slot_id[i] >= 0:
+                col = lineage_color(world.registry.root[world.slot_id[i]])
+            else:
+                col = theme.energy_color(pop.energy[i] / cfg.energy_max)
             pygame.draw.circle(scr, col, c, r)
             h = pop.heading[i]
             tip = self.to_screen(pop.pos[i, 0] + 1.7 * pop.radius * math.cos(h), pop.pos[i, 1] + 1.7 * pop.radius * math.sin(h))
@@ -191,9 +217,11 @@ class Renderer:
 
     def _draw_top_bar(self, world: World, ui: UIState) -> None:
         scr = self.screen
-        scr.blit(self.font_title.render(f"AETHER v{__version__} · The First Brain", True, theme.TEXT), (12, 11))
+        name = "Genesis" if hasattr(world, "registry") else "The First Brain"
+        scr.blit(self.font_title.render(f"AETHER v{__version__} · {name}", True, theme.TEXT), (12, 11))
         state, col = ("DURAKLATILDI", theme.WARN) if ui.paused else ("ÇALIŞIYOR", theme.ACCENT)
-        text = f"beyin {world.brain.label}   seed {world.cfg.seed}   t = {world.time:.1f} s   adım {world.step_count}   hız {ui.speed:g}×"
+        label = f"ekosistem {getattr(world, 'condition_name', '')}" if hasattr(world, "registry") else f"beyin {world.brain.label}"
+        text = f"{label}   seed {world.cfg.seed}   t = {world.time:.1f} s   adım {world.step_count}   hız {ui.speed:g}×"
         img = self.font.render(text, True, theme.TEXT_DIM)
         scr.blit(img, (self.VIEW.right - img.get_width() - 140, 14))
         st = self.font_bold.render(state, True, col)
@@ -202,9 +230,13 @@ class Renderer:
             m = self.font.render(ui.message, True, theme.ACCENT)
             scr.blit(m, (self.PANEL.x, 14))
 
-    def _draw_bottom_bar(self) -> None:
-        text = ("SPACE duraklat   ↑↓ hız   → tek adım   R yeniden   N yeni seed   B beyin   "
-                "tık/TAB canlı seç   V görüş   S kaydet   H yardım   Q çıkış")
+    def _draw_bottom_bar(self, evo: bool = False) -> None:
+        if evo:
+            text = ("SPACE duraklat  ↑↓ hız  R/N yeniden/yeni seed  tık/TAB seç  G inceleyici  L soy rengi  "
+                    "F ısı haritası  1-8 parametre  V görüş  S kaydet  Q çıkış")
+        else:
+            text = ("SPACE duraklat   ↑↓ hız   → tek adım   R yeniden   N yeni seed   B beyin   "
+                    "tık/TAB canlı seç   V görüş   S kaydet   H yardım   Q çıkış")
         self.screen.blit(self.font.render(text, True, theme.TEXT_DIM), (12, self.VIEW.bottom + 14))
 
     def _draw_panel(self, world: World) -> None:

@@ -32,11 +32,13 @@ import pygame  # noqa: E402
 
 from aether.brain import DEFAULT_MODEL, BrainSpec  # noqa: E402
 from aether.config import SimConfig  # noqa: E402
+from aether.ecosystem import EvoWorld, save_checkpoint  # noqa: E402
 from aether.sensors import sense  # noqa: E402
 from aether.viz.renderer import Renderer, UIState  # noqa: E402
 from aether.world import World  # noqa: E402
 
 SPEEDS = (0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0, 64.0)
+INTERVENTION_KEYS = (pygame.K_1, pygame.K_2, pygame.K_3, pygame.K_4, pygame.K_5, pygame.K_6, pygame.K_7, pygame.K_8)
 RUNS_DIR = Path(__file__).resolve().parents[1] / "runs"
 MESSAGE_FRAMES = 180
 
@@ -52,14 +54,15 @@ def _window_scale(w: int, h: int) -> float:
 
 
 class App:
-    def __init__(self, cfg: SimConfig, spec: BrainSpec | None = None, fps: int = 60):
+    def __init__(self, cfg: SimConfig, spec: BrainSpec | None = None, fps: int = 60, evo=None):
         pygame.display.init()
         pygame.font.init()
         W, H = Renderer.WIN_W, Renderer.WIN_H
         self.view_scale = _window_scale(W, H)
         self.window = pygame.display.set_mode((round(W * self.view_scale), round(H * self.view_scale)))
         self.screen = pygame.Surface((W, H)) if self.view_scale < 1.0 else self.window  # çizim tuvali
-        pygame.display.set_caption("AETHER v0.2 — The First Brain")
+        self.evo_condition = evo  # V0.3: EvoCondition verilirse ekosistem modu
+        pygame.display.set_caption("AETHER v0.3 — Genesis" if evo else "AETHER v0.2 — The First Brain")
         self.clock = pygame.time.Clock()
         self.fps = fps
         self.base_cfg = cfg
@@ -81,10 +84,20 @@ class App:
     def spec(self) -> BrainSpec:
         return self.specs[self.spec_idx]
 
+    @property
+    def evo(self) -> bool:
+        return self.evo_condition is not None
+
     def restart(self, seed: int) -> None:
-        self.world = World(replace(self.base_cfg, seed=seed), brain=self.spec.factory())
+        if self.evo:
+            c = self.evo_condition
+            self.world = EvoWorld(c.sim_config(seed), c.eco, c.founders)
+            self.world.condition_name = c.name
+        else:
+            self.world = World(replace(self.base_cfg, seed=seed), brain=self.spec.factory())
         self.step_acc = 0.0
         self.ui.selected = None
+        self.ui.selected_id = None
         self.ui.paused = False
 
     @property
@@ -105,6 +118,17 @@ class App:
             self.world.step()
             if self.world.extinct:
                 break
+        self._sync_selection()
+
+    def _sync_selection(self) -> None:
+        """Ekosistemde slotlar yeniden kullanılır: seçimi kalıcı birey kimliğinden yeniden bul."""
+        if self.evo and self.ui.selected_id is not None:
+            slot = self.world.registry.slot[self.ui.selected_id]
+            self.ui.selected = slot if slot >= 0 else None
+
+    def select_id(self, ident: int) -> None:
+        self.ui.selected_id = int(ident)
+        self._sync_selection()
 
     def save(self) -> Path:
         """İstatistik CSV'si + ekran görüntüsü + parametreler (tekrar üretilebilirlik)."""
@@ -114,7 +138,13 @@ class App:
         w.stats.to_csv(out / "stats.csv", full=True)
         pygame.image.save(self.screen, str(out / "screenshot.png"))
         info = {**asdict(w.cfg), "brain": asdict(self.spec), "ledger": w.ledger.totals()}
-        (out / "config.json").write_text(json.dumps(info, indent=2, ensure_ascii=False))
+        if self.evo:
+            info["ecosystem"] = w.describe()
+            save_checkpoint(w, out / "checkpoint.pkl")
+            with (out / "events.jsonl").open("w") as f:
+                for e in w.events.events:
+                    f.write(json.dumps(e, ensure_ascii=False, default=float) + "\n")
+        (out / "config.json").write_text(json.dumps(info, indent=2, ensure_ascii=False, default=float))
         return out
 
     # ---------------------------------------------------------------- girdi
@@ -125,7 +155,12 @@ class App:
         if ev.type == pygame.MOUSEMOTION:
             self.ui.mouse = self._to_canvas(ev.pos)
         if ev.type == pygame.MOUSEBUTTONDOWN and ev.button == 1:
-            self.select_at(*self._to_canvas(ev.pos))
+            pos = self._to_canvas(ev.pos)
+            ident = self.renderer.evo_inspector.hit(pos) if self.evo and self.ui.inspector_mode == "evo" else None
+            if ident is not None:
+                self.select_id(ident)
+            else:
+                self.select_at(*pos)
         if ev.type != pygame.KEYDOWN:
             return True
 
@@ -149,6 +184,16 @@ class App:
         elif k == pygame.K_n:
             self.restart(self.world.cfg.seed + 1)
             self.notify(f"Yeni deney: seed {self.world.cfg.seed}")
+        elif self.evo and k in INTERVENTION_KEYS:
+            self._intervene_key(k)
+        elif k == pygame.K_g and self.evo:
+            self.ui.inspector_mode = "evo" if self.ui.inspector_mode == "brain" else "brain"
+        elif k == pygame.K_l and self.evo:
+            self.ui.lineage_colors = not self.ui.lineage_colors
+        elif k == pygame.K_f:
+            self.ui.show_heat = not self.ui.show_heat
+        elif k == pygame.K_b and self.evo:
+            self.notify("Ekosistem modunda her canlının beyni kendi genomundan gelir")
         elif k == pygame.K_b:
             self.spec_idx = (self.spec_idx + 1) % len(self.specs)
             self.restart(self.world.cfg.seed)
@@ -177,6 +222,8 @@ class App:
         i = int(d2.argmin()) if pop.n else -1
         hit = i >= 0 and d2[i] <= (3 * pop.radius) ** 2
         self.ui.selected = i if hit else None
+        if self.evo:
+            self.ui.selected_id = int(self.world.slot_id[i]) if hit else None
 
     def select_next(self) -> None:
         alive = [int(i) for i in self.world.population.alive.nonzero()[0]]
@@ -186,6 +233,28 @@ class App:
         cur = self.ui.selected if self.ui.selected is not None else -1
         later = [i for i in alive if i > cur]
         self.ui.selected = later[0] if later else alive[0]
+        if self.evo:
+            self.ui.selected_id = int(self.world.slot_id[self.ui.selected])
+
+    def _intervene_key(self, k) -> None:
+        """1–8: parametre müdahalesi. Her değişiklik olay günlüğüne zaman damgasıyla yazılır."""
+        w = self.world
+        eco, cfg = w.eco, w.cfg
+        param, value = {
+            pygame.K_1: ("mutation_prob", max(0.0, round(eco.mutation_prob - 0.02, 4))),
+            pygame.K_2: ("mutation_prob", min(1.0, round(eco.mutation_prob + 0.02, 4))),
+            pygame.K_3: ("mutation_sigma", max(0.0, round(eco.mutation_sigma - 0.01, 4))),
+            pygame.K_4: ("mutation_sigma", round(eco.mutation_sigma + 0.01, 4)),
+            pygame.K_5: ("food_spawn_rate", round(cfg.food_spawn_rate / 1.25, 4)),
+            pygame.K_6: ("food_spawn_rate", round(cfg.food_spawn_rate * 1.25, 4)),
+            pygame.K_7: ("repro_energy", eco.repro_energy - 5.0),
+            pygame.K_8: ("repro_energy", min(cfg.energy_max, eco.repro_energy + 5.0)),
+        }[k]
+        try:
+            w.intervene(source="ui", **{param: value})
+            self.notify(f"Müdahale: {param} = {value:g} (olay günlüğüne yazıldı)")
+        except ValueError as e:
+            self.notify(f"Reddedildi: {e}")
 
     # ------------------------------------------------------------- döngü
     def render(self) -> None:
@@ -216,5 +285,5 @@ class App:
         pygame.quit()
 
 
-def run_app(cfg: SimConfig, spec: BrainSpec | None = None) -> None:
-    App(cfg, spec).run()
+def run_app(cfg: SimConfig, spec: BrainSpec | None = None, evo=None) -> None:
+    App(cfg, spec, evo=evo).run()

@@ -1,0 +1,5 @@
+[evolve] 2 koşul × 15 seed = 30 koşu, 7200 s/koşu
+[evolve] bitti: 1234 s
+K-60-bol   yok oluş 0.00  son pop   60.0  israf ilk/son   2.3/  2.5%  ΔRI -0.001  çeşitlilik 0.176  max nesil 2.7
+C-yuksek   yok oluş 0.00  son pop   68.5  israf ilk/son   0.3/  1.0%  ΔRI -0.163  çeşitlilik 0.699  max nesil 42.3
+[evolve] çıktılar → results/v0.3/capacity_binding

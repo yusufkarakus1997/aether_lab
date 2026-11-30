@@ -1,0 +1,103 @@
+{
+ "step_time_ms": {
+  "V0.2 World neural N=30": 0.4682858806675843,
+  "EvoWorld N=30 (\u00fcreme yok)": 0.5189170759986155,
+  "EvoWorld N=60 (\u00fcreme yok)": 1.033479106001323,
+  "EvoWorld N=120 (\u00fcreme yok)": 3.733860439999262,
+  "EvoWorld N=240 (\u00fcreme yok)": 13.099183424002453
+ },
+ "memory": [
+  {
+   "sim_s": 600.0,
+   "wall_s": 25.344046926002193,
+   "mem_mb": 2.442567,
+   "individuals": 89,
+   "pop": 46
+  },
+  {
+   "sim_s": 1200.0,
+   "wall_s": 51.711072256999614,
+   "mem_mb": 3.354257,
+   "individuals": 159,
+   "pop": 48
+  },
+  {
+   "sim_s": 1800.0,
+   "wall_s": 80.01356087800377,
+   "mem_mb": 4.507318,
+   "individuals": 238,
+   "pop": 45
+  },
+  {
+   "sim_s": 2400.0,
+   "wall_s": 107.26446941099857,
+   "mem_mb": 5.382475,
+   "individuals": 317,
+   "pop": 38
+  },
+  {
+   "sim_s": 3000.0,
+   "wall_s": 133.76622744199994,
+   "mem_mb": 6.307764,
+   "individuals": 422,
+   "pop": 37
+  },
+  {
+   "sim_s": 3600.0,
+   "wall_s": 159.7787663420022,
+   "mem_mb": 7.387626,
+   "individuals": 532,
+   "pop": 42
+  },
+  {
+   "sim_s": 4200.0,
+   "wall_s": 187.6407497379987,
+   "mem_mb": 8.433643,
+   "individuals": 648,
+   "pop": 40
+  },
+  {
+   "sim_s": 4800.0,
+   "wall_s": 213.886278992999,
+   "mem_mb": 9.3384,
+   "individuals": 753,
+   "pop": 43
+  },
+  {
+   "sim_s": 5400.0,
+   "wall_s": 239.37274047399842,
+   "mem_mb": 10.518388,
+   "individuals": 880,
+   "pop": 38
+  },
+  {
+   "sim_s": 6000.0,
+   "wall_s": 265.81286626600195,
+   "mem_mb": 11.503493,
+   "individuals": 1009,
+   "pop": 31
+  },
+  {
+   "sim_s": 6600.0,
+   "wall_s": 292.4474021920032,
+   "mem_mb": 12.544252,
+   "individuals": 1153,
+   "pop": 33
+  },
+  {
+   "sim_s": 7200.0,
+   "wall_s": 316.4455802790035,
+   "mem_mb": 13.337328,
+   "individuals": 1305,
+   "pop": 33
+  }
+ ],
+ "checkpoint": {
+  "size_mb": 5.183833,
+  "save_s": 0.04991803200391587,
+  "load_s": 0.05055560899927514,
+  "sim_s": 7200.0,
+  "individuals": 1305
+ },
+ "memory_per_1000_individuals_mb": 8.959507401315788
+}

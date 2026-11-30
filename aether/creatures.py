@@ -37,6 +37,12 @@ class Population:
     birth_time: np.ndarray
     death_time: np.ndarray  # yaşayanlar için NaN
     radius: float
+    # V0.3 isteğe bağlı bireysel fiziksel özellikler (None → SimConfig'teki ortak değer).
+    # Genetik "algılama / motor / metabolizma" genleri açıkken doldurulur.
+    vision_range: np.ndarray | None = None
+    accel_limit: np.ndarray | None = None
+    speed_limit: np.ndarray | None = None
+    basal_rate: np.ndarray | None = None
 
     @classmethod
     def spawn(cls, cfg: SimConfig, rng: np.random.Generator) -> "Population":

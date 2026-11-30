@@ -1,0 +1,6 @@
+[evolve] 3 koşul × 15 seed = 45 koşu, 7200 s/koşu
+[evolve] bitti: 1011 s
+K-60       yok oluş 0.00  son pop   37.4  israf ilk/son   0.3/  1.4%  ΔRI -0.136  çeşitlilik 0.716  max nesil 43.7
+A-v        yok oluş 0.00  son pop   37.4  israf ilk/son   0.3/  1.4%  ΔRI -0.136  çeşitlilik 0.716  max nesil 43.7
+K-240      yok oluş 0.00  son pop   37.4  israf ilk/son   0.3/  1.4%  ΔRI -0.136  çeşitlilik 0.716  max nesil 43.7
+[evolve] çıktılar → results/v0.3/capacity

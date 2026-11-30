@@ -1,0 +1,5 @@
+[compare] 5 beyin × 30 seed = 150 koşu, 900 s/koşu
+[compare] bitti: 224 s
+rmst_s: hız etkisi +87.3 [+75.9, +98.6]  kısıtlama etkisi +178.8 [+166.6, +191.0]  etkileşim -168.0  neural−yavaşLogic +36.5 [+18.2, +54.9]
+waste_pct: hız etkisi +3.1 [+2.6, +3.6]  kısıtlama etkisi -44.2 [-44.8, -43.6]  etkileşim -6.2  neural−yavaşLogic +2.4 [+2.3, +2.5]
+[E] çıktılar → /home/yusuf/aether_lab/results/v0.3/E

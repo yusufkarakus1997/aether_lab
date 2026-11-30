@@ -36,22 +36,29 @@ yoluyla enerji israfını azaltmayı öğrenebilir mi?
 |---|---|---|
 | RQ1a: Kısıtlama hangi kanaldan? | ✅ (keşif analizi) | "Ye" nöronu değil, dönüş: hedef açı kayması |
 | RQ1b: Sonuç tutarlı mı? | ❓ | 3 çalıştırma, 3 farklı strateji. Daha fazla çalıştırma gerekli (V0.2 görev S3) |
-| RQ1c: Hayatta kalma kazancı kısıtlamadan mı, yavaşlıktan mı? | ❓ | Karıştırıcı etken. Yavaş Logic kontrol deneyi (görev S1) |
+| RQ1c: Hayatta kalma kazancı kısıtlamadan mı, yavaşlıktan mı? | ✅ (V0.3 Deney E) | Çoğunlukla kısıtlamadan (~%59), yavaşlıktan ~%29 |
 | RQ1d: Fitness tavanı israf baskısını kaldırıyor mu? | 🟡 (keşif) | 900 s ince ayar israfı yarıya indirdi; hayatta kalma farkı anlamlı değil |
 | RQ1e: Girdi kodlaması öğrenmeyi etkiler mi? | ❓ (sonuçsuz) | n = 2, varyans büyük; teori afin eşdeğerliği öngörüyor |
 | RQ1f: θ* = 1 − e/E_max israfsız eşik mi? | ✅ | Eşik taraması doğruladı; hayatta kalma optimumu θ ≈ 0,75–0,8 |
 
-## V0.3 — Genesis 📝
+## V0.3 — Genesis
 
-Adaylar (sürüm başında birine indirgenecek):
+**RQ2:** Bütün canlılar ortak bir ağ yerine bireysel genomlara ve doğal
+seçilime sahip olduğunda enerji kısıtlama stratejileri korunur mu, yoksa
+bencil beslenme mi baskın hale gelir? Ön kayıt:
+[V0.3_TEKNIK_KARAR.md](V0.3_TEKNIK_KARAR.md), cevap: [V0.3_RAPOR.md](V0.3_RAPOR.md).
 
-- **RQ2 (önerilen ana soru):** Klon popülasyon yerine bireysel genetik çeşitlilik
-  ve doğal seçilim olduğunda, açlık kısıtlaması yine evrimleşir mi, yoksa bir
-  "ortak mallar trajedisi" (bencil yeme) mi baskın çıkar?
-  *Gerekçe:* V0.2'nin klon/grup fitness varsayımını doğrudan test eder.
-- RQ2b: Mutasyon oranı ile çevresel değişkenlik arasında, popülasyonun hayatta
-  kalmasını en çoklayan bir denge var mı?
-- RQ2c: Çaprazlama, yalnızca mutasyona göre uyum hızını değiştirir mi?
+| Alt soru | Durum | Bulgu |
+|---|---|---|
+| RQ2 (H1): kısıtlama korunuyor mu? | ✅ | Hayır. Önceden kayıtlı kural "bencil beslenme baskın hale geldi" dedi (ΔRI −0,12, israf +1,1 puan). Aşınma yavaş (2 saatte RI'nın ~¼'ü) ve mutasyondan çok seçilimden |
+| SQ1: Seçilim israfı azaltır mı? | ✅ | Başlangıca bağlı: s2'den artırıyor, rastgele başlangıçtan azaltıyor |
+| SQ2: Üreme ve hayatta kalma | ✅ | Bireyler arasında pozitif (ρ ≈ 0,7), popülasyonlar arasında negatif (hızlı yaşam döngüsü) |
+| SQ3: Kıtlık farklı strateji seçer mi? | 🟡 | Hız ve kısıtlama: evet. Yok oluş: hiç gözlenmedi |
+| SQ4: Mutasyon ve çeşitlilik | ✅ | Genotip çeşitliliği monoton artıyor; soy çeşitliliği azalıyor |
+| SQ5: Hızlı mı, yavaş mı? | ✅ (ters yönde) | V0.2 dünyasında kazancın ~%29'u yavaşlıktan, ~%59'u kısıtlamadan. Rekabette hızlılar kazanıyor |
+| RQ1c (V0.2'den): kazanç kısıtlamadan mı, yavaşlıktan mı? | ✅ | Deney E: çoğunlukla kısıtlamadan |
+| RQ2c: Çaprazlama uyum hızını değiştirir mi? | ❓ | Uygulanmadı (yalnızca eşeysiz üreme) |
+| Kısıtlama uzun vadede tamamen kaybolur mu? | ❓ | 2 saatte denge görülmedi; daha uzun koşular gerekli |
 
 ## V0.4 — Civilization 📝
 

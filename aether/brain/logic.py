@@ -38,8 +38,11 @@ class LogicBrain(InstinctBrain):
     kind = "logic"
     label = "Logic"
 
-    def __init__(self, n: int, cfg: SimConfig, rng: np.random.Generator, hunger_threshold: float | None = None):
-        super().__init__(n, cfg, rng)
+    def __init__(
+        self, n: int, cfg: SimConfig, rng: np.random.Generator, hunger_threshold: float | None = None,
+        speed_scale: float = 1.0,
+    ):
+        super().__init__(n, cfg, rng, speed_scale)
         self.threshold = cfg.hunger_threshold if hunger_threshold is None else float(hunger_threshold)
         self.last_hungry = np.zeros(n, dtype=bool)
 
@@ -50,4 +53,6 @@ class LogicBrain(InstinctBrain):
         thrust, turn = self.decide(masked, pop)
         self._remember(masked)
         self.last_hungry = hungry
+        if self.speed_scale != 1.0:
+            thrust = thrust * self.speed_scale
         return Action(thrust, turn, hungry.copy())

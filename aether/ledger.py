@@ -10,6 +10,10 @@ Her canlı için enerji akışları ayrı ayrı biriktirilir. Korunum yasası:
     B (basal)     : bazal metabolizma  Σ c₀·Δt
     M (movement)  : hareket maliyeti   Σ c₁·v²·Δt
     D (overdraft) : ölüm anında E < 0 olan "eksi bakiye" (sıfırlanınca geri eklenir)
+    C (repro_cost): üremede kaybolan enerji (V0.3). Yavruya AKTARILAN enerji
+                    toplamı değiştirmez (ebeveynden düşer, yavruda belirir).
+
+    V0.3 ile tam denklem:  Σ E_son = Σ E_başlangıç + U − B − M − C + D
 
 Defter yalnızca GÖZLEMLER; simülasyonun hiçbir sayısını değiştirmez. Bu
 yüzden V0.1 davranışı bit düzeyinde aynı kalır (tests/test_v01_regression.py).
@@ -30,6 +34,7 @@ class EnergyLedger:
         self.basal = np.zeros(n)
         self.movement = np.zeros(n)
         self.overdraft = np.zeros(n)
+        self.repro_cost = np.zeros(n)
         # Besine temas ettiği halde "yeme" kararı verdiği adım sayısı
         self.declined = np.zeros(n, dtype=np.int64)
         # Her yeme olayından hemen önceki enerji (israf davranışını incelemek için)
@@ -68,7 +73,12 @@ class EnergyLedger:
     def closure_error(self, final_energy: np.ndarray) -> float:
         """Korunum yasasının sağ tarafı ile gerçek son enerji arasındaki fark."""
         expected = (
-            self.initial.sum() + self.useful.sum() - self.basal.sum() - self.movement.sum() + self.overdraft.sum()
+            self.initial.sum()
+            + self.useful.sum()
+            - self.basal.sum()
+            - self.movement.sum()
+            - self.repro_cost.sum()
+            + self.overdraft.sum()
         )
         return float(np.sum(final_energy) - expected)
 
@@ -81,5 +91,6 @@ class EnergyLedger:
             "basal": float(self.basal.sum()),
             "movement": float(self.movement.sum()),
             "overdraft": float(self.overdraft.sum()),
+            "repro_cost": float(self.repro_cost.sum()),
             "declined": int(self.declined.sum()),
         }

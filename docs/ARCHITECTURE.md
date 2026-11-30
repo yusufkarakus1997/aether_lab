@@ -1,6 +1,6 @@
 # AETHER — Mimari
 
-Bu belge mevcut mimariyi (V0.2), korunması gereken değişmezleri ve gelecek
+Bu belge mevcut mimariyi (V0.3), korunması gereken değişmezleri ve gelecek
 sürümlerin mimariye getireceği gereksinimleri anlatır. Son bölüm bir
 **analizdir**: gelecek özellikler şimdiden uygulanmadı.
 
@@ -10,10 +10,14 @@ sürümlerin mimariye getireceği gereksinimleri anlatır. Son bölüm bir
 ┌──────────────────────────────────────────────────────────────────────────┐
 │ arayüz        aether/app.py · aether/viz/ (renderer, inspector, charts)  │  yalnızca OKUR
 ├──────────────────────────────────────────────────────────────────────────┤
-│ deney         aether/experiments/ (metrics, stats, batch, plots, probe)  │  World'leri koşturur, ölçer
+│ deney         aether/experiments/ (metrics, stats, batch, plots, probe,  │  World'leri koşturur, ölçer
+│               evo_batch, evo_plots)                                      │
 │ öğrenme       aether/learning/ (es, train, fitness, seeds)               │  es.py simülasyonu bilmez
 ├──────────────────────────────────────────────────────────────────────────┤
-│ beyin         aether/brain/ (base, instinct, logic, neural)              │  Algı → Eylem
+│ beyin         aether/brain/ (base, instinct, logic, neural, genome_brain)│  Algı → Eylem
+├──────────────────────────────────────────────────────────────────────────┤
+│ evrim (V0.3)  ecosystem (EvoWorld, Registry, EventLog) · genome ·        │  World'ün alt sınıfı
+│               evolution_stats (RI, çeşitlilik, entropi, Price, Wilson)   │
 ├──────────────────────────────────────────────────────────────────────────┤
 │ simülasyon    world · physics · sensors · energy · food · creatures      │  deterministik çekirdek
 │               ledger (gözlem) · stats · config                           │
@@ -35,6 +39,19 @@ durum ──► sense() ──► Perception ──► brain.act() ──► Act
                     └──── EnergyLedger her akışı kaydeder ────┘
 ```
 
+### 2.1 Ekosistem adımı (V0.3, `EvoWorld`)
+
+`World.step` aynen çalışır. Sonundaki `_post_step(died)` kancasında sırasıyla:
+ölenlerin slotları boşalır ve kayıt defterine ölüm yazılır → yok oluş kontrolü
+(olay kaydı; **hiçbir canlı eklenmez**) → üreme (adaylar üreme akışından
+rastgele permütasyonla, boş slot oldukça; ebeveyn enerjisi düşülür, genom
+kopyalanıp mutasyona uğrar) → istatistik örnekleme.
+
+**Slot ≠ kimlik:** popülasyon dizileri sabit kapasitelidir (slot), ama her
+birey kalıcı ve benzersiz bir kimlik alır. Soy bilgisi kimlik üzerinden
+`Registry`de tutulur. Arayüz seçimi de kimliğe bağlıdır, çünkü slotlar yeniden
+kullanılır.
+
 ## 3. Modüller
 
 | Modül | Sorumluluk | Önemli tasarım kararı |
@@ -52,6 +69,11 @@ durum ──► sense() ──► Perception ──► brain.act() ──► Act
 | `learning/` | OpenAI-ES, eğitim, seed ayrımı | Optimizer yalnızca `ask()/tell()` bilir |
 | `experiments/` | Ölçüm, istatistik, toplu koşu | Eşleştirilmiş karşılaştırma (aynı seed'ler) |
 | `viz/` | Pygame çizimi | Durumu okur; `pickle` baytlarıyla testli |
+| `genome.py` (V0.3) | Genom düzeni, kopya semantiği, mutasyon, kurucular, fiziksel gen fenotipi, JSON | Değerler her zaman kopya (bellek paylaşımı yok) |
+| `brain/genome_brain.py` (V0.3) | Slot başına tür, θ ve ağırlık; toplu ileri yayılım | Tek OU akışı: RNG tüketimi popülasyon bileşiminden bağımsız |
+| `ecosystem.py` (V0.3) | EvoWorld, Registry, EventLog, müdahale, checkpoint, yeniden oynatma | Üreme enerji yaratmaz (defterde `repro_cost`) |
+| `evolution_stats.py` (V0.3) | RI, ER, RMS çeşitlilik, Shannon, Gini, Wilson, Price, Spearman | Saf fonksiyonlar; çekirdek deney katmanına bağımlı değil |
+| `viz/evolution.py` (V0.3) | Evrim paneli ve Evolution Inspector, soy renkleri, ısı haritası | Tıklanabilir öğeler `hitboxes`; çizim salt-okur |
 
 ## 4. Değişmezler (testlerle korunur)
 
@@ -65,6 +87,12 @@ durum ──► sense() ──► Perception ──► brain.act() ──► Act
 | Besin hesabı: `başlangıç + doğan − yenen = mevcut` | `test_ledger.py` |
 | Test seed'leri eğitimde kullanılmaz | `test_learning.py` |
 | Paralel eğitim = seri eğitim | `test_training_is_deterministic_and_parallel_safe` |
+| Kayıtlı V0.2 sonucu birebir yeniden üretilir | `test_v02_regression.py` |
+| Ekosistem (üreme yok, hepsi Instinct) = V0.2 World | `test_no_reproduction_instinct_equals_v02_world_bitwise` |
+| Üreme dahil enerji korunumu: `ΣE = ΣE_kurucu + U − B − M − C + D` | `test_energy_conservation_over_evolution` |
+| Checkpoint'ten devam = kesintisiz koşu | `test_checkpoint_resume_is_bitwise_identical` |
+| Müdahale günlüğü yeniden oynatılınca aynı sonuç | `test_interventions_are_logged_and_replayable` |
+| Ekosistem arayüzü durumu değiştirmez | `test_rendering_never_mutates_ecosystem` |
 
 ## 5. Rastgelelik akışları
 
@@ -75,8 +103,10 @@ SeedSequence(seed)
  └─ spawn[2]  beyin (OU gürültüsü; NeuralBrain rastgele başlatma)
 ```
 
-**Genişleme kuralı:** yeni bir akış (ör. V0.3 üreme/mutasyon) **sona**
-eklenmeli: `spawn(4)`. `spawn(n)`'in ilk k çocuğu `spawn(k)` ile aynıdır (doğrulandı),
+V0.3 ekosistemi `spawn(5)` kullanır: … + `spawn[3]` üreme (sıra, yerleşim) +
+`spawn[4]` mutasyon (ve rastgele kurucu genomları).
+
+**Genişleme kuralı:** yeni bir akış **sona** eklenmeli. `spawn(n)`'in ilk k çocuğu `spawn(k)` ile aynıdır (doğrulandı),
 bu yüzden eski deneyler bit düzeyinde aynı kalır. Var olan bir akışın tüketim
 sırasını değiştirmek ise eski sonuçları geçersiz kılar.
 
@@ -97,9 +127,14 @@ sırasını değiştirmek ise eski sonuçları geçersiz kılar.
 Her satır şunu söylüyor: o sürüm geldiğinde mevcut yapının nerede zorlanacağı
 ve bugünkü kararların buna nasıl hazırlık yaptığı.
 
-### V0.3 — Genesis
+### V0.3 — Genesis ✅ (uygulandı)
 
-| Gereksinim | Bugünkü durum | O sürümde gereken değişiklik |
+Aşağıdaki tablo V0.2 sonunda yazılmıştı. Hepsi V0.3'te uygulandı: kapasiteli
+diziler + slot yeniden kullanımı, `Registry`'de kimlik ve soy, slot başına θ
+(`GenomeBrain`), `spawn(5)`, defterde `repro_cost`, çevre ön ayarları
+(`EvoCondition`, yama besin).
+
+| Gereksinim | V0.2'deki durum | V0.3'teki çözüm |
 |---|---|---|
 | Değişken popülasyon (doğum) | Sabit N dizi + `alive` maskesi | Kapasiteli diziler + boş slot yeniden kullanımı; tüm (N,·) diziler (defter, beyin durumu, iz) birlikte büyümeli |
 | Kalıcı kimlik ve soy ağacı | Kimlik = dizi indeksi | Slot ≠ kimlik: `id`, `parent_id`, `generation` dizileri |
@@ -110,6 +145,15 @@ ve bugünkü kararların buna nasıl hazırlık yaptığı.
 | Farklı çevreler | Tek `SimConfig` | Çevre ön ayarları (config varyantları) |
 
 ### V0.4 — Civilization
+
+V0.3'ten gelen yeni notlar:
+
+- Üreme kararı şimdilik otomatik (eşik). V0.4'te bir "üre" çıkışı eklenirse
+  `Action`'a yeni bir alan gerekir.
+- İletişim sinyalleri slot başına diziler olmalı ve doğumda sıfırlanmalı
+  (`GenomeBrain.set_slot` örüntüsü).
+- Algı yalnızca yaşayanlar üzerinden O(A²) (V0.3 optimizasyonu). A ≈ 120'de
+  adım başına ~1 ms. Yüzlerce ajan için uzamsal ızgara gerekecek.
 
 | Gereksinim | Bugünkü durum | Gereken |
 |---|---|---|
@@ -141,10 +185,12 @@ ve bugünkü kararların buna nasıl hazırlık yaptığı.
 
 ## 8. Bilinen mimari borçlar
 
-1. Sabit popülasyon (V0.3'te çözülmeli).
-2. Global fiziksel parametreler (V0.5).
-3. O(N²) algı ve çarpışma (V0.4'te ölçek gerektiğinde).
-4. Klon NeuralBrain (V0.3).
+1. ~~Sabit popülasyon~~ → V0.3'te kapasiteli dizilerle çözüldü.
+2. Global fiziksel parametreler → V0.3'te isteğe bağlı bireysel diziler eklendi
+   (`vision_range`, `accel_limit`, `speed_limit`, `basal_rate`). V0.5'te
+   gövde genleri için genişletilecek.
+3. O(A²) algı ve çarpışma (V0.4'te ölçek gerektiğinde).
+4. ~~Klon NeuralBrain~~ → V0.3'te `GenomeBrain` ile bireysel ağırlıklar.
 5. Arayüz tek bir dünyayı ve tek beyin türünü gösteriyor; karşılaştırma için
    bölünmüş ekran yok.
 6. `results/` sürüm başına klasörleniyor. Uzun vadede deney kayıt defteri

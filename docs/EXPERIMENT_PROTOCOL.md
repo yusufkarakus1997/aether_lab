@@ -37,7 +37,9 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | Doğrulama | 500 000–500 005 | Model / şampiyon seçimi | V0.2 |
 | Eğitim | [1 000 000, 2 000 000) | Her nesilde yeni çekiliş | V0.2 |
 | Kullanıcı deneyleri | 40 000–40 999 | Öğrenme görevleri (B1–B3 vb.) | V0.2+ |
-| *Önerilen* | 30 000–30 099 | V0.3 test kümesi | V0.3 📝 |
+| V0.3 test | 30 000–30 029 | Ana evrim deneyleri A–E, kapasite, keşif | V0.3 |
+| V0.3 pilot | 31 000–31 009 | Süre seçimi, k* kalibrasyonu | V0.3 |
+| V0.3 görev testleri | 40 900–40 901 | exercises/v03 testleri | V0.3 |
 
 **Kurallar:**
 
@@ -58,6 +60,9 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | Etki büyüklüğü | Anlamlılık tek başına yetmez; farkın büyüklüğü ve birimi yazılır |
 | Çoklu karşılaştırma | Çok kol varsa birincil karşılaştırma önceden seçilir; diğerleri "ikincil" ya da "keşif" |
 | Eğitim çalıştırmaları | Stokastik bir öğrenme yöntemi ≥ 3 bağımsız çalıştırma ile; hepsi raporlanır, yalnızca en iyisi değil |
+| Popülasyon içi veriler | Aynı koşudaki bireyler bağımsız sayılmaz. Koşu içi bir ilişki (ör. Spearman ρ) önce her koşuda hesaplanır, sonra koşular üzerinden özetlenir |
+| Oranlar | Yok oluş gibi oranlar için Wilson %95 GA |
+| Etki büyüklüğü | Eşleştirilmiş farklarda d_z = d̄/s_d |
 | Tavan ve taban etkileri | Ölçüt doyuyorsa (ör. F ≈ 1) açıkça not edilir |
 
 ## 5. Determinizm ve yeniden üretim

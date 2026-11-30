@@ -26,6 +26,17 @@ from aether.viz import theme
 WASTE_FREE = 0.75  # θ* = 1 − e_besin/E_max (varsayılan parametrelerle)
 
 
+class _WorldView:
+    """Dünyayı değiştirmeden `brain` alanını seçili canlının beyin görünümüyle değiştiren salt-okur vekil."""
+
+    def __init__(self, world, brain):
+        self._world = world
+        self.brain = brain
+
+    def __getattr__(self, name):
+        return getattr(self._world, name)
+
+
 def card(surf, rect: pygame.Rect, title: str, font) -> None:
     pygame.draw.rect(surf, theme.CARD, rect, border_radius=6)
     pygame.draw.rect(surf, theme.CARD_EDGE, rect, 1, border_radius=6)
@@ -56,6 +67,14 @@ class BrainInspector:
     def draw(self, surf, world, ui, per: Perception) -> None:
         self._tooltip = None
         i = ui.selected if ui.selected is not None and ui.selected < world.population.n else None
+        if world.brain.kind == "genome":  # V0.3: her canlının kendi genomu → kendi beyni
+            view = world.brain.slot_view(i) if i is not None else None
+            if view is None:
+                card(surf, self.r_header, "BEYİN İNCELEYİCİ", self.font_small)
+                msg = "bireysel genomlar · bir canlıya tıkla ya da TAB"
+                surf.blit(self.font_bold.render(msg, True, theme.TEXT_DIM), (self.r_header.x + 10, self.r_header.y + 26))
+                return
+            world = _WorldView(world, view)
         self._draw_header(surf, world, i)
         if world.brain.kind == "neural":
             self._draw_network(surf, world, i, ui.mouse)
@@ -78,8 +97,11 @@ class BrainInspector:
         else:
             pop = world.population
             state = "yaşıyor" if pop.alive[i] else "ÖLÜ"
-            text, col = f"Canlı #{i} · {b.label} ({arch}) · {state}", theme.TEXT if pop.alive[i] else theme.BAD
-        surf.blit(self.font_bold.render(text, True, col), (r.x + 10, r.y + 26))
+            # V0.3 ekosistem: slot yeniden kullanılır → kalıcı birey kimliği gösterilir
+            who = f"Birey #{int(world.slot_id[i])}" if hasattr(world, "slot_id") and world.slot_id[i] >= 0 else f"Canlı #{i}"
+            text, col = f"{who} · {b.label} ({arch}) · {state}", theme.TEXT if pop.alive[i] else theme.BAD
+        font = self.font_bold if self.font_bold.size(text)[0] <= r.w - 20 else self.font_small  # sığmazsa küçült
+        surf.blit(font.render(text, True, col), (r.x + 10, r.y + 26))
 
     # ------------------------------------------------------------ sinir ağı
     def _layout(self, sizes):
@@ -289,7 +311,9 @@ class BrainInspector:
         if i is None or not trace:
             return
         t_end = trace[-1][0]
-        pts = [(t, e[i]) for t, e in trace if t >= t_end - 120.0]
+        # ekosistemde slotun önceki sahiplerinin enerjisi çizilmez: yalnızca bu bireyin doğumundan beri
+        t_from = max(t_end - 120.0, float(world.population.birth_time[i])) if hasattr(world, "registry") else t_end - 120.0
+        pts = [(t, e[i]) for t, e in trace if t >= t_from]
         if len(pts) < 2:
             return
         t0 = t_end - 120.0
@@ -311,10 +335,20 @@ class BrainInspector:
             extra = f" (θ = {b.threshold:g})" if b.kind == "logic" else ""
             lines.append((f"öğrenme yok — elle yazılmış kural{extra}", theme.TEXT_DIM))
         t = world.time
-        F = float(np.minimum(pop.ages(t), t).mean() / t) if t > 0 else 1.0
         wf = led.waste_fraction()
-        lines.append((f"bu koşu: F(t) = RMST/t = {F:.3f} · israf {'—' if math.isnan(wf) else f'{100 * wf:.1f}%'}", theme.ACCENT))
-        if i is not None:
+        wtxt = '—' if math.isnan(wf) else f'{100 * wf:.1f}%'
+        if hasattr(world, "registry"):  # V0.3 ekosistem: slotlar yeniden kullanılır → kayıt defterinden
+            reg = world.registry
+            lines.append((f"ekosistem {len(reg)} birey · yavru ort. {np.mean(reg.n_offspring):.2f} · israf {wtxt}", theme.ACCENT))
+        else:
+            F = float(np.minimum(pop.ages(t), t).mean() / t) if t > 0 else 1.0
+            lines.append((f"bu koşu: F(t) = RMST/t = {F:.3f} · israf {wtxt}", theme.ACCENT))
+        if i is not None and hasattr(world, "registry") and world.slot_id[i] >= 0:
+            # slot birikimli defter değerleri önceki sahipleri içerir → bu bireyin ömrü boyunca olanlar
+            ls, ident = world._life_stats(i), int(world.slot_id[i])
+            lines.append((f"#{ident}: yedi {ls['eaten']:.0f} · faydalı +{ls['gross'] - ls['waste']:.0f} · israf {ls['waste']:.0f} E", theme.TEXT))
+            lines.append((f"#{ident}: hareket {ls['movement']:.0f} E · yaş {world.time - world.population.birth_time[i]:.0f} s", theme.TEXT_DIM))
+        elif i is not None:
             lines.append((f"#{i}: yedi {led.eaten[i]} · faydalı +{led.useful[i]:.0f} · israf {led.waste[i]:.0f} E", theme.TEXT))
             lines.append((f"#{i}: temas edip reddetti {led.declined[i]} adım · hareket {led.movement[i]:.0f} E", theme.TEXT_DIM))
         y = r.y + 26

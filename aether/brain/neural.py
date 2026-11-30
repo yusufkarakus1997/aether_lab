@@ -74,7 +74,9 @@ def encode_inputs(per: Perception, pop: Population, cfg: SimConfig, encoding: st
     """Algı + iç durum → (N, D) girdi matrisi."""
     if encoding not in ENCODINGS:
         raise ValueError(f"bilinmeyen kodlama: {encoding}")
-    R, half = cfg.vision_range, 0.5 * cfg.vision_fov
+    half = 0.5 * cfg.vision_fov
+    vr = getattr(pop, "vision_range", None)
+    R = cfg.vision_range if vr is None else vr  # V0.3: bireysel menzil
     fs, ns = per.food_seen, per.neighbor_seen
     energy = pop.energy / cfg.energy_max
     speed = pop.speed / cfg.max_speed

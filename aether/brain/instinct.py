@@ -40,9 +40,11 @@ class InstinctBrain:
     kind = "instinct"
     label = "Instinct"
 
-    def __init__(self, n: int, cfg: SimConfig, rng: np.random.Generator):
+    def __init__(self, n: int, cfg: SimConfig, rng: np.random.Generator, speed_scale: float = 1.0):
         self.cfg = cfg
         self.rng = rng
+        # V0.3 Deney E: itki çarpanı k. Terminal hız v* = k·a/k_drag. k = 1 → V0.1 yolu.
+        self.speed_scale = float(speed_scale)
         self.wander = np.zeros(n)  # OU durumu: her canlının gezinme dönüş hızı
         # Brain Inspector için son kararın nedenleri (dinamiği etkilemez)
         self.last_seek = np.zeros(n, dtype=bool)
@@ -51,6 +53,8 @@ class InstinctBrain:
     def act(self, perception: Perception, pop: Population) -> Action:
         thrust, turn = self.decide(perception, pop)
         self._remember(perception)
+        if self.speed_scale != 1.0:
+            thrust = thrust * self.speed_scale
         return Action(thrust, turn, np.ones(pop.n, dtype=bool))
 
     def _remember(self, perception: Perception) -> None:

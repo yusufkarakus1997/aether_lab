@@ -1,0 +1,9 @@
+hedef (neural-s2) hareket maliyeti: 0.0938 E/(birey·s)
+  iter  0: k = 0.5250 → 0.1773
+  iter  1: k = 0.2875 → 0.0618
+  iter  2: k = 0.4062 → 0.1112
+  iter  3: k = 0.3469 → 0.0847
+  iter  4: k = 0.3766 → 0.0976
+  iter  5: k = 0.3617 → 0.0916
+  iter  6: k = 0.3691 → 0.0944
+k* = 0.3654  (yavaş instinct hareket maliyeti 0.1489) → /home/yusuf/aether_lab/results/v0.3/speed_calibration.json

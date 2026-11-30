@@ -86,13 +86,17 @@ class World:
         apply_metabolism(pop, cfg, ledger=led)
 
         self.step_count += 1
-        apply_deaths(pop, self.time, ledger=led)
+        died = apply_deaths(pop, self.time, ledger=led)
         self.food_spawned += self.food.spawn(cfg.dt)
+        self._post_step(died)
 
         self.last_action = action
         self.last_contact = contact
         if self.step_count % cfg.stats_interval == 0:
             self.stats.record(self)
+
+    def _post_step(self, died: np.ndarray) -> None:
+        """V0.3 kancası: ekosistem (doğum, soy kaydı) burada çalışır. World'de boş."""
 
     def run(self, n_steps: int, stop_on_extinction: bool = True) -> int:
         """n_steps adım çalıştırır; atılan adım sayısını döndürür."""

@@ -6,17 +6,19 @@ algoritmalar ve robotik.
 | Sürüm | Konu | Durum |
 |---|---|---|
 | V0.1 — Origin of Life | Deterministik 2B dünya, enerji ekonomisi, kural tabanlı canlılar | ✓ (`git tag v0.1`) |
-| **V0.2 — The First Brain** | Üç beyin, enerji muhasebesi, evrim stratejisiyle öğrenme, Brain Inspector, karşılaştırmalı deneyler | ✓ (commit bekliyor) |
-| V0.3 — Genesis | Genom, üreme, mutasyon, doğal seçilim, soy ağacı | ⏸ onay bekliyor |
+| V0.2 — The First Brain | Üç beyin, enerji muhasebesi, evrim stratejisiyle öğrenme, Brain Inspector, karşılaştırmalı deneyler | ✓ (`git tag v0.2`) |
+| V0.3 — Genesis | Bireysel genomlar, enerji maliyetli üreme, doğal seçilim, soy ağacı, Evolution Inspector | ✓ (`git tag v0.3`) |
 | V0.4 — Civilization | İletişim, hafıza, iş birliği, çoklu ajan öğrenmesi | ⏸ |
 | V0.5 — Morphogenesis | Gövde ve beynin birlikte evrimi | ⏸ |
 | V0.6 — Embodiment | ROS 2 / Gazebo, Sim2Real, gömülü inference | ⏸ |
 
 Tam program, kurallar ve sürüm kapısı: **[docs/ROADMAP.md](docs/ROADMAP.md)**
 
-**V0.2 araştırma sorusu:** Canlılar, kendilerine açıkça "yalnızca açken
-beslen" kuralı verilmeden, deneyim yoluyla enerji israfını azaltmayı
-öğrenebilir mi? → Cevap ve kanıtlar: **[docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md)**
+**V0.3 araştırma sorusu:** Canlılar ortak bir ağ yerine bireysel genomlara ve
+doğal seçilime sahip olduğunda enerji kısıtlaması korunur mu, yoksa bencil
+beslenme mi baskın hale gelir? → **[docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md)**
+
+V0.2 sorusu (israfı öğrenebilirler mi?) → [docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md)
 
 ## Hızlı başlangıç
 
@@ -25,6 +27,9 @@ cd ~/aether_lab
 ./run.sh                                  # görsel simülasyon (Instinct, seed 42)
 ./run.sh --brain logic --hunger 0.6       # açlık eşikli kural beyni
 ./run.sh --brain neural                   # eğitilmiş sinir ağı (models/neural_v02.npz)
+./run.sh --evo A-v --seed 30000           # V0.3 ekosistem: bireysel genomlar, üreme, evrim
+./run.sh --evo B                          # stratejilerin rekabeti (instinct / logic / neural)
+./run.sh --evo P-yama                     # bölgesel besin yoğunluğu (F: ısı haritası)
 ./test.sh                                 # tüm testler
 ```
 
@@ -33,6 +38,10 @@ cd ~/aether_lab
 | `./run.sh --headless --brain neural --steps 27000` | Pencere açmadan 900 s koşu ve özet |
 | `./run.sh train --run-seed 3 --out runs/train/benim` | NeuralBrain'i sıfırdan eğit (~15 dk) |
 | `./run.sh compare --out results/benim` | Üç beyni 30 test seed'inde karşılaştır (CSV, JSON, grafik) |
+| `./run.sh evolve --exp A --seeds 10 --duration 3600 --out results/benim_evo` | V0.3 evrim deneyi (gruplar: `A`, `B`, `C`, `D`, `K`, `T`, `main`) |
+| `./run.sh evolve-run --condition A-v --duration 14400 --checkpoint-every 600 --out runs/evo/uzun` | Uzun evrim koşusu, periyodik checkpoint |
+| `./run.sh evolve-run --resume runs/evo/uzun/checkpoint.pkl --duration 28800 --out runs/evo/uzun` | Kaldığı yerden devam |
+| `./scripts/v03_run_main.sh` ve `.venv/bin/python scripts/v03_analysis.py` | V0.3 raporunu yeniden üret (~2,5 saat, 16 iş parçacığı) |
 | `.venv/bin/python -m aether.experiments.probe --model models/neural_v02.npz --out results/probe` | Yeme kararı enerjiye bağlı mı? |
 | `.venv/bin/python scripts/v02_logic_sweep.py` | LogicBrain eşik taraması |
 | `./scripts/v02_train_main.sh`, `./scripts/v02_train_ablation.sh` | Rapordaki eğitimleri birebir yeniden üret |
@@ -50,6 +59,9 @@ cd ~/aether_lab
 | `V` | tüm görüş konileri |
 | `S` | `runs/` altına CSV + ekran görüntüsü + config.json |
 | `H` | yardım · `Q`/`ESC` çıkış |
+| **`G`** (ekosistem) | sağ sütun: Brain Inspector ↔ Evolution Inspector |
+| **`L`** / **`F`** (ekosistem) | soy renkleri ↔ enerji renkleri / besin yoğunluğu ısı haritası |
+| **`1`–`8`** (ekosistem) | mutasyon p, σ, besin λ, üreme eşiği −/+ (her müdahale zaman damgalı olay günlüğüne yazılır) |
 
 **Brain Inspector** (sağ sütun): görüş konisi ve algılanan besin/komşu
 (dünyada), sinir ağı topolojisi ve gerçek zamanlı aktivasyonlar (düğümün
@@ -79,6 +91,11 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 | `aether/learning/` | OpenAI-ES, eğitim döngüsü, train/val/test seed ayrımı |
 | `aether/experiments/` | Ölçümler, t-güven aralıkları, eşleştirilmiş fark, toplu koşucu, grafikler, ağ yoklaması |
 | `aether/viz/inspector.py` | Brain Inspector |
+| `aether/genome.py` | V0.3 genom: düzen, kopya, mutasyon, kurucular, fiziksel genler, JSON |
+| `aether/ecosystem.py` | V0.3 `EvoWorld`: kimlik ve soy kaydı, üreme, olay günlüğü, müdahale, checkpoint |
+| `aether/evolution_stats.py` | Kısıtlama indeksi, çeşitlilik, Shannon, Gini, Wilson, Price |
+| `aether/viz/evolution.py` | Evolution Inspector ve ekosistem paneli |
+| `aether/experiments/evo_batch.py` | V0.3 deney koşulları ve toplu koşucu |
 | `models/neural_v02.npz` | Seçilen NeuralBrain (doğrulama seed'leriyle seçildi) |
 | `results/v0.2/` | Rapordaki tüm ham sonuçlar (CSV, JSON) ve grafikler |
 
@@ -98,14 +115,19 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 | [docs/V0.2_TEKNIK_KARAR.md](docs/V0.2_TEKNIK_KARAR.md) | ES mi RL mi? Fitness tasarımı ve ödül hackleme analizi, önceden tanımlı başarı ölçütleri |
 | [docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md) | Deney raporu, araştırma sorusunun cevabı, bilinen eksikler, senin yapabileceğin deneyler |
 | [docs/V0.2_GOREVLER.md](docs/V0.2_GOREVLER.md) | **Öğrenme görevleri:** 3 mühendislik problemi (`exercises/v02/`, testli) + 3 bilimsel deney |
+| [docs/V0.3_TEKNIK_KARAR.md](docs/V0.3_TEKNIK_KARAR.md) | V0.3 ön kayıt: hipotezler, ekoloji modeli, deney tasarımı, kabul kriterleri, Ek A (pilot) |
+| [docs/MATEMATIK_V03.md](docs/MATEMATIK_V03.md) | Bernoulli/Gauss, mutasyon, Price denklemi, doğal/yapay seçilim, popülasyon dinamiği, Shannon, çeşitlilik, evrimsel oyun teorisi, genotip/fenotip |
+| [docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md) | V0.3 deney raporu |
+| [docs/V0.3_GOREVLER.md](docs/V0.3_GOREVLER.md) | V0.3 görevleri: mutasyon, çeşitlilik, soy ağacı (`exercises/v03/`) + 3 bilimsel deney |
 
 ## Öğrenme görevleri
 
 ```bash
 ./test.sh exercises/v02 -v     # başlangıçta 25 test kırmızı; fonksiyonları sen yazınca yeşile döner
+./test.sh exercises/v03 -v     # V0.3: 16 test
 ```
 
-Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1 + V0.2 testlerini çalıştırır.
+Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1–V0.3 testlerini çalıştırır.
 
 ## Ortam
 

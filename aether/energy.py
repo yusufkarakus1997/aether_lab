@@ -25,16 +25,18 @@ from aether.food import FoodField
 from aether.ledger import EnergyLedger
 
 
-def metabolic_rate(speed: np.ndarray, cfg: SimConfig) -> np.ndarray:
-    """Anlık enerji harcama hızı (enerji/s)."""
-    return cfg.basal_cost + cfg.move_cost * np.square(speed)
+def metabolic_rate(speed: np.ndarray, cfg: SimConfig, basal=None) -> np.ndarray:
+    """Anlık enerji harcama hızı (enerji/s). basal: bireysel bazal maliyet (V0.3), yoksa cfg."""
+    c0 = cfg.basal_cost if basal is None else basal
+    return c0 + cfg.move_cost * np.square(speed)
 
 
 def apply_metabolism(pop: Population, cfg: SimConfig, ledger: EnergyLedger | None = None) -> None:
     a = pop.alive
+    basal = None if pop.basal_rate is None else pop.basal_rate[a]
     if ledger is not None:
-        ledger.record_metabolism(a, pop.speed[a], cfg.basal_cost, cfg.move_cost, cfg.dt)
-    pop.energy[a] -= metabolic_rate(pop.speed[a], cfg) * cfg.dt
+        ledger.record_metabolism(a, pop.speed[a], cfg.basal_cost if basal is None else basal, cfg.move_cost, cfg.dt)
+    pop.energy[a] -= metabolic_rate(pop.speed[a], cfg, basal) * cfg.dt
 
 
 def food_contact(pop: Population, food: FoodField, cfg: SimConfig) -> np.ndarray:

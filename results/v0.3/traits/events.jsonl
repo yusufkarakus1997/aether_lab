@@ -1,0 +1,1119 @@
+{"condition": "T-dusuk", "seed": 30000, "step": 2818, "time": 93.933333, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30000, "step": 2973, "time": 99.1, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30000, "step": 2992, "time": 99.733333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30000, "step": 3069, "time": 102.3, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30000, "step": 3219, "time": 107.3, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30000, "step": 3419, "time": 113.966667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30000, "step": 3515, "time": 117.166667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30000, "step": 3600, "time": 120.0, "wall": "2026-11-30T21:48:51", "type": "crash", "pop": 26, "pop_60s_ago": 39}
+{"condition": "T-dusuk", "seed": 30000, "step": 3630, "time": 121.0, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30000, "step": 3726, "time": 124.2, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30000, "step": 4062, "time": 135.4, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30000, "step": 4383, "time": 146.1, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30000, "step": 4638, "time": 154.6, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30000, "step": 4877, "time": 162.566667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30000, "step": 8317, "time": 277.233333, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30000, "step": 10612, "time": 353.733333, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30000, "step": 14706, "time": 490.2, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30000, "step": 16858, "time": 561.933333, "wall": "2026-11-30T21:49:05", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30000, "step": 16967, "time": 565.566667, "wall": "2026-11-30T21:49:05", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30000, "step": 21471, "time": 715.7, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30000, "step": 24190, "time": 806.333333, "wall": "2026-11-30T21:49:13", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30000, "step": 29640, "time": 988.0, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30000, "step": 30178, "time": 1005.933333, "wall": "2026-11-30T21:49:19", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30000, "step": 34440, "time": 1148.0, "wall": "2026-11-30T21:49:23", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30000, "step": 34719, "time": 1157.3, "wall": "2026-11-30T21:49:23", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30000, "step": 38455, "time": 1281.833333, "wall": "2026-11-30T21:49:27", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30000, "step": 42300, "time": 1410.0, "wall": "2026-11-30T21:49:31", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30000, "step": 43881, "time": 1462.7, "wall": "2026-11-30T21:49:32", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30000, "step": 65045, "time": 2168.166667, "wall": "2026-11-30T21:49:54", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30000, "step": 78262, "time": 2608.733333, "wall": "2026-11-30T21:50:06", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30000, "step": 81900, "time": 2730.0, "wall": "2026-11-30T21:50:10", "type": "crash", "pop": 18, "pop_60s_ago": 29}
+{"condition": "T-dusuk", "seed": 30000, "step": 100552, "time": 3351.733333, "wall": "2026-11-30T21:50:28", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30000, "step": 112500, "time": 3750.0, "wall": "2026-11-30T21:50:40", "type": "crash", "pop": 20, "pop_60s_ago": 30}
+{"condition": "T-dusuk", "seed": 30000, "step": 115500, "time": 3850.0, "wall": "2026-11-30T21:50:43", "type": "boom", "pop": 27, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30000, "step": 179400, "time": 5980.0, "wall": "2026-11-30T21:51:47", "type": "crash", "pop": 18, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30000, "step": 187200, "time": 6240.0, "wall": "2026-11-30T21:51:55", "type": "crash", "pop": 18, "pop_60s_ago": 31}
+{"condition": "T-dusuk", "seed": 30000, "step": 189600, "time": 6320.0, "wall": "2026-11-30T21:51:57", "type": "boom", "pop": 30, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30000, "step": 193800, "time": 6460.0, "wall": "2026-11-30T21:52:02", "type": "crash", "pop": 22, "pop_60s_ago": 34}
+{"condition": "T-dusuk", "seed": 30001, "step": 1758, "time": 58.6, "wall": "2026-11-30T21:48:49", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30001, "step": 3227, "time": 107.566667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30001, "step": 3793, "time": 126.433333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30001, "step": 3925, "time": 130.833333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30001, "step": 3925, "time": 130.833333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30001, "step": 4022, "time": 134.066667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30001, "step": 4117, "time": 137.233333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30001, "step": 4495, "time": 149.833333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30001, "step": 4539, "time": 151.3, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30001, "step": 4637, "time": 154.566667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30001, "step": 4800, "time": 160.0, "wall": "2026-11-30T21:48:52", "type": "crash", "pop": 23, "pop_60s_ago": 36}
+{"condition": "T-dusuk", "seed": 30001, "step": 5521, "time": 184.033333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30001, "step": 5710, "time": 190.333333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30001, "step": 6578, "time": 219.266667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30001, "step": 8170, "time": 272.333333, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30001, "step": 8446, "time": 281.533333, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30001, "step": 9175, "time": 305.833333, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30001, "step": 9703, "time": 323.433333, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30001, "step": 10424, "time": 347.466667, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30001, "step": 12250, "time": 408.333333, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30001, "step": 12477, "time": 415.9, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30001, "step": 13557, "time": 451.9, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30001, "step": 16800, "time": 560.0, "wall": "2026-11-30T21:49:05", "type": "crash", "pop": 16, "pop_60s_ago": 25}
+{"condition": "T-dusuk", "seed": 30001, "step": 17255, "time": 575.166667, "wall": "2026-11-30T21:49:05", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30001, "step": 21600, "time": 720.0, "wall": "2026-11-30T21:49:10", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30001, "step": 27769, "time": 925.633333, "wall": "2026-11-30T21:49:16", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30001, "step": 47628, "time": 1587.6, "wall": "2026-11-30T21:49:35", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30001, "step": 48212, "time": 1607.066667, "wall": "2026-11-30T21:49:36", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30001, "step": 58222, "time": 1940.733333, "wall": "2026-11-30T21:49:47", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30001, "step": 59066, "time": 1968.866667, "wall": "2026-11-30T21:49:48", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30001, "step": 72686, "time": 2422.866667, "wall": "2026-11-30T21:50:02", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30001, "step": 75600, "time": 2520.0, "wall": "2026-11-30T21:50:05", "type": "boom", "pop": 29, "pop_60s_ago": 19}
+{"condition": "T-dusuk", "seed": 30001, "step": 80620, "time": 2687.333333, "wall": "2026-11-30T21:50:10", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30001, "step": 87600, "time": 2920.0, "wall": "2026-11-30T21:50:18", "type": "crash", "pop": 19, "pop_60s_ago": 33}
+{"condition": "T-dusuk", "seed": 30001, "step": 140100, "time": 4670.0, "wall": "2026-11-30T21:51:12", "type": "crash", "pop": 20, "pop_60s_ago": 32}
+{"condition": "T-dusuk", "seed": 30001, "step": 141900, "time": 4730.0, "wall": "2026-11-30T21:51:14", "type": "boom", "pop": 30, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30001, "step": 162600, "time": 5420.0, "wall": "2026-11-30T21:51:35", "type": "crash", "pop": 22, "pop_60s_ago": 33}
+{"condition": "T-dusuk", "seed": 30001, "step": 171000, "time": 5700.0, "wall": "2026-11-30T21:51:43", "type": "crash", "pop": 25, "pop_60s_ago": 39}
+{"condition": "T-dusuk", "seed": 30002, "step": 3382, "time": 112.733333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30002, "step": 3782, "time": 126.066667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30002, "step": 3857, "time": 128.566667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30002, "step": 4024, "time": 134.133333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30002, "step": 4156, "time": 138.533333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30002, "step": 4238, "time": 141.266667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30002, "step": 4315, "time": 143.833333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30002, "step": 5108, "time": 170.266667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30002, "step": 5176, "time": 172.533333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30002, "step": 5642, "time": 188.066667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30002, "step": 6663, "time": 222.1, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30002, "step": 6966, "time": 232.2, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30002, "step": 6987, "time": 232.9, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30002, "step": 7015, "time": 233.833333, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30002, "step": 7434, "time": 247.8, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30002, "step": 7798, "time": 259.933333, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30002, "step": 7997, "time": 266.566667, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30002, "step": 8567, "time": 285.566667, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30002, "step": 9615, "time": 320.5, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30002, "step": 9701, "time": 323.366667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30002, "step": 12312, "time": 410.4, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 12958, "time": 431.933333, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30002, "step": 19826, "time": 660.866667, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30002, "step": 19904, "time": 663.466667, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30002, "step": 23367, "time": 778.9, "wall": "2026-11-30T21:49:11", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30002, "step": 24954, "time": 831.8, "wall": "2026-11-30T21:49:13", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30002, "step": 26400, "time": 880.0, "wall": "2026-11-30T21:49:14", "type": "crash", "pop": 14, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30002, "step": 35508, "time": 1183.6, "wall": "2026-11-30T21:49:22", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30002, "step": 36089, "time": 1202.966667, "wall": "2026-11-30T21:49:23", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30002, "step": 60384, "time": 2012.8, "wall": "2026-11-30T21:49:45", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30002, "step": 62100, "time": 2070.0, "wall": "2026-11-30T21:49:47", "type": "crash", "pop": 13, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30002, "step": 76800, "time": 2560.0, "wall": "2026-11-30T21:50:00", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30002, "step": 83700, "time": 2790.0, "wall": "2026-11-30T21:50:07", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 93000, "time": 3100.0, "wall": "2026-11-30T21:50:15", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30002, "step": 97200, "time": 3240.0, "wall": "2026-11-30T21:50:18", "type": "boom", "pop": 20, "pop_60s_ago": 11}
+{"condition": "T-dusuk", "seed": 30002, "step": 101400, "time": 3380.0, "wall": "2026-11-30T21:50:22", "type": "boom", "pop": 28, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30002, "step": 103200, "time": 3440.0, "wall": "2026-11-30T21:50:24", "type": "crash", "pop": 18, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30002, "step": 105900, "time": 3530.0, "wall": "2026-11-30T21:50:26", "type": "crash", "pop": 15, "pop_60s_ago": 25}
+{"condition": "T-dusuk", "seed": 30002, "step": 111900, "time": 3730.0, "wall": "2026-11-30T21:50:31", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 117600, "time": 3920.0, "wall": "2026-11-30T21:50:36", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30002, "step": 124200, "time": 4140.0, "wall": "2026-11-30T21:50:42", "type": "crash", "pop": 12, "pop_60s_ago": 19}
+{"condition": "T-dusuk", "seed": 30002, "step": 126000, "time": 4200.0, "wall": "2026-11-30T21:50:44", "type": "boom", "pop": 18, "pop_60s_ago": 12}
+{"condition": "T-dusuk", "seed": 30002, "step": 129300, "time": 4310.0, "wall": "2026-11-30T21:50:47", "type": "crash", "pop": 15, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30002, "step": 131400, "time": 4380.0, "wall": "2026-11-30T21:50:49", "type": "boom", "pop": 23, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30002, "step": 140700, "time": 4690.0, "wall": "2026-11-30T21:50:57", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30002, "step": 147600, "time": 4920.0, "wall": "2026-11-30T21:51:03", "type": "boom", "pop": 27, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 159900, "time": 5330.0, "wall": "2026-11-30T21:51:14", "type": "crash", "pop": 12, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30002, "step": 163500, "time": 5450.0, "wall": "2026-11-30T21:51:17", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30002, "step": 165300, "time": 5510.0, "wall": "2026-11-30T21:51:19", "type": "crash", "pop": 13, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30002, "step": 167400, "time": 5580.0, "wall": "2026-11-30T21:51:20", "type": "boom", "pop": 20, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30002, "step": 172800, "time": 5760.0, "wall": "2026-11-30T21:51:25", "type": "crash", "pop": 11, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30002, "step": 174600, "time": 5820.0, "wall": "2026-11-30T21:51:27", "type": "boom", "pop": 18, "pop_60s_ago": 11}
+{"condition": "T-dusuk", "seed": 30002, "step": 176700, "time": 5890.0, "wall": "2026-11-30T21:51:28", "type": "crash", "pop": 13, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30002, "step": 180900, "time": 6030.0, "wall": "2026-11-30T21:51:32", "type": "crash", "pop": 10, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 182400, "time": 6080.0, "wall": "2026-11-30T21:51:33", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30002, "step": 184800, "time": 6160.0, "wall": "2026-11-30T21:51:35", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30002, "step": 192600, "time": 6420.0, "wall": "2026-11-30T21:51:41", "type": "boom", "pop": 20, "pop_60s_ago": 12}
+{"condition": "T-dusuk", "seed": 30002, "step": 196200, "time": 6540.0, "wall": "2026-11-30T21:51:45", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30002, "step": 197700, "time": 6590.0, "wall": "2026-11-30T21:51:46", "type": "crash", "pop": 12, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30002, "step": 202800, "time": 6760.0, "wall": "2026-11-30T21:51:50", "type": "crash", "pop": 10, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30002, "step": 204300, "time": 6810.0, "wall": "2026-11-30T21:51:51", "type": "boom", "pop": 17, "pop_60s_ago": 11}
+{"condition": "T-dusuk", "seed": 30002, "step": 207000, "time": 6900.0, "wall": "2026-11-30T21:51:54", "type": "boom", "pop": 18, "pop_60s_ago": 12}
+{"condition": "T-dusuk", "seed": 30003, "step": 3346, "time": 111.533333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30003, "step": 4001, "time": 133.366667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30003, "step": 4121, "time": 137.366667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30003, "step": 4573, "time": 152.433333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30003, "step": 4863, "time": 162.1, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30003, "step": 4897, "time": 163.233333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30003, "step": 5537, "time": 184.566667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30003, "step": 5791, "time": 193.033333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30003, "step": 6141, "time": 204.7, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30003, "step": 6433, "time": 214.433333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30003, "step": 6445, "time": 214.833333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30003, "step": 6689, "time": 222.966667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30003, "step": 7593, "time": 253.1, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30003, "step": 8642, "time": 288.066667, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30003, "step": 9569, "time": 318.966667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30003, "step": 9635, "time": 321.166667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30003, "step": 9703, "time": 323.433333, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30003, "step": 10027, "time": 334.233333, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30003, "step": 10680, "time": 356.0, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30003, "step": 10800, "time": 360.0, "wall": "2026-11-30T21:48:59", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30003, "step": 12600, "time": 420.0, "wall": "2026-11-30T21:49:00", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30003, "step": 14097, "time": 469.9, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30003, "step": 14522, "time": 484.066667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30003, "step": 19076, "time": 635.866667, "wall": "2026-11-30T21:49:07", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30003, "step": 19692, "time": 656.4, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30003, "step": 19852, "time": 661.733333, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30003, "step": 20161, "time": 672.033333, "wall": "2026-11-30T21:49:09", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30003, "step": 22551, "time": 751.7, "wall": "2026-11-30T21:49:11", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30003, "step": 29100, "time": 970.0, "wall": "2026-11-30T21:49:16", "type": "boom", "pop": 25, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30003, "step": 34577, "time": 1152.566667, "wall": "2026-11-30T21:49:22", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30003, "step": 36066, "time": 1202.2, "wall": "2026-11-30T21:49:23", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30003, "step": 60544, "time": 2018.133333, "wall": "2026-11-30T21:49:47", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30003, "step": 65100, "time": 2170.0, "wall": "2026-11-30T21:49:51", "type": "boom", "pop": 24, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30003, "step": 88800, "time": 2960.0, "wall": "2026-11-30T21:50:14", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30003, "step": 92100, "time": 3070.0, "wall": "2026-11-30T21:50:18", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30003, "step": 95100, "time": 3170.0, "wall": "2026-11-30T21:50:20", "type": "crash", "pop": 14, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30003, "step": 97200, "time": 3240.0, "wall": "2026-11-30T21:50:22", "type": "boom", "pop": 20, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30003, "step": 98400, "time": 3280.0, "wall": "2026-11-30T21:50:23", "type": "boom", "pop": 24, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30003, "step": 124500, "time": 4150.0, "wall": "2026-11-30T21:50:48", "type": "crash", "pop": 21, "pop_60s_ago": 34}
+{"condition": "T-dusuk", "seed": 30003, "step": 128100, "time": 4270.0, "wall": "2026-11-30T21:50:51", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30003, "step": 146700, "time": 4890.0, "wall": "2026-11-30T21:51:10", "type": "crash", "pop": 21, "pop_60s_ago": 33}
+{"condition": "T-dusuk", "seed": 30003, "step": 159300, "time": 5310.0, "wall": "2026-11-30T21:51:22", "type": "boom", "pop": 32, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30003, "step": 169200, "time": 5640.0, "wall": "2026-11-30T21:51:31", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30003, "step": 189300, "time": 6310.0, "wall": "2026-11-30T21:51:49", "type": "crash", "pop": 15, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30003, "step": 194700, "time": 6490.0, "wall": "2026-11-30T21:51:54", "type": "crash", "pop": 16, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30003, "step": 195300, "time": 6510.0, "wall": "2026-11-30T21:51:54", "type": "crash", "pop": 18, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30003, "step": 200700, "time": 6690.0, "wall": "2026-11-30T21:51:59", "type": "boom", "pop": 29, "pop_60s_ago": 19}
+{"condition": "T-dusuk", "seed": 30003, "step": 205800, "time": 6860.0, "wall": "2026-11-30T21:52:04", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30003, "step": 207600, "time": 6920.0, "wall": "2026-11-30T21:52:05", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30004, "step": 2192, "time": 73.066667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30004, "step": 2510, "time": 83.666667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30004, "step": 2882, "time": 96.066667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30004, "step": 3154, "time": 105.133333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30004, "step": 3785, "time": 126.166667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30004, "step": 3843, "time": 128.1, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30004, "step": 4393, "time": 146.433333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30004, "step": 4443, "time": 148.1, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30004, "step": 4538, "time": 151.266667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30004, "step": 5577, "time": 185.9, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30004, "step": 6095, "time": 203.166667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30004, "step": 6160, "time": 205.333333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30004, "step": 6308, "time": 210.266667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30004, "step": 6346, "time": 211.533333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30004, "step": 6562, "time": 218.733333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30004, "step": 6925, "time": 230.833333, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30004, "step": 6949, "time": 231.633333, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30004, "step": 11914, "time": 397.133333, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30004, "step": 11994, "time": 399.8, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30004, "step": 12129, "time": 404.3, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30004, "step": 12600, "time": 420.0, "wall": "2026-11-30T21:49:01", "type": "crash", "pop": 19, "pop_60s_ago": 29}
+{"condition": "T-dusuk", "seed": 30004, "step": 13418, "time": 447.266667, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30004, "step": 21817, "time": 727.233333, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30004, "step": 22012, "time": 733.733333, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30004, "step": 22270, "time": 742.333333, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30004, "step": 43015, "time": 1433.833333, "wall": "2026-11-30T21:49:30", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30004, "step": 49101, "time": 1636.7, "wall": "2026-11-30T21:49:36", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30004, "step": 49500, "time": 1650.0, "wall": "2026-11-30T21:49:36", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30004, "step": 56100, "time": 1870.0, "wall": "2026-11-30T21:49:43", "type": "crash", "pop": 17, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30004, "step": 64012, "time": 2133.733333, "wall": "2026-11-30T21:49:50", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30004, "step": 70800, "time": 2360.0, "wall": "2026-11-30T21:49:56", "type": "crash", "pop": 15, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30004, "step": 77100, "time": 2570.0, "wall": "2026-11-30T21:50:02", "type": "crash", "pop": 14, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30004, "step": 79800, "time": 2660.0, "wall": "2026-11-30T21:50:05", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30004, "step": 80808, "time": 2693.6, "wall": "2026-11-30T21:50:06", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30004, "step": 92700, "time": 3090.0, "wall": "2026-11-30T21:50:17", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30004, "step": 95700, "time": 3190.0, "wall": "2026-11-30T21:50:20", "type": "crash", "pop": 18, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30004, "step": 96520, "time": 3217.333333, "wall": "2026-11-30T21:50:21", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30004, "step": 100800, "time": 3360.0, "wall": "2026-11-30T21:50:25", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30004, "step": 112800, "time": 3760.0, "wall": "2026-11-30T21:50:35", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30004, "step": 119100, "time": 3970.0, "wall": "2026-11-30T21:50:41", "type": "crash", "pop": 13, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30004, "step": 121500, "time": 4050.0, "wall": "2026-11-30T21:50:43", "type": "boom", "pop": 17, "pop_60s_ago": 11}
+{"condition": "T-dusuk", "seed": 30004, "step": 133200, "time": 4440.0, "wall": "2026-11-30T21:50:54", "type": "boom", "pop": 21, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30004, "step": 139500, "time": 4650.0, "wall": "2026-11-30T21:50:59", "type": "boom", "pop": 21, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30004, "step": 182100, "time": 6070.0, "wall": "2026-11-30T21:51:35", "type": "crash", "pop": 14, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30004, "step": 191100, "time": 6370.0, "wall": "2026-11-30T21:51:43", "type": "crash", "pop": 12, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30004, "step": 193800, "time": 6460.0, "wall": "2026-11-30T21:51:45", "type": "boom", "pop": 16, "pop_60s_ago": 8}
+{"condition": "T-dusuk", "seed": 30004, "step": 197400, "time": 6580.0, "wall": "2026-11-30T21:51:48", "type": "crash", "pop": 13, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30004, "step": 198900, "time": 6630.0, "wall": "2026-11-30T21:51:49", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30004, "step": 212100, "time": 7070.0, "wall": "2026-11-30T21:52:02", "type": "crash", "pop": 15, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30004, "step": 214200, "time": 7140.0, "wall": "2026-11-30T21:52:04", "type": "boom", "pop": 23, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30005, "step": 2983, "time": 99.433333, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30005, "step": 3207, "time": 106.9, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30005, "step": 3315, "time": 110.5, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30005, "step": 3703, "time": 123.433333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30005, "step": 3791, "time": 126.366667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30005, "step": 3905, "time": 130.166667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30005, "step": 4058, "time": 135.266667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30005, "step": 4100, "time": 136.666667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30005, "step": 4437, "time": 147.9, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30005, "step": 4440, "time": 148.0, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30005, "step": 4500, "time": 150.0, "wall": "2026-11-30T21:48:52", "type": "crash", "pop": 22, "pop_60s_ago": 34}
+{"condition": "T-dusuk", "seed": 30005, "step": 5076, "time": 169.2, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30005, "step": 5328, "time": 177.6, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30005, "step": 5425, "time": 180.833333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30005, "step": 5801, "time": 193.366667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30005, "step": 5868, "time": 195.6, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30005, "step": 6612, "time": 220.4, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30005, "step": 6975, "time": 232.5, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30005, "step": 7591, "time": 253.033333, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30005, "step": 7875, "time": 262.5, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30005, "step": 11654, "time": 388.466667, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30005, "step": 11876, "time": 395.866667, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30005, "step": 22472, "time": 749.066667, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30005, "step": 22541, "time": 751.366667, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30005, "step": 22882, "time": 762.733333, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30005, "step": 26100, "time": 870.0, "wall": "2026-11-30T21:49:13", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30005, "step": 26700, "time": 890.0, "wall": "2026-11-30T21:49:14", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30005, "step": 30348, "time": 1011.6, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30005, "step": 34800, "time": 1160.0, "wall": "2026-11-30T21:49:22", "type": "crash", "pop": 19, "pop_60s_ago": 29}
+{"condition": "T-dusuk", "seed": 30005, "step": 37403, "time": 1246.766667, "wall": "2026-11-30T21:49:25", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30005, "step": 44790, "time": 1493.0, "wall": "2026-11-30T21:49:33", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30005, "step": 53400, "time": 1780.0, "wall": "2026-11-30T21:49:41", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30005, "step": 56700, "time": 1890.0, "wall": "2026-11-30T21:49:45", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30005, "step": 77703, "time": 2590.1, "wall": "2026-11-30T21:50:02", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30005, "step": 81797, "time": 2726.566667, "wall": "2026-11-30T21:50:05", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30005, "step": 91800, "time": 3060.0, "wall": "2026-11-30T21:50:13", "type": "crash", "pop": 16, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30005, "step": 93600, "time": 3120.0, "wall": "2026-11-30T21:50:15", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30005, "step": 132000, "time": 4400.0, "wall": "2026-11-30T21:50:48", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30005, "step": 137700, "time": 4590.0, "wall": "2026-11-30T21:50:54", "type": "boom", "pop": 27, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30005, "step": 139200, "time": 4640.0, "wall": "2026-11-30T21:50:55", "type": "crash", "pop": 15, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30005, "step": 147000, "time": 4900.0, "wall": "2026-11-30T21:51:01", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30005, "step": 156600, "time": 5220.0, "wall": "2026-11-30T21:51:10", "type": "boom", "pop": 22, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30005, "step": 175200, "time": 5840.0, "wall": "2026-11-30T21:51:26", "type": "crash", "pop": 14, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30005, "step": 177000, "time": 5900.0, "wall": "2026-11-30T21:51:27", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30005, "step": 183300, "time": 6110.0, "wall": "2026-11-30T21:51:33", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30005, "step": 187200, "time": 6240.0, "wall": "2026-11-30T21:51:36", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30005, "step": 196500, "time": 6550.0, "wall": "2026-11-30T21:51:43", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30005, "step": 205800, "time": 6860.0, "wall": "2026-11-30T21:51:51", "type": "boom", "pop": 20, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30005, "step": 212100, "time": 7070.0, "wall": "2026-11-30T21:51:56", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 3226, "time": 107.533333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30006, "step": 3600, "time": 120.0, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30006, "step": 3669, "time": 122.3, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30006, "step": 3738, "time": 124.6, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30006, "step": 3785, "time": 126.166667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30006, "step": 3901, "time": 130.033333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30006, "step": 4233, "time": 141.1, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30006, "step": 4500, "time": 150.0, "wall": "2026-11-30T21:48:52", "type": "crash", "pop": 27, "pop_60s_ago": 41}
+{"condition": "T-dusuk", "seed": 30006, "step": 4561, "time": 152.033333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30006, "step": 4675, "time": 155.833333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30006, "step": 4886, "time": 162.866667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30006, "step": 5317, "time": 177.233333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30006, "step": 5418, "time": 180.6, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30006, "step": 5651, "time": 188.366667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30006, "step": 5951, "time": 198.366667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30006, "step": 6325, "time": 210.833333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30006, "step": 6354, "time": 211.8, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 6465, "time": 215.5, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30006, "step": 6482, "time": 216.066667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30006, "step": 9876, "time": 329.2, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30006, "step": 13187, "time": 439.566667, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30006, "step": 14356, "time": 478.533333, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30006, "step": 18844, "time": 628.133333, "wall": "2026-11-30T21:49:07", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30006, "step": 19747, "time": 658.233333, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30006, "step": 20400, "time": 680.0, "wall": "2026-11-30T21:49:08", "type": "crash", "pop": 16, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30006, "step": 22931, "time": 764.366667, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30006, "step": 24900, "time": 830.0, "wall": "2026-11-30T21:49:12", "type": "boom", "pop": 23, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30006, "step": 25800, "time": 860.0, "wall": "2026-11-30T21:49:13", "type": "boom", "pop": 27, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30006, "step": 27547, "time": 918.233333, "wall": "2026-11-30T21:49:15", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30006, "step": 27665, "time": 922.166667, "wall": "2026-11-30T21:49:15", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30006, "step": 28275, "time": 942.5, "wall": "2026-11-30T21:49:16", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30006, "step": 29100, "time": 970.0, "wall": "2026-11-30T21:49:16", "type": "crash", "pop": 17, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30006, "step": 41700, "time": 1390.0, "wall": "2026-11-30T21:49:29", "type": "crash", "pop": 17, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30006, "step": 42404, "time": 1413.466667, "wall": "2026-11-30T21:49:29", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30006, "step": 45900, "time": 1530.0, "wall": "2026-11-30T21:49:33", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 51568, "time": 1718.933333, "wall": "2026-11-30T21:49:38", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30006, "step": 51600, "time": 1720.0, "wall": "2026-11-30T21:49:38", "type": "crash", "pop": 13, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30006, "step": 53400, "time": 1780.0, "wall": "2026-11-30T21:49:39", "type": "boom", "pop": 20, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30006, "step": 66600, "time": 2220.0, "wall": "2026-11-30T21:49:53", "type": "crash", "pop": 18, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30006, "step": 71100, "time": 2370.0, "wall": "2026-11-30T21:49:58", "type": "boom", "pop": 24, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30006, "step": 78600, "time": 2620.0, "wall": "2026-11-30T21:50:05", "type": "crash", "pop": 15, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30006, "step": 80400, "time": 2680.0, "wall": "2026-11-30T21:50:07", "type": "boom", "pop": 24, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30006, "step": 84000, "time": 2800.0, "wall": "2026-11-30T21:50:10", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30006, "step": 93300, "time": 3110.0, "wall": "2026-11-30T21:50:19", "type": "crash", "pop": 14, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30006, "step": 95400, "time": 3180.0, "wall": "2026-11-30T21:50:21", "type": "boom", "pop": 20, "pop_60s_ago": 12}
+{"condition": "T-dusuk", "seed": 30006, "step": 96600, "time": 3220.0, "wall": "2026-11-30T21:50:22", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 103200, "time": 3440.0, "wall": "2026-11-30T21:50:28", "type": "crash", "pop": 14, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30006, "step": 105600, "time": 3520.0, "wall": "2026-11-30T21:50:29", "type": "boom", "pop": 21, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30006, "step": 125700, "time": 4190.0, "wall": "2026-11-30T21:50:48", "type": "boom", "pop": 24, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30006, "step": 129000, "time": 4300.0, "wall": "2026-11-30T21:50:51", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30006, "step": 131400, "time": 4380.0, "wall": "2026-11-30T21:50:53", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30006, "step": 147900, "time": 4930.0, "wall": "2026-11-30T21:51:08", "type": "crash", "pop": 16, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30006, "step": 149700, "time": 4990.0, "wall": "2026-11-30T21:51:10", "type": "boom", "pop": 27, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 151500, "time": 5050.0, "wall": "2026-11-30T21:51:11", "type": "crash", "pop": 16, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30006, "step": 154500, "time": 5150.0, "wall": "2026-11-30T21:51:14", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30006, "step": 155100, "time": 5170.0, "wall": "2026-11-30T21:51:14", "type": "boom", "pop": 26, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 166200, "time": 5540.0, "wall": "2026-11-30T21:51:25", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 197700, "time": 6590.0, "wall": "2026-11-30T21:51:53", "type": "boom", "pop": 29, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30006, "step": 209400, "time": 6980.0, "wall": "2026-11-30T21:52:03", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30006, "step": 213900, "time": 7130.0, "wall": "2026-11-30T21:52:08", "type": "crash", "pop": 15, "pop_60s_ago": 23}
+{"condition": "T-dusuk", "seed": 30007, "step": 2729, "time": 90.966667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30007, "step": 2858, "time": 95.266667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30007, "step": 3055, "time": 101.833333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30007, "step": 3271, "time": 109.033333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30007, "step": 3284, "time": 109.466667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30007, "step": 3498, "time": 116.6, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30007, "step": 4008, "time": 133.6, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30007, "step": 4096, "time": 136.533333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30007, "step": 4145, "time": 138.166667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30007, "step": 4191, "time": 139.7, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30007, "step": 4200, "time": 140.0, "wall": "2026-11-30T21:48:52", "type": "crash", "pop": 26, "pop_60s_ago": 39}
+{"condition": "T-dusuk", "seed": 30007, "step": 4345, "time": 144.833333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30007, "step": 5063, "time": 168.766667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30007, "step": 5360, "time": 178.666667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30007, "step": 6100, "time": 203.333333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30007, "step": 6117, "time": 203.9, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30007, "step": 6183, "time": 206.1, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30007, "step": 6243, "time": 208.1, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30007, "step": 6600, "time": 220.0, "wall": "2026-11-30T21:48:55", "type": "crash", "pop": 18, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30007, "step": 6698, "time": 223.266667, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30007, "step": 7840, "time": 261.333333, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30007, "step": 12517, "time": 417.233333, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30007, "step": 13897, "time": 463.233333, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30007, "step": 16300, "time": 543.333333, "wall": "2026-11-30T21:49:04", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30007, "step": 16348, "time": 544.933333, "wall": "2026-11-30T21:49:04", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30007, "step": 22236, "time": 741.2, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30007, "step": 26310, "time": 877.0, "wall": "2026-11-30T21:49:13", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30007, "step": 31622, "time": 1054.066667, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30007, "step": 32700, "time": 1090.0, "wall": "2026-11-30T21:49:20", "type": "crash", "pop": 17, "pop_60s_ago": 28}
+{"condition": "T-dusuk", "seed": 30007, "step": 42685, "time": 1422.833333, "wall": "2026-11-30T21:49:29", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30007, "step": 46677, "time": 1555.9, "wall": "2026-11-30T21:49:33", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30007, "step": 62273, "time": 2075.766667, "wall": "2026-11-30T21:49:48", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30007, "step": 85800, "time": 2860.0, "wall": "2026-11-30T21:50:09", "type": "crash", "pop": 17, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30007, "step": 89400, "time": 2980.0, "wall": "2026-11-30T21:50:12", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30007, "step": 95700, "time": 3190.0, "wall": "2026-11-30T21:50:18", "type": "crash", "pop": 15, "pop_60s_ago": 25}
+{"condition": "T-dusuk", "seed": 30007, "step": 100200, "time": 3340.0, "wall": "2026-11-30T21:50:22", "type": "boom", "pop": 27, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30007, "step": 101100, "time": 3370.0, "wall": "2026-11-30T21:50:23", "type": "boom", "pop": 32, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30007, "step": 103500, "time": 3450.0, "wall": "2026-11-30T21:50:24", "type": "crash", "pop": 21, "pop_60s_ago": 33}
+{"condition": "T-dusuk", "seed": 30007, "step": 104700, "time": 3490.0, "wall": "2026-11-30T21:50:25", "type": "crash", "pop": 21, "pop_60s_ago": 32}
+{"condition": "T-dusuk", "seed": 30007, "step": 110100, "time": 3670.0, "wall": "2026-11-30T21:50:30", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30007, "step": 116700, "time": 3890.0, "wall": "2026-11-30T21:50:36", "type": "crash", "pop": 15, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30007, "step": 118800, "time": 3960.0, "wall": "2026-11-30T21:50:38", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30007, "step": 133200, "time": 4440.0, "wall": "2026-11-30T21:50:51", "type": "boom", "pop": 27, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30007, "step": 144000, "time": 4800.0, "wall": "2026-11-30T21:51:01", "type": "crash", "pop": 15, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30007, "step": 147300, "time": 4910.0, "wall": "2026-11-30T21:51:04", "type": "boom", "pop": 24, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30007, "step": 168900, "time": 5630.0, "wall": "2026-11-30T21:51:25", "type": "crash", "pop": 16, "pop_60s_ago": 25}
+{"condition": "T-dusuk", "seed": 30007, "step": 185700, "time": 6190.0, "wall": "2026-11-30T21:51:40", "type": "boom", "pop": 30, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30007, "step": 192000, "time": 6400.0, "wall": "2026-11-30T21:51:46", "type": "crash", "pop": 12, "pop_60s_ago": 22}
+{"condition": "T-dusuk", "seed": 30007, "step": 193800, "time": 6460.0, "wall": "2026-11-30T21:51:48", "type": "boom", "pop": 22, "pop_60s_ago": 12}
+{"condition": "T-dusuk", "seed": 30008, "step": 2816, "time": 93.866667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30008, "step": 3329, "time": 110.966667, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30008, "step": 3451, "time": 115.033333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30008, "step": 3608, "time": 120.266667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30008, "step": 3846, "time": 128.2, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30008, "step": 3905, "time": 130.166667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30008, "step": 3985, "time": 132.833333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30008, "step": 4124, "time": 137.466667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30008, "step": 4156, "time": 138.533333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30008, "step": 4781, "time": 159.366667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30008, "step": 4837, "time": 161.233333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30008, "step": 4869, "time": 162.3, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30008, "step": 5100, "time": 170.0, "wall": "2026-11-30T21:48:52", "type": "crash", "pop": 21, "pop_60s_ago": 34}
+{"condition": "T-dusuk", "seed": 30008, "step": 5437, "time": 181.233333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30008, "step": 5804, "time": 193.466667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30008, "step": 5852, "time": 195.066667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30008, "step": 6116, "time": 203.866667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30008, "step": 6300, "time": 210.0, "wall": "2026-11-30T21:48:53", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30008, "step": 7399, "time": 246.633333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30008, "step": 8463, "time": 282.1, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30008, "step": 15146, "time": 504.866667, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30008, "step": 15300, "time": 510.0, "wall": "2026-11-30T21:49:02", "type": "crash", "pop": 17, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30008, "step": 15372, "time": 512.4, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30008, "step": 15797, "time": 526.566667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30008, "step": 15827, "time": 527.566667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30008, "step": 16142, "time": 538.066667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30008, "step": 18000, "time": 600.0, "wall": "2026-11-30T21:49:05", "type": "boom", "pop": 23, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30008, "step": 22246, "time": 741.533333, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30008, "step": 24211, "time": 807.033333, "wall": "2026-11-30T21:49:12", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30008, "step": 29574, "time": 985.8, "wall": "2026-11-30T21:49:17", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30008, "step": 30991, "time": 1033.033333, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30008, "step": 35571, "time": 1185.7, "wall": "2026-11-30T21:49:22", "type": "lineage_extinct", "root": 4}
+{"condition": "T-dusuk", "seed": 30008, "step": 36300, "time": 1210.0, "wall": "2026-11-30T21:49:23", "type": "crash", "pop": 18, "pop_60s_ago": 29}
+{"condition": "T-dusuk", "seed": 30008, "step": 52500, "time": 1750.0, "wall": "2026-11-30T21:49:40", "type": "crash", "pop": 22, "pop_60s_ago": 35}
+{"condition": "T-dusuk", "seed": 30008, "step": 53283, "time": 1776.1, "wall": "2026-11-30T21:49:41", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30008, "step": 92100, "time": 3070.0, "wall": "2026-11-30T21:50:21", "type": "boom", "pop": 35, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30008, "step": 161100, "time": 5370.0, "wall": "2026-11-30T21:51:31", "type": "boom", "pop": 32, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30008, "step": 193800, "time": 6460.0, "wall": "2026-11-30T21:52:05", "type": "boom", "pop": 37, "pop_60s_ago": 21}
+{"condition": "T-dusuk", "seed": 30008, "step": 211800, "time": 7060.0, "wall": "2026-11-30T21:52:23", "type": "crash", "pop": 22, "pop_60s_ago": 35}
+{"condition": "T-dusuk", "seed": 30009, "step": 2875, "time": 95.833333, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 7}
+{"condition": "T-dusuk", "seed": 30009, "step": 3478, "time": 115.933333, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 27}
+{"condition": "T-dusuk", "seed": 30009, "step": 3507, "time": 116.9, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 23}
+{"condition": "T-dusuk", "seed": 30009, "step": 3737, "time": 124.566667, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 25}
+{"condition": "T-dusuk", "seed": 30009, "step": 3765, "time": 125.5, "wall": "2026-11-30T21:48:51", "type": "lineage_extinct", "root": 11}
+{"condition": "T-dusuk", "seed": 30009, "step": 4136, "time": 137.866667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 18}
+{"condition": "T-dusuk", "seed": 30009, "step": 4207, "time": 140.233333, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 9}
+{"condition": "T-dusuk", "seed": 30009, "step": 5125, "time": 170.833333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 26}
+{"condition": "T-dusuk", "seed": 30009, "step": 5182, "time": 172.733333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 5}
+{"condition": "T-dusuk", "seed": 30009, "step": 5277, "time": 175.9, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 8}
+{"condition": "T-dusuk", "seed": 30009, "step": 5354, "time": 178.466667, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 3}
+{"condition": "T-dusuk", "seed": 30009, "step": 5400, "time": 180.0, "wall": "2026-11-30T21:48:53", "type": "crash", "pop": 24, "pop_60s_ago": 37}
+{"condition": "T-dusuk", "seed": 30009, "step": 5511, "time": 183.7, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 6}
+{"condition": "T-dusuk", "seed": 30009, "step": 5647, "time": 188.233333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 22}
+{"condition": "T-dusuk", "seed": 30009, "step": 5727, "time": 190.9, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 28}
+{"condition": "T-dusuk", "seed": 30009, "step": 5773, "time": 192.433333, "wall": "2026-11-30T21:48:53", "type": "lineage_extinct", "root": 20}
+{"condition": "T-dusuk", "seed": 30009, "step": 5998, "time": 199.933333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 19}
+{"condition": "T-dusuk", "seed": 30009, "step": 6715, "time": 223.833333, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 17}
+{"condition": "T-dusuk", "seed": 30009, "step": 6914, "time": 230.466667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 10}
+{"condition": "T-dusuk", "seed": 30009, "step": 7050, "time": 235.0, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 21}
+{"condition": "T-dusuk", "seed": 30009, "step": 7175, "time": 239.166667, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 1}
+{"condition": "T-dusuk", "seed": 30009, "step": 8045, "time": 268.166667, "wall": "2026-11-30T21:48:56", "type": "lineage_extinct", "root": 2}
+{"condition": "T-dusuk", "seed": 30009, "step": 8100, "time": 270.0, "wall": "2026-11-30T21:48:56", "type": "crash", "pop": 12, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30009, "step": 11246, "time": 374.866667, "wall": "2026-11-30T21:48:59", "type": "lineage_extinct", "root": 15}
+{"condition": "T-dusuk", "seed": 30009, "step": 11615, "time": 387.166667, "wall": "2026-11-30T21:48:59", "type": "lineage_extinct", "root": 0}
+{"condition": "T-dusuk", "seed": 30009, "step": 11682, "time": 389.4, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 24}
+{"condition": "T-dusuk", "seed": 30009, "step": 13391, "time": 446.366667, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 12}
+{"condition": "T-dusuk", "seed": 30009, "step": 14700, "time": 490.0, "wall": "2026-11-30T21:49:03", "type": "boom", "pop": 21, "pop_60s_ago": 13}
+{"condition": "T-dusuk", "seed": 30009, "step": 17479, "time": 582.633333, "wall": "2026-11-30T21:49:06", "type": "lineage_extinct", "root": 14}
+{"condition": "T-dusuk", "seed": 30009, "step": 21730, "time": 724.333333, "wall": "2026-11-30T21:49:11", "type": "lineage_extinct", "root": 16}
+{"condition": "T-dusuk", "seed": 30009, "step": 36732, "time": 1224.4, "wall": "2026-11-30T21:49:25", "type": "lineage_extinct", "root": 13}
+{"condition": "T-dusuk", "seed": 30009, "step": 37200, "time": 1240.0, "wall": "2026-11-30T21:49:26", "type": "crash", "pop": 12, "pop_60s_ago": 20}
+{"condition": "T-dusuk", "seed": 30009, "step": 39600, "time": 1320.0, "wall": "2026-11-30T21:49:28", "type": "boom", "pop": 18, "pop_60s_ago": 9}
+{"condition": "T-dusuk", "seed": 30009, "step": 40800, "time": 1360.0, "wall": "2026-11-30T21:49:29", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30009, "step": 45000, "time": 1500.0, "wall": "2026-11-30T21:49:33", "type": "crash", "pop": 16, "pop_60s_ago": 26}
+{"condition": "T-dusuk", "seed": 30009, "step": 47700, "time": 1590.0, "wall": "2026-11-30T21:49:36", "type": "boom", "pop": 21, "pop_60s_ago": 14}
+{"condition": "T-dusuk", "seed": 30009, "step": 56700, "time": 1890.0, "wall": "2026-11-30T21:49:45", "type": "boom", "pop": 29, "pop_60s_ago": 19}
+{"condition": "T-dusuk", "seed": 30009, "step": 59400, "time": 1980.0, "wall": "2026-11-30T21:49:48", "type": "crash", "pop": 19, "pop_60s_ago": 32}
+{"condition": "T-dusuk", "seed": 30009, "step": 62100, "time": 2070.0, "wall": "2026-11-30T21:49:51", "type": "boom", "pop": 24, "pop_60s_ago": 15}
+{"condition": "T-dusuk", "seed": 30009, "step": 70800, "time": 2360.0, "wall": "2026-11-30T21:49:59", "type": "crash", "pop": 16, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30009, "step": 89400, "time": 2980.0, "wall": "2026-11-30T21:50:15", "type": "crash", "pop": 19, "pop_60s_ago": 29}
+{"condition": "T-dusuk", "seed": 30009, "step": 97500, "time": 3250.0, "wall": "2026-11-30T21:50:23", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30009, "step": 107100, "time": 3570.0, "wall": "2026-11-30T21:50:32", "type": "crash", "pop": 15, "pop_60s_ago": 24}
+{"condition": "T-dusuk", "seed": 30009, "step": 109800, "time": 3660.0, "wall": "2026-11-30T21:50:35", "type": "boom", "pop": 26, "pop_60s_ago": 17}
+{"condition": "T-dusuk", "seed": 30009, "step": 121200, "time": 4040.0, "wall": "2026-11-30T21:50:46", "type": "crash", "pop": 18, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30009, "step": 123300, "time": 4110.0, "wall": "2026-11-30T21:50:48", "type": "boom", "pop": 26, "pop_60s_ago": 16}
+{"condition": "T-dusuk", "seed": 30009, "step": 140700, "time": 4690.0, "wall": "2026-11-30T21:51:05", "type": "boom", "pop": 28, "pop_60s_ago": 18}
+{"condition": "T-dusuk", "seed": 30009, "step": 143400, "time": 4780.0, "wall": "2026-11-30T21:51:07", "type": "crash", "pop": 17, "pop_60s_ago": 27}
+{"condition": "T-dusuk", "seed": 30009, "step": 166149, "time": 5538.3, "wall": "2026-11-30T21:51:29", "type": "lineage_extinct", "root": 29}
+{"condition": "T-dusuk", "seed": 30009, "step": 184200, "time": 6140.0, "wall": "2026-11-30T21:51:44", "type": "boom", "pop": 25, "pop_60s_ago": 16}
+{"condition": "T-orta", "seed": 30000, "step": 2356, "time": 78.533333, "wall": "2026-11-30T21:48:50", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30000, "step": 3482, "time": 116.066667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30000, "step": 3494, "time": 116.466667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30000, "step": 3677, "time": 122.566667, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30000, "step": 3780, "time": 126.0, "wall": "2026-11-30T21:48:52", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30000, "step": 5156, "time": 171.866667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30000, "step": 5342, "time": 178.066667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30000, "step": 5373, "time": 179.1, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30000, "step": 5529, "time": 184.3, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30000, "step": 5595, "time": 186.5, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30000, "step": 9579, "time": 319.3, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30000, "step": 9721, "time": 324.033333, "wall": "2026-11-30T21:49:01", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30000, "step": 10940, "time": 364.666667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30000, "step": 11275, "time": 375.833333, "wall": "2026-11-30T21:49:04", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30000, "step": 17058, "time": 568.6, "wall": "2026-11-30T21:49:12", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30000, "step": 17979, "time": 599.3, "wall": "2026-11-30T21:49:14", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30000, "step": 19658, "time": 655.266667, "wall": "2026-11-30T21:49:16", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30000, "step": 20447, "time": 681.566667, "wall": "2026-11-30T21:49:17", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30000, "step": 24853, "time": 828.433333, "wall": "2026-11-30T21:49:23", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30000, "step": 41314, "time": 1377.133333, "wall": "2026-11-30T21:49:48", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30000, "step": 43058, "time": 1435.266667, "wall": "2026-11-30T21:49:50", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30000, "step": 43805, "time": 1460.166667, "wall": "2026-11-30T21:49:51", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30000, "step": 45263, "time": 1508.766667, "wall": "2026-11-30T21:49:53", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30000, "step": 48085, "time": 1602.833333, "wall": "2026-11-30T21:49:57", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30000, "step": 48490, "time": 1616.333333, "wall": "2026-11-30T21:49:58", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30000, "step": 49705, "time": 1656.833333, "wall": "2026-11-30T21:50:00", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30000, "step": 58761, "time": 1958.7, "wall": "2026-11-30T21:50:13", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30000, "step": 60737, "time": 2024.566667, "wall": "2026-11-30T21:50:16", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30000, "step": 63000, "time": 2100.0, "wall": "2026-11-30T21:50:19", "type": "crash", "pop": 32, "pop_60s_ago": 49}
+{"condition": "T-orta", "seed": 30000, "step": 89727, "time": 2990.9, "wall": "2026-11-30T21:50:57", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30001, "step": 5818, "time": 193.933333, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30001, "step": 7243, "time": 241.433333, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30001, "step": 7475, "time": 249.166667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30001, "step": 7998, "time": 266.6, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30001, "step": 10509, "time": 350.3, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30001, "step": 11734, "time": 391.133333, "wall": "2026-11-30T21:49:04", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30001, "step": 17057, "time": 568.566667, "wall": "2026-11-30T21:49:12", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30001, "step": 17065, "time": 568.833333, "wall": "2026-11-30T21:49:12", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30001, "step": 17682, "time": 589.4, "wall": "2026-11-30T21:49:13", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30001, "step": 18274, "time": 609.133333, "wall": "2026-11-30T21:49:14", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30001, "step": 20438, "time": 681.266667, "wall": "2026-11-30T21:49:16", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30001, "step": 21704, "time": 723.466667, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30001, "step": 22570, "time": 752.333333, "wall": "2026-11-30T21:49:20", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30001, "step": 23851, "time": 795.033333, "wall": "2026-11-30T21:49:22", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30001, "step": 24122, "time": 804.066667, "wall": "2026-11-30T21:49:22", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30001, "step": 25786, "time": 859.533333, "wall": "2026-11-30T21:49:25", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30001, "step": 27367, "time": 912.233333, "wall": "2026-11-30T21:49:27", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30001, "step": 28449, "time": 948.3, "wall": "2026-11-30T21:49:28", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30001, "step": 35186, "time": 1172.866667, "wall": "2026-11-30T21:49:38", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30001, "step": 35945, "time": 1198.166667, "wall": "2026-11-30T21:49:40", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30001, "step": 36034, "time": 1201.133333, "wall": "2026-11-30T21:49:40", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30001, "step": 36142, "time": 1204.733333, "wall": "2026-11-30T21:49:40", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30001, "step": 36533, "time": 1217.766667, "wall": "2026-11-30T21:49:40", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30001, "step": 36807, "time": 1226.9, "wall": "2026-11-30T21:49:41", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30001, "step": 44547, "time": 1484.9, "wall": "2026-11-30T21:49:53", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30001, "step": 46043, "time": 1534.766667, "wall": "2026-11-30T21:49:55", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30001, "step": 46333, "time": 1544.433333, "wall": "2026-11-30T21:49:56", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30001, "step": 47072, "time": 1569.066667, "wall": "2026-11-30T21:49:57", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30001, "step": 48439, "time": 1614.633333, "wall": "2026-11-30T21:49:59", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30002, "step": 4845, "time": 161.5, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30002, "step": 4845, "time": 161.5, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30002, "step": 4937, "time": 164.566667, "wall": "2026-11-30T21:48:54", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30002, "step": 6920, "time": 230.666667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30002, "step": 7346, "time": 244.866667, "wall": "2026-11-30T21:48:57", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30002, "step": 8270, "time": 275.666667, "wall": "2026-11-30T21:48:59", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30002, "step": 8873, "time": 295.766667, "wall": "2026-11-30T21:48:59", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30002, "step": 10480, "time": 349.333333, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30002, "step": 10496, "time": 349.866667, "wall": "2026-11-30T21:49:02", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30002, "step": 11172, "time": 372.4, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30002, "step": 11243, "time": 374.766667, "wall": "2026-11-30T21:49:03", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30002, "step": 13180, "time": 439.333333, "wall": "2026-11-30T21:49:05", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30002, "step": 14689, "time": 489.633333, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30002, "step": 17124, "time": 570.8, "wall": "2026-11-30T21:49:11", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30002, "step": 19144, "time": 638.133333, "wall": "2026-11-30T21:49:14", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30002, "step": 19554, "time": 651.8, "wall": "2026-11-30T21:49:14", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30002, "step": 23071, "time": 769.033333, "wall": "2026-11-30T21:49:19", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30002, "step": 23095, "time": 769.833333, "wall": "2026-11-30T21:49:19", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30002, "step": 28100, "time": 936.666667, "wall": "2026-11-30T21:49:26", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30002, "step": 31667, "time": 1055.566667, "wall": "2026-11-30T21:49:30", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30002, "step": 31991, "time": 1066.366667, "wall": "2026-11-30T21:49:31", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30002, "step": 36915, "time": 1230.5, "wall": "2026-11-30T21:49:37", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30002, "step": 37506, "time": 1250.2, "wall": "2026-11-30T21:49:38", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30002, "step": 38806, "time": 1293.533333, "wall": "2026-11-30T21:49:40", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30002, "step": 46177, "time": 1539.233333, "wall": "2026-11-30T21:49:51", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30002, "step": 47972, "time": 1599.066667, "wall": "2026-11-30T21:49:54", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30002, "step": 58060, "time": 1935.333333, "wall": "2026-11-30T21:50:07", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30002, "step": 59036, "time": 1967.866667, "wall": "2026-11-30T21:50:09", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30002, "step": 159246, "time": 5308.2, "wall": "2026-11-30T21:52:32", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30002, "step": 180900, "time": 6030.0, "wall": "2026-11-30T21:53:02", "type": "crash", "pop": 33, "pop_60s_ago": 53}
+{"condition": "T-orta", "seed": 30002, "step": 183000, "time": 6100.0, "wall": "2026-11-30T21:53:05", "type": "boom", "pop": 51, "pop_60s_ago": 34}
+{"condition": "T-orta", "seed": 30003, "step": 5277, "time": 175.9, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30003, "step": 5541, "time": 184.7, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30003, "step": 5799, "time": 193.3, "wall": "2026-11-30T21:48:55", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30003, "step": 7797, "time": 259.9, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30003, "step": 7910, "time": 263.666667, "wall": "2026-11-30T21:48:58", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30003, "step": 8808, "time": 293.6, "wall": "2026-11-30T21:48:59", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30003, "step": 9275, "time": 309.166667, "wall": "2026-11-30T21:49:00", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30003, "step": 15726, "time": 524.2, "wall": "2026-11-30T21:49:08", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30003, "step": 16292, "time": 543.066667, "wall": "2026-11-30T21:49:09", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30003, "step": 17010, "time": 567.0, "wall": "2026-11-30T21:49:10", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30003, "step": 18028, "time": 600.933333, "wall": "2026-11-30T21:49:11", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30003, "step": 18092, "time": 603.066667, "wall": "2026-11-30T21:49:12", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30003, "step": 22444, "time": 748.133333, "wall": "2026-11-30T21:49:17", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30003, "step": 22923, "time": 764.1, "wall": "2026-11-30T21:49:18", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30003, "step": 23940, "time": 798.0, "wall": "2026-11-30T21:49:19", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30003, "step": 30625, "time": 1020.833333, "wall": "2026-11-30T21:49:28", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30003, "step": 30796, "time": 1026.533333, "wall": "2026-11-30T21:49:28", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30003, "step": 32479, "time": 1082.633333, "wall": "2026-11-30T21:49:30", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30003, "step": 39121, "time": 1304.033333, "wall": "2026-11-30T21:49:39", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30003, "step": 41145, "time": 1371.5, "wall": "2026-11-30T21:49:42", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30003, "step": 49684, "time": 1656.133333, "wall": "2026-11-30T21:49:54", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30003, "step": 51535, "time": 1717.833333, "wall": "2026-11-30T21:49:56", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30003, "step": 64490, "time": 2149.666667, "wall": "2026-11-30T21:50:15", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30003, "step": 66704, "time": 2223.466667, "wall": "2026-11-30T21:50:17", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30003, "step": 71330, "time": 2377.666667, "wall": "2026-11-30T21:50:24", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30003, "step": 73159, "time": 2438.633333, "wall": "2026-11-30T21:50:26", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30003, "step": 76195, "time": 2539.833333, "wall": "2026-11-30T21:50:31", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30003, "step": 84976, "time": 2832.533333, "wall": "2026-11-30T21:50:44", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30003, "step": 103879, "time": 3462.633333, "wall": "2026-11-30T21:51:14", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30004, "step": 5657, "time": 188.566667, "wall": "2026-11-30T21:52:07", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30004, "step": 6073, "time": 202.433333, "wall": "2026-11-30T21:52:08", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30004, "step": 7077, "time": 235.9, "wall": "2026-11-30T21:52:09", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30004, "step": 7178, "time": 239.266667, "wall": "2026-11-30T21:52:09", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30004, "step": 7614, "time": 253.8, "wall": "2026-11-30T21:52:10", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30004, "step": 8681, "time": 289.366667, "wall": "2026-11-30T21:52:11", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30004, "step": 9218, "time": 307.266667, "wall": "2026-11-30T21:52:12", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30004, "step": 9727, "time": 324.233333, "wall": "2026-11-30T21:52:12", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30004, "step": 11388, "time": 379.6, "wall": "2026-11-30T21:52:15", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30004, "step": 12788, "time": 426.266667, "wall": "2026-11-30T21:52:17", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30004, "step": 15154, "time": 505.133333, "wall": "2026-11-30T21:52:20", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30004, "step": 19656, "time": 655.2, "wall": "2026-11-30T21:52:26", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30004, "step": 20414, "time": 680.466667, "wall": "2026-11-30T21:52:27", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30004, "step": 21222, "time": 707.4, "wall": "2026-11-30T21:52:28", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30004, "step": 21942, "time": 731.4, "wall": "2026-11-30T21:52:29", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30004, "step": 28037, "time": 934.566667, "wall": "2026-11-30T21:52:37", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30004, "step": 28220, "time": 940.666667, "wall": "2026-11-30T21:52:37", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30004, "step": 34034, "time": 1134.466667, "wall": "2026-11-30T21:52:45", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30004, "step": 36677, "time": 1222.566667, "wall": "2026-11-30T21:52:49", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30004, "step": 40476, "time": 1349.2, "wall": "2026-11-30T21:52:54", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30004, "step": 43032, "time": 1434.4, "wall": "2026-11-30T21:52:58", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30004, "step": 43275, "time": 1442.5, "wall": "2026-11-30T21:52:58", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30004, "step": 54900, "time": 1830.0, "wall": "2026-11-30T21:53:14", "type": "boom", "pop": 53, "pop_60s_ago": 35}
+{"condition": "T-orta", "seed": 30004, "step": 60663, "time": 2022.1, "wall": "2026-11-30T21:53:22", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30004, "step": 61834, "time": 2061.133333, "wall": "2026-11-30T21:53:24", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30004, "step": 64371, "time": 2145.7, "wall": "2026-11-30T21:53:27", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30004, "step": 65675, "time": 2189.166667, "wall": "2026-11-30T21:53:29", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30004, "step": 72704, "time": 2423.466667, "wall": "2026-11-30T21:53:38", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30004, "step": 78283, "time": 2609.433333, "wall": "2026-11-30T21:53:46", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30004, "step": 113404, "time": 3780.133333, "wall": "2026-11-30T21:54:36", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30005, "step": 2135, "time": 71.166667, "wall": "2026-11-30T21:52:04", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30005, "step": 5072, "time": 169.066667, "wall": "2026-11-30T21:52:09", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30005, "step": 5351, "time": 178.366667, "wall": "2026-11-30T21:52:09", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30005, "step": 5598, "time": 186.6, "wall": "2026-11-30T21:52:09", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30005, "step": 6057, "time": 201.9, "wall": "2026-11-30T21:52:10", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30005, "step": 9851, "time": 328.366667, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30005, "step": 10024, "time": 334.133333, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30005, "step": 10271, "time": 342.366667, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30005, "step": 12809, "time": 426.966667, "wall": "2026-11-30T21:52:20", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30005, "step": 13921, "time": 464.033333, "wall": "2026-11-30T21:52:21", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30005, "step": 14059, "time": 468.633333, "wall": "2026-11-30T21:52:21", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30005, "step": 14398, "time": 479.933333, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30005, "step": 15020, "time": 500.666667, "wall": "2026-11-30T21:52:23", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30005, "step": 15161, "time": 505.366667, "wall": "2026-11-30T21:52:23", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30005, "step": 15715, "time": 523.833333, "wall": "2026-11-30T21:52:23", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30005, "step": 15974, "time": 532.466667, "wall": "2026-11-30T21:52:24", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30005, "step": 16696, "time": 556.533333, "wall": "2026-11-30T21:52:24", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30005, "step": 26749, "time": 891.633333, "wall": "2026-11-30T21:52:39", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30005, "step": 26969, "time": 898.966667, "wall": "2026-11-30T21:52:39", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30005, "step": 32967, "time": 1098.9, "wall": "2026-11-30T21:52:47", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30005, "step": 33883, "time": 1129.433333, "wall": "2026-11-30T21:52:48", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30005, "step": 34507, "time": 1150.233333, "wall": "2026-11-30T21:52:49", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30005, "step": 35793, "time": 1193.1, "wall": "2026-11-30T21:52:51", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30005, "step": 47360, "time": 1578.666667, "wall": "2026-11-30T21:53:06", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30005, "step": 71013, "time": 2367.1, "wall": "2026-11-30T21:53:39", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30005, "step": 71941, "time": 2398.033333, "wall": "2026-11-30T21:53:40", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30005, "step": 81552, "time": 2718.4, "wall": "2026-11-30T21:53:53", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30005, "step": 86233, "time": 2874.433333, "wall": "2026-11-30T21:54:00", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30005, "step": 91526, "time": 3050.866667, "wall": "2026-11-30T21:54:07", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30005, "step": 208500, "time": 6950.0, "wall": "2026-11-30T21:56:42", "type": "crash", "pop": 30, "pop_60s_ago": 45}
+{"condition": "T-orta", "seed": 30006, "step": 3883, "time": 129.433333, "wall": "2026-11-30T21:52:11", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30006, "step": 7017, "time": 233.9, "wall": "2026-11-30T21:52:15", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30006, "step": 8468, "time": 282.266667, "wall": "2026-11-30T21:52:17", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30006, "step": 9420, "time": 314.0, "wall": "2026-11-30T21:52:18", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30006, "step": 9433, "time": 314.433333, "wall": "2026-11-30T21:52:18", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30006, "step": 11328, "time": 377.6, "wall": "2026-11-30T21:52:21", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30006, "step": 11786, "time": 392.866667, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30006, "step": 12094, "time": 403.133333, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30006, "step": 12143, "time": 404.766667, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30006, "step": 14027, "time": 467.566667, "wall": "2026-11-30T21:52:25", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30006, "step": 16866, "time": 562.2, "wall": "2026-11-30T21:52:28", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30006, "step": 17850, "time": 595.0, "wall": "2026-11-30T21:52:30", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30006, "step": 18662, "time": 622.066667, "wall": "2026-11-30T21:52:31", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30006, "step": 20318, "time": 677.266667, "wall": "2026-11-30T21:52:33", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30006, "step": 24612, "time": 820.4, "wall": "2026-11-30T21:52:39", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30006, "step": 27076, "time": 902.533333, "wall": "2026-11-30T21:52:42", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30006, "step": 34144, "time": 1138.133333, "wall": "2026-11-30T21:52:52", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30006, "step": 46480, "time": 1549.333333, "wall": "2026-11-30T21:53:09", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30006, "step": 47473, "time": 1582.433333, "wall": "2026-11-30T21:53:10", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30006, "step": 54418, "time": 1813.933333, "wall": "2026-11-30T21:53:19", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30006, "step": 58087, "time": 1936.233333, "wall": "2026-11-30T21:53:25", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30006, "step": 58390, "time": 1946.333333, "wall": "2026-11-30T21:53:25", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30006, "step": 58911, "time": 1963.7, "wall": "2026-11-30T21:53:26", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30006, "step": 68818, "time": 2293.933333, "wall": "2026-11-30T21:53:40", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30006, "step": 70064, "time": 2335.466667, "wall": "2026-11-30T21:53:41", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30006, "step": 81193, "time": 2706.433333, "wall": "2026-11-30T21:53:57", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30006, "step": 86409, "time": 2880.3, "wall": "2026-11-30T21:54:04", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30006, "step": 95498, "time": 3183.266667, "wall": "2026-11-30T21:54:19", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30006, "step": 97379, "time": 3245.966667, "wall": "2026-11-30T21:54:22", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30006, "step": 160200, "time": 5340.0, "wall": "2026-11-30T21:55:52", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-orta", "seed": 30007, "step": 5912, "time": 197.066667, "wall": "2026-11-30T21:52:17", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30007, "step": 6571, "time": 219.033333, "wall": "2026-11-30T21:52:18", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30007, "step": 7519, "time": 250.633333, "wall": "2026-11-30T21:52:19", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30007, "step": 7644, "time": 254.8, "wall": "2026-11-30T21:52:19", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30007, "step": 7712, "time": 257.066667, "wall": "2026-11-30T21:52:19", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30007, "step": 8406, "time": 280.2, "wall": "2026-11-30T21:52:20", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30007, "step": 8445, "time": 281.5, "wall": "2026-11-30T21:52:20", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30007, "step": 9568, "time": 318.933333, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30007, "step": 10017, "time": 333.9, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30007, "step": 11879, "time": 395.966667, "wall": "2026-11-30T21:52:24", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30007, "step": 12530, "time": 417.666667, "wall": "2026-11-30T21:52:25", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30007, "step": 15832, "time": 527.733333, "wall": "2026-11-30T21:52:29", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30007, "step": 16280, "time": 542.666667, "wall": "2026-11-30T21:52:30", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30007, "step": 16903, "time": 563.433333, "wall": "2026-11-30T21:52:31", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30007, "step": 18550, "time": 618.333333, "wall": "2026-11-30T21:52:33", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30007, "step": 18978, "time": 632.6, "wall": "2026-11-30T21:52:33", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30007, "step": 19200, "time": 640.0, "wall": "2026-11-30T21:52:34", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30007, "step": 19344, "time": 644.8, "wall": "2026-11-30T21:52:34", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30007, "step": 24621, "time": 820.7, "wall": "2026-11-30T21:52:41", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30007, "step": 37020, "time": 1234.0, "wall": "2026-11-30T21:52:57", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30007, "step": 40551, "time": 1351.7, "wall": "2026-11-30T21:53:02", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30007, "step": 40730, "time": 1357.666667, "wall": "2026-11-30T21:53:02", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30007, "step": 42179, "time": 1405.966667, "wall": "2026-11-30T21:53:04", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30007, "step": 42213, "time": 1407.1, "wall": "2026-11-30T21:53:04", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30007, "step": 43794, "time": 1459.8, "wall": "2026-11-30T21:53:06", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30007, "step": 47556, "time": 1585.2, "wall": "2026-11-30T21:53:11", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30007, "step": 71872, "time": 2395.733333, "wall": "2026-11-30T21:53:47", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30007, "step": 104150, "time": 3471.666667, "wall": "2026-11-30T21:54:33", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30007, "step": 136754, "time": 4558.466667, "wall": "2026-11-30T21:55:18", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30008, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:52:12", "type": "boom", "pop": 46, "pop_60s_ago": 30}
+{"condition": "T-orta", "seed": 30008, "step": 2955, "time": 98.5, "wall": "2026-11-30T21:52:14", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30008, "step": 4093, "time": 136.433333, "wall": "2026-11-30T21:52:15", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30008, "step": 4452, "time": 148.4, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30008, "step": 4524, "time": 150.8, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30008, "step": 4907, "time": 163.566667, "wall": "2026-11-30T21:52:16", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30008, "step": 5616, "time": 187.2, "wall": "2026-11-30T21:52:17", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30008, "step": 9640, "time": 321.333333, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30008, "step": 11531, "time": 384.366667, "wall": "2026-11-30T21:52:25", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30008, "step": 13976, "time": 465.866667, "wall": "2026-11-30T21:52:29", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30008, "step": 17730, "time": 591.0, "wall": "2026-11-30T21:52:34", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30008, "step": 19316, "time": 643.866667, "wall": "2026-11-30T21:52:36", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30008, "step": 20888, "time": 696.266667, "wall": "2026-11-30T21:52:38", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30008, "step": 21232, "time": 707.733333, "wall": "2026-11-30T21:52:39", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30008, "step": 22514, "time": 750.466667, "wall": "2026-11-30T21:52:40", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30008, "step": 28522, "time": 950.733333, "wall": "2026-11-30T21:52:49", "type": "lineage_extinct", "root": 7}
+{"condition": "T-orta", "seed": 30008, "step": 29026, "time": 967.533333, "wall": "2026-11-30T21:52:50", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30008, "step": 32040, "time": 1068.0, "wall": "2026-11-30T21:52:54", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30008, "step": 32472, "time": 1082.4, "wall": "2026-11-30T21:52:55", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30008, "step": 34637, "time": 1154.566667, "wall": "2026-11-30T21:52:58", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30008, "step": 36449, "time": 1214.966667, "wall": "2026-11-30T21:53:00", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30008, "step": 38751, "time": 1291.7, "wall": "2026-11-30T21:53:03", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30008, "step": 40233, "time": 1341.1, "wall": "2026-11-30T21:53:06", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30008, "step": 41400, "time": 1380.0, "wall": "2026-11-30T21:53:07", "type": "crash", "pop": 34, "pop_60s_ago": 51}
+{"condition": "T-orta", "seed": 30008, "step": 44657, "time": 1488.566667, "wall": "2026-11-30T21:53:12", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30008, "step": 50899, "time": 1696.633333, "wall": "2026-11-30T21:53:20", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30008, "step": 55520, "time": 1850.666667, "wall": "2026-11-30T21:53:27", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30008, "step": 60037, "time": 2001.233333, "wall": "2026-11-30T21:53:33", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30008, "step": 84133, "time": 2804.433333, "wall": "2026-11-30T21:54:06", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30008, "step": 106522, "time": 3550.733333, "wall": "2026-11-30T21:54:39", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30008, "step": 139846, "time": 4661.533333, "wall": "2026-11-30T21:55:29", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30008, "step": 199500, "time": 6650.0, "wall": "2026-11-30T21:57:17", "type": "crash", "pop": 46, "pop_60s_ago": 74}
+{"condition": "T-orta", "seed": 30009, "step": 5897, "time": 196.566667, "wall": "2026-11-30T21:52:21", "type": "lineage_extinct", "root": 28}
+{"condition": "T-orta", "seed": 30009, "step": 6101, "time": 203.366667, "wall": "2026-11-30T21:52:21", "type": "lineage_extinct", "root": 18}
+{"condition": "T-orta", "seed": 30009, "step": 6786, "time": 226.2, "wall": "2026-11-30T21:52:22", "type": "lineage_extinct", "root": 10}
+{"condition": "T-orta", "seed": 30009, "step": 8018, "time": 267.266667, "wall": "2026-11-30T21:52:24", "type": "lineage_extinct", "root": 6}
+{"condition": "T-orta", "seed": 30009, "step": 9461, "time": 315.366667, "wall": "2026-11-30T21:52:26", "type": "lineage_extinct", "root": 21}
+{"condition": "T-orta", "seed": 30009, "step": 10213, "time": 340.433333, "wall": "2026-11-30T21:52:27", "type": "lineage_extinct", "root": 0}
+{"condition": "T-orta", "seed": 30009, "step": 11219, "time": 373.966667, "wall": "2026-11-30T21:52:28", "type": "lineage_extinct", "root": 2}
+{"condition": "T-orta", "seed": 30009, "step": 16715, "time": 557.166667, "wall": "2026-11-30T21:52:36", "type": "lineage_extinct", "root": 29}
+{"condition": "T-orta", "seed": 30009, "step": 18034, "time": 601.133333, "wall": "2026-11-30T21:52:38", "type": "lineage_extinct", "root": 26}
+{"condition": "T-orta", "seed": 30009, "step": 20321, "time": 677.366667, "wall": "2026-11-30T21:52:41", "type": "lineage_extinct", "root": 27}
+{"condition": "T-orta", "seed": 30009, "step": 20993, "time": 699.766667, "wall": "2026-11-30T21:52:42", "type": "lineage_extinct", "root": 14}
+{"condition": "T-orta", "seed": 30009, "step": 21118, "time": 703.933333, "wall": "2026-11-30T21:52:42", "type": "lineage_extinct", "root": 19}
+{"condition": "T-orta", "seed": 30009, "step": 24627, "time": 820.9, "wall": "2026-11-30T21:52:47", "type": "lineage_extinct", "root": 20}
+{"condition": "T-orta", "seed": 30009, "step": 24629, "time": 820.966667, "wall": "2026-11-30T21:52:47", "type": "lineage_extinct", "root": 24}
+{"condition": "T-orta", "seed": 30009, "step": 25318, "time": 843.933333, "wall": "2026-11-30T21:52:48", "type": "lineage_extinct", "root": 13}
+{"condition": "T-orta", "seed": 30009, "step": 25857, "time": 861.9, "wall": "2026-11-30T21:52:48", "type": "lineage_extinct", "root": 5}
+{"condition": "T-orta", "seed": 30009, "step": 32454, "time": 1081.8, "wall": "2026-11-30T21:52:58", "type": "lineage_extinct", "root": 3}
+{"condition": "T-orta", "seed": 30009, "step": 37540, "time": 1251.333333, "wall": "2026-11-30T21:53:05", "type": "lineage_extinct", "root": 22}
+{"condition": "T-orta", "seed": 30009, "step": 37744, "time": 1258.133333, "wall": "2026-11-30T21:53:05", "type": "lineage_extinct", "root": 15}
+{"condition": "T-orta", "seed": 30009, "step": 44916, "time": 1497.2, "wall": "2026-11-30T21:53:16", "type": "lineage_extinct", "root": 1}
+{"condition": "T-orta", "seed": 30009, "step": 45323, "time": 1510.766667, "wall": "2026-11-30T21:53:17", "type": "lineage_extinct", "root": 25}
+{"condition": "T-orta", "seed": 30009, "step": 46047, "time": 1534.9, "wall": "2026-11-30T21:53:18", "type": "lineage_extinct", "root": 4}
+{"condition": "T-orta", "seed": 30009, "step": 46445, "time": 1548.166667, "wall": "2026-11-30T21:53:18", "type": "lineage_extinct", "root": 17}
+{"condition": "T-orta", "seed": 30009, "step": 46500, "time": 1550.0, "wall": "2026-11-30T21:53:18", "type": "crash", "pop": 36, "pop_60s_ago": 56}
+{"condition": "T-orta", "seed": 30009, "step": 51008, "time": 1700.266667, "wall": "2026-11-30T21:53:24", "type": "lineage_extinct", "root": 11}
+{"condition": "T-orta", "seed": 30009, "step": 51195, "time": 1706.5, "wall": "2026-11-30T21:53:25", "type": "lineage_extinct", "root": 12}
+{"condition": "T-orta", "seed": 30009, "step": 52263, "time": 1742.1, "wall": "2026-11-30T21:53:26", "type": "lineage_extinct", "root": 9}
+{"condition": "T-orta", "seed": 30009, "step": 56426, "time": 1880.866667, "wall": "2026-11-30T21:53:32", "type": "lineage_extinct", "root": 8}
+{"condition": "T-orta", "seed": 30009, "step": 57378, "time": 1912.6, "wall": "2026-11-30T21:53:33", "type": "lineage_extinct", "root": 23}
+{"condition": "T-orta", "seed": 30009, "step": 63000, "time": 2100.0, "wall": "2026-11-30T21:53:41", "type": "crash", "pop": 33, "pop_60s_ago": 51}
+{"condition": "T-orta", "seed": 30009, "step": 77630, "time": 2587.666667, "wall": "2026-11-30T21:54:00", "type": "lineage_extinct", "root": 16}
+{"condition": "T-orta", "seed": 30009, "step": 205800, "time": 6860.0, "wall": "2026-11-30T21:56:46", "type": "crash", "pop": 27, "pop_60s_ago": 41}
+{"condition": "T-orta", "seed": 30009, "step": 207300, "time": 6910.0, "wall": "2026-11-30T21:56:48", "type": "boom", "pop": 42, "pop_60s_ago": 28}
+{"condition": "T-yuksek", "seed": 30000, "step": 2400, "time": 80.0, "wall": "2026-11-30T21:52:16", "type": "boom", "pop": 46, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30000, "step": 7323, "time": 244.1, "wall": "2026-11-30T21:52:27", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30000, "step": 11426, "time": 380.866667, "wall": "2026-11-30T21:52:40", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30000, "step": 12177, "time": 405.9, "wall": "2026-11-30T21:52:42", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30000, "step": 14159, "time": 471.966667, "wall": "2026-11-30T21:52:48", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30000, "step": 14300, "time": 476.666667, "wall": "2026-11-30T21:52:48", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30000, "step": 17189, "time": 572.966667, "wall": "2026-11-30T21:52:56", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30000, "step": 18693, "time": 623.1, "wall": "2026-11-30T21:53:00", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30000, "step": 18991, "time": 633.033333, "wall": "2026-11-30T21:53:01", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30000, "step": 19401, "time": 646.7, "wall": "2026-11-30T21:53:02", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30000, "step": 29334, "time": 977.8, "wall": "2026-11-30T21:53:31", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30000, "step": 31558, "time": 1051.933333, "wall": "2026-11-30T21:53:37", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30000, "step": 33112, "time": 1103.733333, "wall": "2026-11-30T21:53:42", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30000, "step": 41198, "time": 1373.266667, "wall": "2026-11-30T21:54:06", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30000, "step": 43326, "time": 1444.2, "wall": "2026-11-30T21:54:12", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30000, "step": 44135, "time": 1471.166667, "wall": "2026-11-30T21:54:15", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30000, "step": 47644, "time": 1588.133333, "wall": "2026-11-30T21:54:25", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30000, "step": 49352, "time": 1645.066667, "wall": "2026-11-30T21:54:30", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30000, "step": 54312, "time": 1810.4, "wall": "2026-11-30T21:54:47", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30000, "step": 54989, "time": 1832.966667, "wall": "2026-11-30T21:54:48", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30000, "step": 56206, "time": 1873.533333, "wall": "2026-11-30T21:54:52", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30000, "step": 57227, "time": 1907.566667, "wall": "2026-11-30T21:54:54", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30000, "step": 57488, "time": 1916.266667, "wall": "2026-11-30T21:54:55", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30000, "step": 58248, "time": 1941.6, "wall": "2026-11-30T21:54:57", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30000, "step": 58401, "time": 1946.7, "wall": "2026-11-30T21:54:58", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30000, "step": 62827, "time": 2094.233333, "wall": "2026-11-30T21:55:09", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30000, "step": 80447, "time": 2681.566667, "wall": "2026-11-30T21:55:56", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30000, "step": 80645, "time": 2688.166667, "wall": "2026-11-30T21:55:57", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30000, "step": 84006, "time": 2800.2, "wall": "2026-11-30T21:56:05", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30000, "step": 95533, "time": 3184.433333, "wall": "2026-11-30T21:56:34", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30000, "step": 196196, "time": 6539.866667, "wall": "2026-11-30T22:01:28", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 196924, "time": 6564.133333, "wall": "2026-11-30T22:01:30", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 200596, "time": 6686.533333, "wall": "2026-11-30T22:01:46", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 202829, "time": 6760.966667, "wall": "2026-11-30T22:01:56", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 203665, "time": 6788.833333, "wall": "2026-11-30T22:02:00", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 206215, "time": 6873.833333, "wall": "2026-11-30T22:02:11", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 206662, "time": 6888.733333, "wall": "2026-11-30T22:02:13", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 207656, "time": 6921.866667, "wall": "2026-11-30T22:02:16", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30000, "step": 210247, "time": 7008.233333, "wall": "2026-11-30T22:02:25", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30001, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:52:28", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30001, "step": 13190, "time": 439.666667, "wall": "2026-11-30T21:52:58", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30001, "step": 14080, "time": 469.333333, "wall": "2026-11-30T21:53:01", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30001, "step": 14338, "time": 477.933333, "wall": "2026-11-30T21:53:02", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30001, "step": 15002, "time": 500.066667, "wall": "2026-11-30T21:53:03", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30001, "step": 18612, "time": 620.4, "wall": "2026-11-30T21:53:13", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30001, "step": 18690, "time": 623.0, "wall": "2026-11-30T21:53:13", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30001, "step": 22539, "time": 751.3, "wall": "2026-11-30T21:53:25", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30001, "step": 30993, "time": 1033.1, "wall": "2026-11-30T21:53:50", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30001, "step": 34846, "time": 1161.533333, "wall": "2026-11-30T21:54:02", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30001, "step": 40941, "time": 1364.7, "wall": "2026-11-30T21:54:20", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30001, "step": 41634, "time": 1387.8, "wall": "2026-11-30T21:54:22", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30001, "step": 46838, "time": 1561.266667, "wall": "2026-11-30T21:54:38", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30001, "step": 46986, "time": 1566.2, "wall": "2026-11-30T21:54:39", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30001, "step": 50903, "time": 1696.766667, "wall": "2026-11-30T21:54:50", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30001, "step": 51499, "time": 1716.633333, "wall": "2026-11-30T21:54:52", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30001, "step": 58624, "time": 1954.133333, "wall": "2026-11-30T21:55:13", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30001, "step": 63070, "time": 2102.333333, "wall": "2026-11-30T21:55:27", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30001, "step": 63665, "time": 2122.166667, "wall": "2026-11-30T21:55:29", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30001, "step": 63666, "time": 2122.2, "wall": "2026-11-30T21:55:29", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30001, "step": 65859, "time": 2195.3, "wall": "2026-11-30T21:55:34", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30001, "step": 68007, "time": 2266.9, "wall": "2026-11-30T21:55:40", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30001, "step": 73594, "time": 2453.133333, "wall": "2026-11-30T21:55:57", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30001, "step": 74768, "time": 2492.266667, "wall": "2026-11-30T21:56:00", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30001, "step": 77664, "time": 2588.8, "wall": "2026-11-30T21:56:08", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30001, "step": 82359, "time": 2745.3, "wall": "2026-11-30T21:56:23", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30001, "step": 84351, "time": 2811.7, "wall": "2026-11-30T21:56:30", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30001, "step": 87595, "time": 2919.833333, "wall": "2026-11-30T21:56:41", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30001, "step": 175120, "time": 5837.333333, "wall": "2026-11-30T22:01:03", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30001, "step": 177976, "time": 5932.533333, "wall": "2026-11-30T22:01:15", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30001, "step": 181195, "time": 6039.833333, "wall": "2026-11-30T22:01:26", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30001, "step": 212835, "time": 7094.5, "wall": "2026-11-30T22:02:57", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30001, "step": 214939, "time": 7164.633333, "wall": "2026-11-30T22:03:03", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30002, "step": 1800, "time": 60.0, "wall": "2026-11-30T21:52:30", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30002, "step": 4500, "time": 150.0, "wall": "2026-11-30T21:52:35", "type": "boom", "pop": 74, "pop_60s_ago": 48}
+{"condition": "T-yuksek", "seed": 30002, "step": 6732, "time": 224.4, "wall": "2026-11-30T21:52:41", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30002, "step": 10045, "time": 334.833333, "wall": "2026-11-30T21:52:51", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30002, "step": 10817, "time": 360.566667, "wall": "2026-11-30T21:52:53", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30002, "step": 10931, "time": 364.366667, "wall": "2026-11-30T21:52:54", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30002, "step": 15437, "time": 514.566667, "wall": "2026-11-30T21:53:06", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30002, "step": 16149, "time": 538.3, "wall": "2026-11-30T21:53:08", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30002, "step": 18646, "time": 621.533333, "wall": "2026-11-30T21:53:16", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30002, "step": 19797, "time": 659.9, "wall": "2026-11-30T21:53:19", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30002, "step": 20051, "time": 668.366667, "wall": "2026-11-30T21:53:20", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30002, "step": 20889, "time": 696.3, "wall": "2026-11-30T21:53:22", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30002, "step": 22888, "time": 762.933333, "wall": "2026-11-30T21:53:28", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30002, "step": 24163, "time": 805.433333, "wall": "2026-11-30T21:53:32", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30002, "step": 24194, "time": 806.466667, "wall": "2026-11-30T21:53:32", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30002, "step": 25242, "time": 841.4, "wall": "2026-11-30T21:53:35", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30002, "step": 25901, "time": 863.366667, "wall": "2026-11-30T21:53:37", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30002, "step": 26577, "time": 885.9, "wall": "2026-11-30T21:53:38", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30002, "step": 28329, "time": 944.3, "wall": "2026-11-30T21:53:43", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30002, "step": 28399, "time": 946.633333, "wall": "2026-11-30T21:53:43", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30002, "step": 31270, "time": 1042.333333, "wall": "2026-11-30T21:53:52", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30002, "step": 32311, "time": 1077.033333, "wall": "2026-11-30T21:53:55", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30002, "step": 34184, "time": 1139.466667, "wall": "2026-11-30T21:54:00", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30002, "step": 34661, "time": 1155.366667, "wall": "2026-11-30T21:54:02", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30002, "step": 35220, "time": 1174.0, "wall": "2026-11-30T21:54:03", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30002, "step": 36813, "time": 1227.1, "wall": "2026-11-30T21:54:08", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30002, "step": 46824, "time": 1560.8, "wall": "2026-11-30T21:54:41", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30002, "step": 51234, "time": 1707.8, "wall": "2026-11-30T21:54:52", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30002, "step": 52104, "time": 1736.8, "wall": "2026-11-30T21:54:54", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30002, "step": 59967, "time": 1998.9, "wall": "2026-11-30T21:55:15", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30002, "step": 185130, "time": 6171.0, "wall": "2026-11-30T22:00:44", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30002, "step": 209616, "time": 6987.2, "wall": "2026-11-30T22:01:54", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30002, "step": 211052, "time": 7035.066667, "wall": "2026-11-30T22:02:00", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30002, "step": 211843, "time": 7061.433333, "wall": "2026-11-30T22:02:04", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30002, "step": 215266, "time": 7175.533333, "wall": "2026-11-30T22:02:17", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30002, "step": 215837, "time": 7194.566667, "wall": "2026-11-30T22:02:19", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30003, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:52:34", "type": "boom", "pop": 47, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30003, "step": 15625, "time": 520.833333, "wall": "2026-11-30T21:53:11", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30003, "step": 19778, "time": 659.266667, "wall": "2026-11-30T21:53:23", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30003, "step": 19838, "time": 661.266667, "wall": "2026-11-30T21:53:23", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30003, "step": 21515, "time": 717.166667, "wall": "2026-11-30T21:53:28", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30003, "step": 26924, "time": 897.466667, "wall": "2026-11-30T21:53:41", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30003, "step": 31495, "time": 1049.833333, "wall": "2026-11-30T21:53:55", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30003, "step": 32943, "time": 1098.1, "wall": "2026-11-30T21:54:00", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30003, "step": 41041, "time": 1368.033333, "wall": "2026-11-30T21:54:25", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30003, "step": 47452, "time": 1581.733333, "wall": "2026-11-30T21:54:46", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30003, "step": 53844, "time": 1794.8, "wall": "2026-11-30T21:55:05", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30003, "step": 59841, "time": 1994.7, "wall": "2026-11-30T21:55:23", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30003, "step": 61171, "time": 2039.033333, "wall": "2026-11-30T21:55:27", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30003, "step": 63270, "time": 2109.0, "wall": "2026-11-30T21:55:34", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30003, "step": 64085, "time": 2136.166667, "wall": "2026-11-30T21:55:36", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30003, "step": 66487, "time": 2216.233333, "wall": "2026-11-30T21:55:44", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30003, "step": 69891, "time": 2329.7, "wall": "2026-11-30T21:55:52", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30003, "step": 71273, "time": 2375.766667, "wall": "2026-11-30T21:55:56", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30003, "step": 78090, "time": 2603.0, "wall": "2026-11-30T21:56:14", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30003, "step": 82483, "time": 2749.433333, "wall": "2026-11-30T21:56:27", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30003, "step": 85154, "time": 2838.466667, "wall": "2026-11-30T21:56:36", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30003, "step": 86390, "time": 2879.666667, "wall": "2026-11-30T21:56:40", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30003, "step": 90259, "time": 3008.633333, "wall": "2026-11-30T21:56:52", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30003, "step": 97624, "time": 3254.133333, "wall": "2026-11-30T21:57:17", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30003, "step": 102088, "time": 3402.933333, "wall": "2026-11-30T21:57:28", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30003, "step": 105721, "time": 3524.033333, "wall": "2026-11-30T21:57:36", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30003, "step": 127856, "time": 4261.866667, "wall": "2026-11-30T21:58:32", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30003, "step": 135079, "time": 4502.633333, "wall": "2026-11-30T21:58:46", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30003, "step": 141667, "time": 4722.233333, "wall": "2026-11-30T21:59:03", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30003, "step": 157347, "time": 5244.9, "wall": "2026-11-30T21:59:49", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30004, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:53:45", "type": "boom", "pop": 47, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30004, "step": 9154, "time": 305.133333, "wall": "2026-11-30T21:54:05", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30004, "step": 10860, "time": 362.0, "wall": "2026-11-30T21:54:10", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30004, "step": 11496, "time": 383.2, "wall": "2026-11-30T21:54:12", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30004, "step": 11677, "time": 389.233333, "wall": "2026-11-30T21:54:13", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30004, "step": 11751, "time": 391.7, "wall": "2026-11-30T21:54:13", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30004, "step": 19942, "time": 664.733333, "wall": "2026-11-30T21:54:36", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30004, "step": 22859, "time": 761.966667, "wall": "2026-11-30T21:54:44", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30004, "step": 31358, "time": 1045.266667, "wall": "2026-11-30T21:55:10", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30004, "step": 31406, "time": 1046.866667, "wall": "2026-11-30T21:55:10", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30004, "step": 31868, "time": 1062.266667, "wall": "2026-11-30T21:55:11", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30004, "step": 32354, "time": 1078.466667, "wall": "2026-11-30T21:55:13", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30004, "step": 32637, "time": 1087.9, "wall": "2026-11-30T21:55:14", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30004, "step": 33608, "time": 1120.266667, "wall": "2026-11-30T21:55:16", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30004, "step": 34108, "time": 1136.933333, "wall": "2026-11-30T21:55:18", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30004, "step": 34157, "time": 1138.566667, "wall": "2026-11-30T21:55:18", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30004, "step": 34448, "time": 1148.266667, "wall": "2026-11-30T21:55:19", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30004, "step": 40449, "time": 1348.3, "wall": "2026-11-30T21:55:35", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30004, "step": 41370, "time": 1379.0, "wall": "2026-11-30T21:55:37", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30004, "step": 44312, "time": 1477.066667, "wall": "2026-11-30T21:55:46", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30004, "step": 47418, "time": 1580.6, "wall": "2026-11-30T21:55:55", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30004, "step": 48923, "time": 1630.766667, "wall": "2026-11-30T21:56:00", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30004, "step": 48969, "time": 1632.3, "wall": "2026-11-30T21:56:01", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30004, "step": 50893, "time": 1696.433333, "wall": "2026-11-30T21:56:06", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30004, "step": 51208, "time": 1706.933333, "wall": "2026-11-30T21:56:07", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30004, "step": 52318, "time": 1743.933333, "wall": "2026-11-30T21:56:10", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30004, "step": 54557, "time": 1818.566667, "wall": "2026-11-30T21:56:16", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30004, "step": 54864, "time": 1828.8, "wall": "2026-11-30T21:56:17", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30004, "step": 56624, "time": 1887.466667, "wall": "2026-11-30T21:56:22", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30004, "step": 101385, "time": 3379.5, "wall": "2026-11-30T21:58:24", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30005, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:53:55", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30005, "step": 7451, "time": 248.366667, "wall": "2026-11-30T21:54:08", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30005, "step": 12632, "time": 421.066667, "wall": "2026-11-30T21:54:24", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30005, "step": 12667, "time": 422.233333, "wall": "2026-11-30T21:54:24", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30005, "step": 17812, "time": 593.733333, "wall": "2026-11-30T21:54:38", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30005, "step": 22954, "time": 765.133333, "wall": "2026-11-30T21:54:54", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30005, "step": 27036, "time": 901.2, "wall": "2026-11-30T21:55:05", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30005, "step": 27242, "time": 908.066667, "wall": "2026-11-30T21:55:06", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30005, "step": 39275, "time": 1309.166667, "wall": "2026-11-30T21:55:39", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30005, "step": 42862, "time": 1428.733333, "wall": "2026-11-30T21:55:49", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30005, "step": 45935, "time": 1531.166667, "wall": "2026-11-30T21:55:57", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30005, "step": 46110, "time": 1537.0, "wall": "2026-11-30T21:55:58", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30005, "step": 47559, "time": 1585.3, "wall": "2026-11-30T21:56:02", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30005, "step": 50522, "time": 1684.066667, "wall": "2026-11-30T21:56:11", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30005, "step": 51567, "time": 1718.9, "wall": "2026-11-30T21:56:13", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30005, "step": 57460, "time": 1915.333333, "wall": "2026-11-30T21:56:28", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30005, "step": 58206, "time": 1940.2, "wall": "2026-11-30T21:56:30", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30005, "step": 58595, "time": 1953.166667, "wall": "2026-11-30T21:56:31", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30005, "step": 60484, "time": 2016.133333, "wall": "2026-11-30T21:56:36", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30005, "step": 60806, "time": 2026.866667, "wall": "2026-11-30T21:56:37", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30005, "step": 61425, "time": 2047.5, "wall": "2026-11-30T21:56:39", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30005, "step": 62532, "time": 2084.4, "wall": "2026-11-30T21:56:42", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30005, "step": 63489, "time": 2116.3, "wall": "2026-11-30T21:56:45", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30005, "step": 64314, "time": 2143.8, "wall": "2026-11-30T21:56:47", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30005, "step": 64789, "time": 2159.633333, "wall": "2026-11-30T21:56:48", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30005, "step": 65819, "time": 2193.966667, "wall": "2026-11-30T21:56:51", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30005, "step": 69457, "time": 2315.233333, "wall": "2026-11-30T21:57:02", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30005, "step": 71403, "time": 2380.1, "wall": "2026-11-30T21:57:08", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30005, "step": 82513, "time": 2750.433333, "wall": "2026-11-30T21:57:37", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30005, "step": 99453, "time": 3315.1, "wall": "2026-11-30T21:58:15", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30006, "step": 2400, "time": 80.0, "wall": "2026-11-30T21:54:43", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30006, "step": 3000, "time": 100.0, "wall": "2026-11-30T21:54:44", "type": "boom", "pop": 50, "pop_60s_ago": 33}
+{"condition": "T-yuksek", "seed": 30006, "step": 9758, "time": 325.266667, "wall": "2026-11-30T21:55:02", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30006, "step": 11069, "time": 368.966667, "wall": "2026-11-30T21:55:06", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30006, "step": 14509, "time": 483.633333, "wall": "2026-11-30T21:55:16", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30006, "step": 16928, "time": 564.266667, "wall": "2026-11-30T21:55:22", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30006, "step": 18075, "time": 602.5, "wall": "2026-11-30T21:55:26", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30006, "step": 18513, "time": 617.1, "wall": "2026-11-30T21:55:27", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30006, "step": 20797, "time": 693.233333, "wall": "2026-11-30T21:55:33", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30006, "step": 24141, "time": 804.7, "wall": "2026-11-30T21:55:42", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30006, "step": 24920, "time": 830.666667, "wall": "2026-11-30T21:55:45", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30006, "step": 31791, "time": 1059.7, "wall": "2026-11-30T21:56:06", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30006, "step": 33192, "time": 1106.4, "wall": "2026-11-30T21:56:10", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30006, "step": 42255, "time": 1408.5, "wall": "2026-11-30T21:56:39", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30006, "step": 51161, "time": 1705.366667, "wall": "2026-11-30T21:57:07", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30006, "step": 56232, "time": 1874.4, "wall": "2026-11-30T21:57:22", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30006, "step": 58270, "time": 1942.333333, "wall": "2026-11-30T21:57:28", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30006, "step": 65155, "time": 2171.833333, "wall": "2026-11-30T21:57:45", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30006, "step": 66145, "time": 2204.833333, "wall": "2026-11-30T21:57:47", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30006, "step": 68459, "time": 2281.966667, "wall": "2026-11-30T21:57:51", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30006, "step": 70112, "time": 2337.066667, "wall": "2026-11-30T21:57:55", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30006, "step": 74774, "time": 2492.466667, "wall": "2026-11-30T21:58:07", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30006, "step": 75032, "time": 2501.066667, "wall": "2026-11-30T21:58:08", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30006, "step": 75835, "time": 2527.833333, "wall": "2026-11-30T21:58:10", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30006, "step": 78070, "time": 2602.333333, "wall": "2026-11-30T21:58:16", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30006, "step": 79334, "time": 2644.466667, "wall": "2026-11-30T21:58:19", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30006, "step": 83133, "time": 2771.1, "wall": "2026-11-30T21:58:28", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30006, "step": 84266, "time": 2808.866667, "wall": "2026-11-30T21:58:30", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30006, "step": 84548, "time": 2818.266667, "wall": "2026-11-30T21:58:31", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30006, "step": 85987, "time": 2866.233333, "wall": "2026-11-30T21:58:34", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30006, "step": 98606, "time": 3286.866667, "wall": "2026-11-30T21:59:03", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30006, "step": 153439, "time": 5114.633333, "wall": "2026-11-30T22:01:50", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 159953, "time": 5331.766667, "wall": "2026-11-30T22:02:14", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 164920, "time": 5497.333333, "wall": "2026-11-30T22:02:33", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 166064, "time": 5535.466667, "wall": "2026-11-30T22:02:37", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 166952, "time": 5565.066667, "wall": "2026-11-30T22:02:39", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 172094, "time": 5736.466667, "wall": "2026-11-30T22:02:55", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 176394, "time": 5879.8, "wall": "2026-11-30T22:03:06", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30006, "step": 177884, "time": 5929.466667, "wall": "2026-11-30T22:03:11", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30007, "step": 2400, "time": 80.0, "wall": "2026-11-30T21:54:47", "type": "boom", "pop": 45, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30007, "step": 8332, "time": 277.733333, "wall": "2026-11-30T21:55:01", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30007, "step": 11106, "time": 370.2, "wall": "2026-11-30T21:55:08", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30007, "step": 14174, "time": 472.466667, "wall": "2026-11-30T21:55:16", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30007, "step": 14864, "time": 495.466667, "wall": "2026-11-30T21:55:18", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30007, "step": 16095, "time": 536.5, "wall": "2026-11-30T21:55:22", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30007, "step": 21525, "time": 717.5, "wall": "2026-11-30T21:55:36", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30007, "step": 30130, "time": 1004.333333, "wall": "2026-11-30T21:56:00", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30007, "step": 34288, "time": 1142.933333, "wall": "2026-11-30T21:56:11", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30007, "step": 35996, "time": 1199.866667, "wall": "2026-11-30T21:56:15", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30007, "step": 38543, "time": 1284.766667, "wall": "2026-11-30T21:56:22", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30007, "step": 39418, "time": 1313.933333, "wall": "2026-11-30T21:56:25", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30007, "step": 40141, "time": 1338.033333, "wall": "2026-11-30T21:56:27", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30007, "step": 40409, "time": 1346.966667, "wall": "2026-11-30T21:56:27", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30007, "step": 51599, "time": 1719.966667, "wall": "2026-11-30T21:57:02", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30007, "step": 62369, "time": 2078.966667, "wall": "2026-11-30T21:57:32", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30007, "step": 67953, "time": 2265.1, "wall": "2026-11-30T21:57:49", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30007, "step": 70839, "time": 2361.3, "wall": "2026-11-30T21:57:57", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30007, "step": 72252, "time": 2408.4, "wall": "2026-11-30T21:58:02", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30007, "step": 77837, "time": 2594.566667, "wall": "2026-11-30T21:58:15", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30007, "step": 78247, "time": 2608.233333, "wall": "2026-11-30T21:58:16", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30007, "step": 80395, "time": 2679.833333, "wall": "2026-11-30T21:58:21", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30007, "step": 81298, "time": 2709.933333, "wall": "2026-11-30T21:58:23", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30007, "step": 82308, "time": 2743.6, "wall": "2026-11-30T21:58:25", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30007, "step": 83725, "time": 2790.833333, "wall": "2026-11-30T21:58:28", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30007, "step": 84860, "time": 2828.666667, "wall": "2026-11-30T21:58:30", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30007, "step": 88005, "time": 2933.5, "wall": "2026-11-30T21:58:38", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30007, "step": 95768, "time": 3192.266667, "wall": "2026-11-30T21:58:56", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30007, "step": 96492, "time": 3216.4, "wall": "2026-11-30T21:58:57", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30007, "step": 97889, "time": 3262.966667, "wall": "2026-11-30T21:59:01", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30008, "step": 1800, "time": 60.0, "wall": "2026-11-30T21:56:55", "type": "boom", "pop": 46, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30008, "step": 7392, "time": 246.4, "wall": "2026-11-30T21:57:10", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30008, "step": 8482, "time": 282.733333, "wall": "2026-11-30T21:57:13", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30008, "step": 9169, "time": 305.633333, "wall": "2026-11-30T21:57:15", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30008, "step": 10635, "time": 354.5, "wall": "2026-11-30T21:57:20", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30008, "step": 11337, "time": 377.9, "wall": "2026-11-30T21:57:22", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30008, "step": 15637, "time": 521.233333, "wall": "2026-11-30T21:57:33", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30008, "step": 17934, "time": 597.8, "wall": "2026-11-30T21:57:39", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30008, "step": 24643, "time": 821.433333, "wall": "2026-11-30T21:57:54", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30008, "step": 24793, "time": 826.433333, "wall": "2026-11-30T21:57:54", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30008, "step": 27616, "time": 920.533333, "wall": "2026-11-30T21:57:59", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30008, "step": 31112, "time": 1037.066667, "wall": "2026-11-30T21:58:07", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30008, "step": 36391, "time": 1213.033333, "wall": "2026-11-30T21:58:21", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30008, "step": 38456, "time": 1281.866667, "wall": "2026-11-30T21:58:27", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30008, "step": 40878, "time": 1362.6, "wall": "2026-11-30T21:58:35", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30008, "step": 44816, "time": 1493.866667, "wall": "2026-11-30T21:58:47", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30008, "step": 47655, "time": 1588.5, "wall": "2026-11-30T21:58:57", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30008, "step": 50424, "time": 1680.8, "wall": "2026-11-30T21:59:06", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30008, "step": 51284, "time": 1709.466667, "wall": "2026-11-30T21:59:08", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30008, "step": 52752, "time": 1758.4, "wall": "2026-11-30T21:59:12", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30008, "step": 58361, "time": 1945.366667, "wall": "2026-11-30T21:59:25", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30008, "step": 59759, "time": 1991.966667, "wall": "2026-11-30T21:59:28", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30008, "step": 61736, "time": 2057.866667, "wall": "2026-11-30T21:59:33", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30008, "step": 62690, "time": 2089.666667, "wall": "2026-11-30T21:59:35", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30008, "step": 63431, "time": 2114.366667, "wall": "2026-11-30T21:59:37", "type": "lineage_extinct", "root": 2}
+{"condition": "T-yuksek", "seed": 30008, "step": 63529, "time": 2117.633333, "wall": "2026-11-30T21:59:37", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30008, "step": 71183, "time": 2372.766667, "wall": "2026-11-30T22:00:01", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30008, "step": 74375, "time": 2479.166667, "wall": "2026-11-30T22:00:11", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30008, "step": 79052, "time": 2635.066667, "wall": "2026-11-30T22:00:26", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30008, "step": 81464, "time": 2715.466667, "wall": "2026-11-30T22:00:33", "type": "lineage_extinct", "root": 7}
+{"condition": "T-yuksek", "seed": 30008, "step": 171483, "time": 5716.1, "wall": "2026-11-30T22:03:46", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30008, "step": 206563, "time": 6885.433333, "wall": "2026-11-30T22:04:58", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30008, "step": 210068, "time": 7002.266667, "wall": "2026-11-30T22:05:07", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30008, "step": 211346, "time": 7044.866667, "wall": "2026-11-30T22:05:11", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30008, "step": 215474, "time": 7182.466667, "wall": "2026-11-30T22:05:20", "type": "capacity_reached", "capacity": 120}
+{"condition": "T-yuksek", "seed": 30009, "step": 2100, "time": 70.0, "wall": "2026-11-30T21:57:03", "type": "boom", "pop": 47, "pop_60s_ago": 30}
+{"condition": "T-yuksek", "seed": 30009, "step": 11458, "time": 381.933333, "wall": "2026-11-30T21:57:25", "type": "lineage_extinct", "root": 28}
+{"condition": "T-yuksek", "seed": 30009, "step": 12662, "time": 422.066667, "wall": "2026-11-30T21:57:29", "type": "lineage_extinct", "root": 10}
+{"condition": "T-yuksek", "seed": 30009, "step": 12889, "time": 429.633333, "wall": "2026-11-30T21:57:29", "type": "lineage_extinct", "root": 5}
+{"condition": "T-yuksek", "seed": 30009, "step": 13137, "time": 437.9, "wall": "2026-11-30T21:57:30", "type": "lineage_extinct", "root": 0}
+{"condition": "T-yuksek", "seed": 30009, "step": 13167, "time": 438.9, "wall": "2026-11-30T21:57:30", "type": "lineage_extinct", "root": 8}
+{"condition": "T-yuksek", "seed": 30009, "step": 18142, "time": 604.733333, "wall": "2026-11-30T21:57:44", "type": "lineage_extinct", "root": 21}
+{"condition": "T-yuksek", "seed": 30009, "step": 19245, "time": 641.5, "wall": "2026-11-30T21:57:47", "type": "lineage_extinct", "root": 22}
+{"condition": "T-yuksek", "seed": 30009, "step": 19456, "time": 648.533333, "wall": "2026-11-30T21:57:47", "type": "lineage_extinct", "root": 29}
+{"condition": "T-yuksek", "seed": 30009, "step": 21841, "time": 728.033333, "wall": "2026-11-30T21:57:53", "type": "lineage_extinct", "root": 9}
+{"condition": "T-yuksek", "seed": 30009, "step": 23031, "time": 767.7, "wall": "2026-11-30T21:57:56", "type": "lineage_extinct", "root": 16}
+{"condition": "T-yuksek", "seed": 30009, "step": 23386, "time": 779.533333, "wall": "2026-11-30T21:57:57", "type": "lineage_extinct", "root": 11}
+{"condition": "T-yuksek", "seed": 30009, "step": 25527, "time": 850.9, "wall": "2026-11-30T21:58:03", "type": "lineage_extinct", "root": 15}
+{"condition": "T-yuksek", "seed": 30009, "step": 25797, "time": 859.9, "wall": "2026-11-30T21:58:04", "type": "lineage_extinct", "root": 14}
+{"condition": "T-yuksek", "seed": 30009, "step": 34101, "time": 1136.7, "wall": "2026-11-30T21:58:23", "type": "lineage_extinct", "root": 19}
+{"condition": "T-yuksek", "seed": 30009, "step": 36251, "time": 1208.366667, "wall": "2026-11-30T21:58:28", "type": "lineage_extinct", "root": 20}
+{"condition": "T-yuksek", "seed": 30009, "step": 39427, "time": 1314.233333, "wall": "2026-11-30T21:58:36", "type": "lineage_extinct", "root": 4}
+{"condition": "T-yuksek", "seed": 30009, "step": 44740, "time": 1491.333333, "wall": "2026-11-30T21:58:48", "type": "lineage_extinct", "root": 6}
+{"condition": "T-yuksek", "seed": 30009, "step": 45482, "time": 1516.066667, "wall": "2026-11-30T21:58:49", "type": "lineage_extinct", "root": 27}
+{"condition": "T-yuksek", "seed": 30009, "step": 46598, "time": 1553.266667, "wall": "2026-11-30T21:58:52", "type": "lineage_extinct", "root": 24}
+{"condition": "T-yuksek", "seed": 30009, "step": 46719, "time": 1557.3, "wall": "2026-11-30T21:58:52", "type": "lineage_extinct", "root": 23}
+{"condition": "T-yuksek", "seed": 30009, "step": 47383, "time": 1579.433333, "wall": "2026-11-30T21:58:54", "type": "lineage_extinct", "root": 26}
+{"condition": "T-yuksek", "seed": 30009, "step": 55682, "time": 1856.066667, "wall": "2026-11-30T21:59:13", "type": "lineage_extinct", "root": 3}
+{"condition": "T-yuksek", "seed": 30009, "step": 61599, "time": 2053.3, "wall": "2026-11-30T21:59:28", "type": "lineage_extinct", "root": 17}
+{"condition": "T-yuksek", "seed": 30009, "step": 62630, "time": 2087.666667, "wall": "2026-11-30T21:59:30", "type": "lineage_extinct", "root": 1}
+{"condition": "T-yuksek", "seed": 30009, "step": 68060, "time": 2268.666667, "wall": "2026-11-30T21:59:44", "type": "lineage_extinct", "root": 13}
+{"condition": "T-yuksek", "seed": 30009, "step": 70651, "time": 2355.033333, "wall": "2026-11-30T21:59:51", "type": "lineage_extinct", "root": 12}
+{"condition": "T-yuksek", "seed": 30009, "step": 74123, "time": 2470.766667, "wall": "2026-11-30T22:00:01", "type": "lineage_extinct", "root": 18}
+{"condition": "T-yuksek", "seed": 30009, "step": 84021, "time": 2800.7, "wall": "2026-11-30T22:00:32", "type": "lineage_extinct", "root": 25}
+{"condition": "T-yuksek", "seed": 30009, "step": 94427, "time": 3147.566667, "wall": "2026-11-30T22:00:55", "type": "lineage_extinct", "root": 7}

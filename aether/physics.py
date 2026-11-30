@@ -47,12 +47,15 @@ def integrate_motion(
     """
     dt = cfg.dt
     a = pop.alive
-    thrust = np.clip(thrust[a], -cfg.max_accel, cfg.max_accel)
+    # V0.3: genetik motor geni açıksa sınırlar bireyseldir; değilse ortak (V0.1 yolu)
+    a_lim = cfg.max_accel if pop.accel_limit is None else pop.accel_limit[a]
+    v_lim = cfg.max_speed if pop.speed_limit is None else pop.speed_limit[a]
+    thrust = np.clip(thrust[a], -a_lim, a_lim)
     turn = np.clip(turn[a], -cfg.max_turn_rate, cfg.max_turn_rate)
 
     pop.heading[a] = wrap_angle(pop.heading[a] + turn * dt)
     v = pop.speed[a] + (thrust - cfg.drag * pop.speed[a]) * dt
-    pop.speed[a] = np.clip(v, 0.0, cfg.max_speed)  # geri vites yok: v ≥ 0
+    pop.speed[a] = np.clip(v, 0.0, v_lim)  # geri vites yok: v ≥ 0
     h = pop.heading[a]
     step = (pop.speed[a] * dt)[:, None] * np.column_stack((np.cos(h), np.sin(h)))
     pop.pos[a] += step

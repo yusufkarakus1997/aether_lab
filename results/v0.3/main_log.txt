@@ -1,0 +1,11 @@
+[evolve] 8 koşul × 30 seed = 240 koşu, 7200 s/koşu
+[evolve] bitti: 4789 s
+A-r        yok oluş 0.03  son pop   30.9  israf ilk/son   5.7/  4.2%  ΔRI +0.034  çeşitlilik 0.614  max nesil 61.6
+A-v        yok oluş 0.00  son pop   36.3  israf ilk/son   0.3/  1.4%  ΔRI -0.123  çeşitlilik 0.669  max nesil 42.9
+B          yok oluş 0.00  son pop   31.6  israf ilk/son   4.3/  4.2%  ΔRI +nan  çeşitlilik 0.000  max nesil 57.0
+C-dusuk    yok oluş 0.00  son pop   19.3  israf ilk/son   0.4/  1.4%  ΔRI -0.054  çeşitlilik 0.518  max nesil 40.7
+C-yuksek   yok oluş 0.00  son pop   68.9  israf ilk/son   0.3/  1.0%  ΔRI -0.160  çeşitlilik 0.714  max nesil 42.8
+D-0        yok oluş 0.00  son pop   43.9  israf ilk/son   0.2/  0.2%  ΔRI +0.000  çeşitlilik 0.000  max nesil 20.3
+D-dusuk    yok oluş 0.00  son pop   42.3  israf ilk/son   0.2/  0.2%  ΔRI -0.010  çeşitlilik 0.178  max nesil 25.1
+D-yuksek   yok oluş 0.00  son pop   32.7  israf ilk/son   2.4/  4.4%  ΔRI -0.237  çeşitlilik 2.543  max nesil 58.4
+[evolve] çıktılar → results/v0.3/main

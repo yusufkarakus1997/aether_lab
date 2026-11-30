@@ -89,16 +89,30 @@ def nearest_visible(
 
 
 def sense(pop: Population, food_pos: np.ndarray, cfg: SimConfig) -> Perception:
-    R, fov = cfg.vision_range, cfg.vision_fov
-    f_seen, f_dist, f_ang, f_idx = nearest_visible(pop.pos, pop.heading, food_pos, R, fov)
-    n_seen, n_dist, n_ang, n_idx = nearest_visible(
-        pop.pos, pop.heading, pop.pos, R, fov, target_mask=pop.alive, exclude_self=True
-    )
-    # Ölüler algılamaz.
-    dead = ~pop.alive
-    for seen, dist, ang, idx in ((f_seen, f_dist, f_ang, f_idx), (n_seen, n_dist, n_ang, n_idx)):
-        seen[dead] = False
-        dist[dead] = np.inf
-        ang[dead] = 0.0
-        idx[dead] = -1
-    return Perception(f_seen, f_dist, f_ang, f_idx, n_seen, n_dist, n_ang, n_idx)
+    """Yalnızca YAŞAYAN canlılar için hesaplanır (V0.3 optimizasyonu, ölçüme dayalı).
+
+    Ölüler algılamaz ve algılanmaz; bu yüzden matrisler (A×M) ve (A×A) boyutludur
+    (A: yaşayan sayısı). Her çiftin hesabı diğerlerinden bağımsız olduğundan
+    sonuçlar tam boy hesapla aynıdır (V0.1 golden testleri doğrular).
+    """
+    fov = cfg.vision_fov
+    n = pop.n
+    alive_idx = np.flatnonzero(pop.alive)
+    origins, headings = pop.pos[alive_idx], pop.heading[alive_idx]
+    # V0.3: genetik algılama geni açıksa her gözlemcinin kendi menzili var (A,1) → yayınlama
+    R = cfg.vision_range if pop.vision_range is None else pop.vision_range[alive_idx][:, None]
+    sub_f = nearest_visible(origins, headings, food_pos, R, fov)
+    sub_n = nearest_visible(origins, headings, origins, R, fov, exclude_self=True)
+
+    out = []
+    for (seen, dist, ang, idx), remap in ((sub_f, None), (sub_n, alive_idx)):
+        full_seen = np.zeros(n, dtype=bool)
+        full_dist = np.full(n, np.inf)
+        full_ang = np.zeros(n)
+        full_idx = np.full(n, -1, dtype=np.int64)
+        full_seen[alive_idx] = seen
+        full_dist[alive_idx] = dist
+        full_ang[alive_idx] = ang
+        full_idx[alive_idx] = idx if remap is None else np.where(idx >= 0, remap[np.maximum(idx, 0)], -1)
+        out += [full_seen, full_dist, full_ang, full_idx]
+    return Perception(*out)
