@@ -42,3 +42,20 @@ def energy_color(frac: float) -> tuple[int, int, int]:
 def load_font(size: int, bold: bool = False) -> pygame.font.Font:
     # DejaVu Sans Mono Türkçe karakterleri (ç ğ ı ö ş ü) ve okları destekler.
     return pygame.font.SysFont("dejavusansmono,liberationmono,monospace", size, bold=bold)
+
+# --------------------------------------------------------------- V0.2
+POS = (80, 200, 255)  # pozitif ağırlık / aktivasyon
+NEG = (255, 140, 70)  # negatif ağırlık / aktivasyon
+NODE_ZERO = (44, 52, 66)
+GOOD = (98, 214, 112)
+BAD = (255, 110, 96)
+CARD = (28, 34, 45)
+CARD_EDGE = (46, 56, 72)
+
+
+def diverging(a: float) -> tuple[int, int, int]:
+    """[−1, 1] → turuncu … koyu gri … camgöbeği."""
+    a = max(-1.0, min(1.0, float(a)))
+    end = POS if a >= 0 else NEG
+    t = abs(a)
+    return tuple(round(z + (e - z) * t) for z, e in zip(NODE_ZERO, end))

@@ -1,4 +1,14 @@
-"""Dünyayı ve yan paneli çizer. Simülasyon durumunu yalnızca OKUR.
+"""Dünyayı, popülasyon panelini ve Brain Inspector'ı çizer. Durumu yalnızca OKUR.
+
+Yerleşim (mantıksal tuval 1744×792; ekrana sığmazsa app.py ölçekler):
+
+    ┌──────────── dünya 1000×700 ────────────┐┌─ popülasyon ─┐┌─ beyin inceleyici ─┐
+    │                                         ││ sayılar      ││ başlık             │
+    │                                         ││ canlı sayısı ││ sinir ağı / kurallar│
+    │                                         ││ ort. enerji  ││ karar              │
+    │                                         ││ Kaplan–Meier ││ enerji geçmişi     │
+    │                                         ││ muhasebe     ││ öğrenme skoru      │
+    └─────────────────────────────────────────┘└──────────────┘└────────────────────┘
 
 Koordinat dönüşümü
 ------------------
@@ -7,8 +17,6 @@ yönü tersine). Ekranda ise y aşağı doğru artar. Dönüşüm:
 
     sx = ox + s·x
     sy = oy + s·(H − y)        (y eksenini ters çevir)
-
-Bu sayede fizik ve geometri kodu ekran ayrıntısından bağımsız kalır.
 """
 
 from __future__ import annotations
@@ -21,11 +29,11 @@ import pygame
 
 from aether import __version__
 from aether.config import SimConfig
-from aether.energy import metabolic_rate
 from aether.sensors import Perception
 from aether.stats import kaplan_meier, median_survival
 from aether.viz import theme
 from aether.viz.charts import LineChart, step_points
+from aether.viz.inspector import BrainInspector, card
 from aether.world import World
 
 CORPSE_SECONDS = 4.0
@@ -37,8 +45,9 @@ HELP_LINES = (
     "→            tek adım (duraklatılmışken)",
     "R            aynı seed ile yeniden başlat",
     "N            yeni seed (seed + 1)",
+    "B            beyin değiştir: Instinct → Logic → Neural (aynı seed)",
+    "Sol tık/TAB  canlı seç / sonraki canlı",
     "V            tüm görüş konilerini göster",
-    "Sol tık      canlı seç / bırak",
     "S            istatistik + ekran görüntüsü kaydet",
     "H            bu yardımı aç / kapat",
     "Q / ESC      çıkış",
@@ -46,8 +55,9 @@ HELP_LINES = (
     "RENKLER",
     "",
     "Canlı rengi  enerji: kırmızı (az) → sarı → turkuaz (dolu)",
-    "Yeşil nokta  besin",
-    "Gri halka    yakın zamanda ölen canlı",
+    "Yeşil nokta  besin · gri halka: yakın zamanda ölen canlı",
+    "Ağ kenarı    camgöbeği = pozitif ağırlık, turuncu = negatif",
+    "Ağ düğümü    aktivasyon: turuncu −1 … gri 0 … camgöbeği +1",
 )
 
 
@@ -59,25 +69,30 @@ class UIState:
     show_help: bool = False
     selected: int | None = None
     message: str = ""
+    mouse: tuple[int, int] | None = None  # tuval koordinatında fare (tooltip için)
 
 
 class Renderer:
-    WIN_W, WIN_H = 1420, 792
+    WIN_W, WIN_H = 1744, 792
     VIEW = pygame.Rect(12, 42, 1000, 700)
-    PANEL = pygame.Rect(1024, 42, 384, 700)
+    PANEL = pygame.Rect(1024, 42, 340, 700)
+    INSPECTOR = pygame.Rect(1376, 42, 356, 700)
 
     def __init__(self, screen: pygame.Surface, cfg: SimConfig):
         self.screen = screen
         self.font = theme.load_font(13)
         self.font_bold = theme.load_font(13, bold=True)
+        self.font_small = theme.load_font(12)
         self.font_title = theme.load_font(16, bold=True)
         self.overlay = pygame.Surface(self.VIEW.size, pygame.SRCALPHA)
         self.set_world(cfg)
 
         x, w = self.PANEL.x, self.PANEL.w
-        self.chart_pop = LineChart(pygame.Rect(x, 158, w, 150), "Canlı sayısı")
-        self.chart_energy = LineChart(pygame.Rect(x, 314, w, 150), "Ortalama enerji")
-        self.chart_surv = LineChart(pygame.Rect(x, 470, w, 150), "Hayatta kalma S(t) · Kaplan–Meier")
+        self.chart_pop = LineChart(pygame.Rect(x, 196, w, 130), "Canlı sayısı")
+        self.chart_energy = LineChart(pygame.Rect(x, 332, w, 130), "Ortalama enerji")
+        self.chart_surv = LineChart(pygame.Rect(x, 468, w, 130), "Hayatta kalma S(t) · Kaplan–Meier")
+        self.ledger_box = pygame.Rect(x, 604, w, 138)
+        self.inspector = BrainInspector(self.INSPECTOR, self.font, self.font_bold, self.font_small)
 
     # ------------------------------------------------------------ dönüşümler
     def set_world(self, cfg: SimConfig) -> None:
@@ -104,11 +119,12 @@ class Renderer:
         self.screen.fill(theme.BG)
         self._draw_world(world, ui, perception)
         self._draw_top_bar(world, ui)
-        self._draw_panel(world, ui, perception)
+        self._draw_panel(world)
+        self.inspector.draw(self.screen, world, ui, perception)
         self._draw_bottom_bar()
         if world.extinct:
             self._draw_center_box(
-                ["TÜM CANLILAR ÖLDÜ", "", f"t = {world.time:.1f} s", "R: yeniden başlat · N: yeni seed"]
+                ["TÜM CANLILAR ÖLDÜ", "", f"t = {world.time:.1f} s", "R: yeniden başlat · N: yeni seed · B: beyin"]
             )
         elif ui.show_help:
             self._draw_center_box(HELP_LINES, align_left=True)
@@ -118,31 +134,37 @@ class Renderer:
         pygame.draw.rect(scr, theme.WORLD_BG, self.world_rect)
         pygame.draw.rect(scr, theme.WORLD_BORDER, self.world_rect, 1)
         s = self.scale
+        sel = ui.selected if ui.selected is not None and ui.selected < pop.n else None
 
         # Görüş konileri (yarı saydam katman)
-        cone_ids = np.flatnonzero(pop.alive) if ui.show_vision else []
-        if ui.selected is not None and pop.alive[ui.selected] and not ui.show_vision:
-            cone_ids = [ui.selected]
-        if len(cone_ids):
+        cone_ids = list(np.flatnonzero(pop.alive)) if ui.show_vision else []
+        if sel is not None and pop.alive[sel] and sel not in cone_ids:
+            cone_ids.append(sel)
+        if cone_ids:
             self.overlay.fill((0, 0, 0, 0))
             off = self.VIEW.topleft
             for i in cone_ids:
                 pts = self._cone_points(pop.pos[i], pop.heading[i], cfg)
                 local = [(x - off[0], y - off[1]) for x, y in pts]
-                pygame.draw.polygon(self.overlay, theme.VISION_FILL, local)
-                pygame.draw.polygon(self.overlay, theme.VISION_EDGE, local, 1)
+                strong = i == sel
+                pygame.draw.polygon(self.overlay, (110, 180, 255, 40 if strong else 22), local)
+                pygame.draw.polygon(self.overlay, (110, 180, 255, 140 if strong else 70), local, 1)
             scr.blit(self.overlay, off)
 
-            for i in cone_ids:  # algılanan besine çizgi
+            for i in cone_ids:  # algılanan besin (yeşil) ve komşu (mavi) çizgileri
                 j = per.food_index[i]
                 if j >= 0:
-                    pygame.draw.line(
-                        scr, theme.SENSE_LINE, self.to_screen(*pop.pos[i]), self.to_screen(*world.food.pos[j]), 1
-                    )
+                    pygame.draw.line(scr, theme.SENSE_LINE, self.to_screen(*pop.pos[i]), self.to_screen(*world.food.pos[j]), 1)
+                k = per.neighbor_index[i]
+                if i == sel and k >= 0:
+                    pygame.draw.line(scr, theme.ACCENT, self.to_screen(*pop.pos[i]), self.to_screen(*pop.pos[k]), 1)
+                    pygame.draw.circle(scr, theme.ACCENT, self.to_screen(*pop.pos[k]), max(3, round(pop.radius * s)) + 3, 1)
 
         fr = max(2, round(cfg.food_radius * s))
         for x, y in world.food.pos:
             pygame.draw.circle(scr, theme.FOOD, self.to_screen(x, y), fr)
+        if sel is not None and per.food_index[sel] >= 0:
+            pygame.draw.circle(scr, theme.FOOD, self.to_screen(*world.food.pos[per.food_index[sel]]), fr + 4, 1)
 
         r = max(3, round(pop.radius * s))
         now = world.time
@@ -157,7 +179,7 @@ class Renderer:
             h = pop.heading[i]
             tip = self.to_screen(pop.pos[i, 0] + 1.7 * pop.radius * math.cos(h), pop.pos[i, 1] + 1.7 * pop.radius * math.sin(h))
             pygame.draw.line(scr, theme.HEADING, c, tip, 2)
-            if i == ui.selected:
+            if i == sel:
                 pygame.draw.circle(scr, theme.SELECT, c, r + 4, 1)
 
     def _cone_points(self, p: np.ndarray, heading: float, cfg: SimConfig, segments: int = 18):
@@ -169,9 +191,9 @@ class Renderer:
 
     def _draw_top_bar(self, world: World, ui: UIState) -> None:
         scr = self.screen
-        scr.blit(self.font_title.render(f"AETHER v{__version__} · Origin of Life", True, theme.TEXT), (12, 11))
+        scr.blit(self.font_title.render(f"AETHER v{__version__} · The First Brain", True, theme.TEXT), (12, 11))
         state, col = ("DURAKLATILDI", theme.WARN) if ui.paused else ("ÇALIŞIYOR", theme.ACCENT)
-        text = f"seed {world.cfg.seed}   t = {world.time:.1f} s   adım {world.step_count}   hız {ui.speed:g}×"
+        text = f"beyin {world.brain.label}   seed {world.cfg.seed}   t = {world.time:.1f} s   adım {world.step_count}   hız {ui.speed:g}×"
         img = self.font.render(text, True, theme.TEXT_DIM)
         scr.blit(img, (self.VIEW.right - img.get_width() - 140, 14))
         st = self.font_bold.render(state, True, col)
@@ -181,10 +203,11 @@ class Renderer:
             scr.blit(m, (self.PANEL.x, 14))
 
     def _draw_bottom_bar(self) -> None:
-        text = "SPACE duraklat   ↑↓ hız   → tek adım   R yeniden   N yeni seed   V görüş   S kaydet   H yardım   Q çıkış"
+        text = ("SPACE duraklat   ↑↓ hız   → tek adım   R yeniden   N yeni seed   B beyin   "
+                "tık/TAB canlı seç   V görüş   S kaydet   H yardım   Q çıkış")
         self.screen.blit(self.font.render(text, True, theme.TEXT_DIM), (12, self.VIEW.bottom + 14))
 
-    def _draw_panel(self, world: World, ui: UIState, per: Perception) -> None:
+    def _draw_panel(self, world: World) -> None:
         scr, pop, cfg, st = self.screen, world.population, world.cfg, world.stats
         x, y = self.PANEL.x, self.PANEL.y
 
@@ -193,14 +216,17 @@ class Renderer:
         km_t, km_s = kaplan_meier(ages, dead)
         med = median_survival(km_t, km_s)
         mean_e = float(pop.energy[pop.alive].mean()) if pop.alive.any() else 0.0
+        wf = world.ledger.waste_fraction()
 
-        box = pygame.Rect(x, y, self.PANEL.w, 108)
+        box = pygame.Rect(x, y, self.PANEL.w, 148)
         pygame.draw.rect(scr, theme.PANEL_BG, box, border_radius=6)
         rows = (
+            ("Beyin", world.brain.label),
             ("Canlı", f"{pop.n_alive} / {pop.n}"),
             ("Ort. enerji", f"{mean_e:.1f} / {cfg.energy_max:g}"),
             ("Besin (dünyada)", f"{world.food.count}"),
             ("Yenen besin", f"{world.food_eaten}"),
+            ("Enerji israfı", "—" if math.isnan(wf) else f"{100 * wf:.1f}%"),
             ("Medyan hayatta kalma", "—" if math.isnan(med) else f"{med:.1f} s"),
         )
         for k, (label, value) in enumerate(rows):
@@ -210,44 +236,33 @@ class Renderer:
             scr.blit(v, (box.right - v.get_width() - 10, yy))
 
         t_max = max(world.time, 10.0)
-        self.chart_pop.draw(
-            scr, self.font, [(st.time, st.alive, theme.SERIES_ALIVE, "")], x_max=t_max, y_max=max(pop.n, 1)
-        )
+        self.chart_pop.draw(scr, self.font, [(st.time, st.alive, theme.SERIES_ALIVE, "")], x_max=t_max, y_max=max(pop.n, 1))
         self.chart_energy.draw(
             scr, self.font, [(st.time, st.mean_energy, theme.SERIES_ENERGY, "")], x_max=t_max, y_max=cfg.energy_max
         )
         sx, sy = step_points(km_t, km_s, world.time)
-        self.chart_surv.draw(
-            scr,
-            self.font,
-            [(sx, sy, theme.SERIES_SURVIVAL, "")],
-            x_max=t_max,
-            y_max=1.0,
-            y_fmt="{:.1f}",
-        )
-        self._draw_selected(world, ui, per, pygame.Rect(x, 626, self.PANEL.w, 116))
+        self.chart_surv.draw(scr, self.font, [(sx, sy, theme.SERIES_SURVIVAL, "")], x_max=t_max, y_max=1.0, y_fmt="{:.1f}")
+        self._draw_ledger(world)
 
-    def _draw_selected(self, world: World, ui: UIState, per: Perception, box: pygame.Rect) -> None:
-        scr, pop, cfg = self.screen, world.population, world.cfg
-        pygame.draw.rect(scr, theme.PANEL_BG, box, border_radius=6)
-        i = ui.selected
-        if i is None:
-            scr.blit(self.font.render("Ayrıntı için bir canlıya tıkla.", True, theme.TEXT_DIM), (box.x + 10, box.y + 10))
-            return
-        status = "yaşıyor" if pop.alive[i] else "ÖLÜ"
-        lines = [
-            (f"Canlı #{i}  ({status})", theme.TEXT),
-            (f"enerji {pop.energy[i]:6.1f}   hız {pop.speed[i]:5.1f}   yön {math.degrees(pop.heading[i]):5.0f}°", theme.TEXT_DIM),
-            (f"yaş {pop.ages(world.time)[i]:7.1f} s   harcama {metabolic_rate(pop.speed[i], cfg):.2f} enerji/s", theme.TEXT_DIM),
-        ]
-        if per.food_seen[i]:
-            lines.append((f"besin: {per.food_dist[i]:5.1f} birim, α = {math.degrees(per.food_angle[i]):+.0f}°", theme.SERIES_FOOD))
-        else:
-            lines.append(("besin: görüş alanında yok → gezinme (OU)", theme.TEXT_DIM))
-        if per.neighbor_seen[i]:
-            lines.append((f"komşu #{per.neighbor_index[i]}: {per.neighbor_dist[i]:5.1f} birim, α = {math.degrees(per.neighbor_angle[i]):+.0f}°", theme.TEXT_DIM))
-        for k, (text, col) in enumerate(lines):
-            scr.blit((self.font_bold if k == 0 else self.font).render(text, True, col), (box.x + 10, box.y + 8 + k * 20))
+    def _draw_ledger(self, world: World) -> None:
+        """Enerji muhasebesi: brüt = faydalı + israf; giderler = bazal + hareket."""
+        scr, r, led = self.screen, self.ledger_box, world.ledger.totals()
+        card(scr, r, "ENERJİ MUHASEBESİ (bu koşu)", self.font_small)
+        scale = max(led["gross"], led["basal"] + led["movement"], 1.0)
+        bx, bw = r.x + 96, r.w - 170
+        items = (
+            ("brüt", led["gross"], theme.TEXT_DIM),
+            ("faydalı", led["useful"], theme.GOOD),
+            ("israf", led["waste"], theme.BAD),
+            ("bazal", led["basal"], theme.SERIES_ENERGY),
+            ("hareket", led["movement"], theme.NEG),
+        )
+        for k, (name, val, col) in enumerate(items):
+            yy = r.y + 26 + k * 21
+            scr.blit(self.font_small.render(name, True, theme.TEXT_DIM), (r.x + 10, yy))
+            pygame.draw.rect(scr, theme.NODE_ZERO, (bx, yy + 3, bw, 10), border_radius=3)
+            pygame.draw.rect(scr, col, (bx, yy + 3, max(2, int(bw * val / scale)), 10), border_radius=3)
+            scr.blit(self.font_small.render(f"{val:8.0f}", True, theme.TEXT), (bx + bw + 6, yy))
 
     def _draw_center_box(self, lines, align_left: bool = False) -> None:
         imgs = [self.font_bold.render(l, True, theme.TEXT) if l.isupper() else self.font.render(l, True, theme.TEXT) for l in lines]

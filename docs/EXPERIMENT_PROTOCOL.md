@@ -1,0 +1,109 @@
+# AETHER — Deney Protokolü
+
+Her sürümün deneyleri bu protokole uyar. Amaç: sonuçların **yanlılıktan arınmış,
+yeniden üretilebilir ve dürüst** raporlanması.
+
+## 1. Deney türleri
+
+| Tür | Tanım | Raporda |
+|---|---|---|
+| **Doğrulayıcı** (confirmatory) | Hipotezi, ölçütü ve analizi koşmadan önce yazılmış deney | Ana sonuç; karar bu deneylere dayanır |
+| **Keşif** (exploratory) | Sonuçları gördükten sonra eklenen deney ya da analiz | "Keşif (sonradan eklendi)" etiketiyle; yeni hipotez üretir, kanıt sayılmaz |
+| **Pilot** | Süre, bütçe ya da hata kontrolü | Test seed'leri **kullanılmaz** |
+
+## 2. Ön kayıt (deneyi koşmadan önce)
+
+`docs/V0.x_TEKNIK_KARAR.md` dosyasına şunlar yazılır:
+
+1. **Hipotez:** test edilebilir, yanlışlanabilir bir cümle.
+2. **Birincil ölçüt(ler):** tam tanım ve birim.
+3. **Kabul kriterleri:** sayısal eşikler. Örnek: "eşleştirilmiş farkın %95 GA'sı
+   tamamen < 0" ya da "RMST GA alt sınırı > −10 s".
+4. **Örneklem:** seed sayısı ve hangi seed kümesi.
+5. **Analiz planı:** hangi test, hangi karşılaştırma, model nasıl seçilecek.
+6. **Olası sonuçların yorumu:** "yalnızca 1 sağlanırsa …" gibi.
+
+Sonuçlar görüldükten sonra bu bölüm **değiştirilmez**. Düzeltme ya da yorum,
+altına tarihli bir "sonradan not" olarak eklenir.
+
+## 3. Seed kümeleri (rezerve aralıklar)
+
+| Küme | Aralık | Kullanım | Sürüm |
+|---|---|---|---|
+| Golden | 0, 7, 42 | V0.1 bit-düzeyinde regresyon | V0.1 |
+| V0.1 yeniden ölçüm | 200–219 | İsrafın bağımsız ölçümü | V0.2 |
+| Test | 10 000–10 029 | Yalnızca nihai karşılaştırma | V0.2 |
+| Tarama | 20 000–20 019 | Parametre taramaları (ör. Logic θ) | V0.2 |
+| Doğrulama | 500 000–500 005 | Model / şampiyon seçimi | V0.2 |
+| Eğitim | [1 000 000, 2 000 000) | Her nesilde yeni çekiliş | V0.2 |
+| Kullanıcı deneyleri | 40 000–40 999 | Öğrenme görevleri (B1–B3 vb.) | V0.2+ |
+| *Önerilen* | 30 000–30 099 | V0.3 test kümesi | V0.3 📝 |
+
+**Kurallar:**
+
+- Test seed'leri model seçimi, hiperparametre ayarı ya da pilot için
+  kullanılmaz. Bu kural `aether/learning/seeds.py` içinde kod ve testlerle
+  zorlanıyor.
+- Yeni bir sürüm yeni bir test kümesi rezerve eder. Eski kümeler eski
+  sonuçların yeniden üretimi için korunur.
+
+## 4. İstatistik
+
+| Konu | Kural |
+|---|---|
+| Örneklem | Doğrulayıcı karşılaştırmalarda ≥ 20, varsayılan 30 seed |
+| Raporlanacaklar | Ortalama, standart sapma (n − 1), %95 GA (Student t) |
+| Karşılaştırma | Aynı seed'lerde **eşleştirilmiş** fark ve onun GA'sı |
+| Anlamlılık | GA sıfırı içermiyorsa (eşleştirilmiş t-testi, p < 0,05 ile eşdeğer) |
+| Etki büyüklüğü | Anlamlılık tek başına yetmez; farkın büyüklüğü ve birimi yazılır |
+| Çoklu karşılaştırma | Çok kol varsa birincil karşılaştırma önceden seçilir; diğerleri "ikincil" ya da "keşif" |
+| Eğitim çalıştırmaları | Stokastik bir öğrenme yöntemi ≥ 3 bağımsız çalıştırma ile; hepsi raporlanır, yalnızca en iyisi değil |
+| Tavan ve taban etkileri | Ölçüt doyuyorsa (ör. F ≈ 1) açıkça not edilir |
+
+## 5. Determinizm ve yeniden üretim
+
+- Tüm rastgelelik `SeedSequence` alt akışlarından gelir (ARCHITECTURE §5).
+- Her raporun sayıları `scripts/` altındaki betiklerle birebir üretilir.
+- Rapora kütüphane sürümleri yazılır (NumPy, Python). Bit düzeyinde eşitlik
+  aynı makine ve aynı sürümler için garanti edilir.
+- Ara çıktılar `runs/` (git dışı), raporun dayandığı sonuçlar `results/v0.x/` (git içi).
+
+## 6. Başarısızlıklar ve çürüyen hipotezler
+
+- Başarısız ya da sonuçsuz deneyler raporda kalır. Örnek: V0.2 ablasyonu sonuçsuz,
+  "degrees kötü öğrenir" öngörüsü çürüdü.
+- Yanlış çıkan yorumlar düzeltilir ve düzeltme görünür kalır. Örnek: V0.2'deki
+  "besinden uzaklaşma" yorumu "hedef açı kayması" olarak düzeltildi.
+- Bunlar [LEARNING_JOURNAL.md](LEARNING_JOURNAL.md) dosyasına da işlenir.
+
+## 7. Rapor şablonu (`docs/V0.x_RAPOR.md`)
+
+1. Özet: soru, kısa cevap, ana sayılar, nitelendirmeler.
+2. Önceki sürümün korunması (testler, regresyon).
+3. Yöntem (kısa) ve karar kaydına bağlantı.
+4. Sonuçlar: önce doğrulayıcı, sonra keşif.
+5. Önceden tanımlı ölçütler tablosu (✅ / ❌).
+6. Araştırma sorusunun cevabı.
+7. Mühendislik doğrulaması.
+8. Bilinen eksikler ve geçerlilik tehditleri.
+9. Kullanıcı deneyleri ve parametreler.
+10. Yeniden üretim komutları.
+
+## 8. Onay gerektiren işlemler
+
+| İşlem | Kural |
+|---|---|
+| Remote push | Yalnızca açık kullanıcı onayıyla |
+| Yerel commit ve tag | Kullanıcı istediğinde ya da onayladığında |
+| Donanım erişimi (seri port, kamera, GPIO, motor sürücüsü) | Açık onay |
+| Fiziksel robot hareketi | Açık onay + bağımsız güvenlik katmanı + acil durdurma hazır |
+| Sistem paketleri, global pip | Yapılmaz; yalnızca proje `.venv`'i |
+
+## 9. Doğrulayıcı bir deneyi koşmadan önce kontrol listesi
+
+- [ ] Hipotez ve kabul kriterleri karar kaydına yazıldı
+- [ ] Seed kümesi seçildi; test kümesi pilotta kullanılmadı
+- [ ] Ölçüt kodu birim testli (ör. defter kapanışı)
+- [ ] Betik, sonuçları `results/v0.x/` altına yazıyor
+- [ ] Beklenen süre ölçüldü (pilot)
+- [ ] Karşılaştırma kolları eşdeğer başlangıç koşullarında

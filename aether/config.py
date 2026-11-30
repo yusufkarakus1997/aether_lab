@@ -66,6 +66,12 @@ class SimConfig:
     collision_iterations: int = 2  # çarpışma çözücüsünün Jacobi iterasyon sayısı
     stats_interval: int = 5  # kaç adımda bir istatistik kaydedilir
 
+    # ---------------------------------------------------------- V0.2 beyinler
+    # LogicBrain: E < θ·E_max ise "aç". θ* = 1 − food_energy/energy_max = 0.75
+    # israfsız en yüksek eşik (bkz. docs/MATEMATIK_V02.md §2). Instinct ve
+    # NeuralBrain bu parametreyi KULLANMAZ.
+    hunger_threshold: float = 0.75
+
     def __post_init__(self) -> None:
         if self.dt <= 0:
             raise ValueError("dt pozitif olmalı")
@@ -83,3 +89,5 @@ class SimConfig:
             raise ValueError("0 < energy_init_min ≤ energy_init_max ≤ energy_max olmalı")
         if not (0 < self.vision_fov <= 2 * math.pi):
             raise ValueError("vision_fov (0, 2π] aralığında olmalı")
+        if self.hunger_threshold <= 0:
+            raise ValueError("hunger_threshold pozitif olmalı (>1 ⇒ her zaman aç)")

@@ -1,6 +1,6 @@
-"""Kural tabanlı beyin: Algı → (itki a, dönüş ω).
+"""InstinctBrain — V0.1'in kural tabanlı beyni (davranış bit düzeyinde aynı).
 
-Bu V0.1'in "beyni"; öğrenme yok, elle yazılmış üç davranış üst üste biniyor:
+Algı → (itki a, dönüş ω); öğrenme yok, elle yazılmış üç davranış üst üste:
 
 1. Gezinme (wander) — Ornstein–Uhlenbeck (OU) süreci
        dω = −(ω/τ) dt + σ dW
@@ -21,28 +21,44 @@ Bu V0.1'in "beyni"; öğrenme yok, elle yazılmış üç davranış üst üste b
        ω −= K_avoid · sign(α_n) · (1 − d_n / d_avoid)
    Komşu soldaysa sağa, sağdaysa sola dön; yakınlaştıkça daha sert.
 
-Matematiksel ayrıntı: docs/MATEMATIK.md §5.
+Beslenme: temas eden her besini HER ZAMAN yer (V0.1 davranışı) → israf.
 
-Arayüz sözleşmesi (V0.2'de NeuralBrain aynısını uygulayacak):
-    decide(perception, population) -> (thrust (N,), turn (N,))
+Matematiksel ayrıntı: docs/MATEMATIK.md §5.
 """
 
 from __future__ import annotations
 
 import numpy as np
 
+from aether.brain.base import Action
 from aether.config import SimConfig
 from aether.creatures import Population
 from aether.sensors import Perception
 
 
-class RuleBrain:
+class InstinctBrain:
+    kind = "instinct"
+    label = "Instinct"
+
     def __init__(self, n: int, cfg: SimConfig, rng: np.random.Generator):
         self.cfg = cfg
         self.rng = rng
         self.wander = np.zeros(n)  # OU durumu: her canlının gezinme dönüş hızı
+        # Brain Inspector için son kararın nedenleri (dinamiği etkilemez)
+        self.last_seek = np.zeros(n, dtype=bool)
+        self.last_avoid = np.zeros(n, dtype=bool)
+
+    def act(self, perception: Perception, pop: Population) -> Action:
+        thrust, turn = self.decide(perception, pop)
+        self._remember(perception)
+        return Action(thrust, turn, np.ones(pop.n, dtype=bool))
+
+    def _remember(self, perception: Perception) -> None:
+        self.last_seek = perception.food_seen.copy()
+        self.last_avoid = perception.neighbor_seen & (perception.neighbor_dist < self.cfg.avoid_distance)
 
     def decide(self, perception: Perception, pop: Population) -> tuple[np.ndarray, np.ndarray]:
+        """V0.1 arayüzü: (itki, dönüş). Kod V0.1 ile birebir aynıdır."""
         cfg = self.cfg
         dt = cfg.dt
 
@@ -67,3 +83,6 @@ class RuleBrain:
         turn[near] -= cfg.avoid_gain * side * strength
 
         return thrust, turn
+
+
+RuleBrain = InstinctBrain  # V0.1 adıyla geriye uyumluluk

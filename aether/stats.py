@@ -20,6 +20,7 @@ olacak. Bkz. docs/MATEMATIK.md §9.
 from __future__ import annotations
 
 import csv
+from collections import deque
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -30,13 +31,21 @@ if TYPE_CHECKING:
 
 
 class StatsRecorder:
-    """Zaman serileri: canlı sayısı, ortalama enerji, besin sayısı."""
+    """Zaman serileri: canlı sayısı, ortalama enerji, besin sayısı.
 
-    def __init__(self) -> None:
+    V0.2 ekleri: kümülatif enerji muhasebesi (gross, waste, movement) ve
+    canlı başına enerji geçmişi (Brain Inspector için, son ~200 s halka tampon).
+    """
+
+    def __init__(self, energy_history: int = 1200) -> None:
         self.time: list[float] = []
         self.alive: list[int] = []
         self.mean_energy: list[float] = []
         self.food: list[int] = []
+        self.gross: list[float] = []
+        self.waste: list[float] = []
+        self.movement: list[float] = []
+        self.energy_trace: deque[tuple[float, np.ndarray]] = deque(maxlen=energy_history)
 
     def __len__(self) -> int:
         return len(self.time)
@@ -48,14 +57,27 @@ class StatsRecorder:
         self.alive.append(int(a.sum()))
         self.mean_energy.append(float(pop.energy[a].mean()) if a.any() else 0.0)
         self.food.append(world.food.count)
+        led = getattr(world, "ledger", None)
+        if led is not None:
+            self.gross.append(float(led.gross.sum()))
+            self.waste.append(float(led.waste.sum()))
+            self.movement.append(float(led.movement.sum()))
+        self.energy_trace.append((world.time, pop.energy.copy()))
 
-    def to_csv(self, path: str | Path) -> None:
+    def to_csv(self, path: str | Path, full: bool = False) -> None:
+        """full=True: muhasebe sütunlarını da yazar (gross, waste, movement)."""
         path = Path(path)
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open("w", newline="") as f:
             w = csv.writer(f)
-            w.writerow(["time", "alive", "mean_energy", "food"])
-            w.writerows(zip(self.time, self.alive, self.mean_energy, self.food))
+            if full and self.gross:
+                w.writerow(["time", "alive", "mean_energy", "food", "gross", "waste", "movement"])
+                w.writerows(
+                    zip(self.time, self.alive, self.mean_energy, self.food, self.gross, self.waste, self.movement)
+                )
+            else:
+                w.writerow(["time", "alive", "mean_energy", "food"])
+                w.writerows(zip(self.time, self.alive, self.mean_energy, self.food))
 
 
 def kaplan_meier(durations, observed) -> tuple[np.ndarray, np.ndarray]:

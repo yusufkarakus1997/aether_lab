@@ -10,6 +10,9 @@ sabit hızda yenmek için gereken güç P = F·v = k·m·v² dir. Hızlı gitmek
 karesel olarak pahalıdır → canlılar için "hız mı enerji mi" ödünleşimi.
 
 E ≤ 0 olan canlı ölür.
+
+V0.2: `eat_mask` (beynin "ye" kararı) ve `ledger` (muhasebe) isteğe bağlı
+parametreler olarak eklendi. İkisi de verilmezse davranış V0.1 ile aynıdır.
 """
 
 from __future__ import annotations
@@ -19,6 +22,7 @@ import numpy as np
 from aether.config import SimConfig
 from aether.creatures import Population
 from aether.food import FoodField
+from aether.ledger import EnergyLedger
 
 
 def metabolic_rate(speed: np.ndarray, cfg: SimConfig) -> np.ndarray:
@@ -26,17 +30,39 @@ def metabolic_rate(speed: np.ndarray, cfg: SimConfig) -> np.ndarray:
     return cfg.basal_cost + cfg.move_cost * np.square(speed)
 
 
-def apply_metabolism(pop: Population, cfg: SimConfig) -> None:
+def apply_metabolism(pop: Population, cfg: SimConfig, ledger: EnergyLedger | None = None) -> None:
     a = pop.alive
+    if ledger is not None:
+        ledger.record_metabolism(a, pop.speed[a], cfg.basal_cost, cfg.move_cost, cfg.dt)
     pop.energy[a] -= metabolic_rate(pop.speed[a], cfg) * cfg.dt
 
 
-def consume_food(pop: Population, food: FoodField, cfg: SimConfig) -> int:
+def food_contact(pop: Population, food: FoodField, cfg: SimConfig) -> np.ndarray:
+    """(N,) bool: yaşayan ve en az bir besine temas eden canlılar."""
+    contact = np.zeros(pop.n, dtype=bool)
+    if food.count == 0:
+        return contact
+    d = food.pos[None, :, :] - pop.pos[:, None, :]
+    dist = np.hypot(d[..., 0], d[..., 1])
+    contact = (dist < pop.radius + cfg.food_radius).any(axis=1)
+    return contact & pop.alive
+
+
+def consume_food(
+    pop: Population,
+    food: FoodField,
+    cfg: SimConfig,
+    eat_mask: np.ndarray | None = None,
+    ledger: EnergyLedger | None = None,
+) -> int:
     """Temas eden besinleri yer. Dönüş: yenen besin sayısı.
 
     Temas: |p_i − q_j| < r_canlı + r_besin.
-    Bir besine birden çok canlı değiyorsa en yakın olan yer (argmin; eşitlikte
-    küçük indeks) — sonuç işlem sırasından bağımsız ve deterministik.
+    Yeme yalnızca FİZİKSEL TEMAS varsa mümkündür; `eat_mask` (beynin kararı)
+    bunu daraltabilir ama genişletemez: uzaktaki besin "istenerek" yenemez.
+    Bir besine birden çok (yemek isteyen) canlı değiyorsa en yakın olan yer
+    (argmin; eşitlikte küçük indeks) — sonuç işlem sırasından bağımsız ve
+    deterministik.
 
     np.add.at neden? `energy[idx] += e` ifadesinde idx tekrar eden indeks
     içerirse NumPy her indekse yalnızca BİR kez ekler (tamponlu atama).
@@ -44,7 +70,8 @@ def consume_food(pop: Population, food: FoodField, cfg: SimConfig) -> int:
     np.add.at tamponsuz çalışır ve tekrarları doğru toplar.
     """
     m = food.count
-    alive_idx = np.flatnonzero(pop.alive)
+    can_eat = pop.alive if eat_mask is None else (pop.alive & eat_mask)
+    alive_idx = np.flatnonzero(can_eat)
     if m == 0 or alive_idx.size == 0:
         return 0
 
@@ -58,15 +85,21 @@ def consume_food(pop: Population, food: FoodField, cfg: SimConfig) -> int:
         return 0
 
     eaters = alive_idx[eater_local[eaten]]
+    before = pop.energy.copy() if ledger is not None else None
     np.add.at(pop.energy, eaters, cfg.food_energy)
+    uncapped = pop.energy.copy() if ledger is not None else None
     np.minimum(pop.energy, cfg.energy_max, out=pop.energy)
+    if ledger is not None:
+        ledger.record_eating(eaters, before, uncapped, pop.energy, cfg.food_energy)
     food.remove(eaten)
     return int(eaten.sum())
 
 
-def apply_deaths(pop: Population, now: float) -> np.ndarray:
+def apply_deaths(pop: Population, now: float, ledger: EnergyLedger | None = None) -> np.ndarray:
     """E ≤ 0 olanları öldürür. Dönüş: bu adımda ölenlerin indeksleri."""
     dying = pop.alive & (pop.energy <= 0.0)
+    if ledger is not None:
+        ledger.record_deaths(dying, pop.energy)
     pop.alive[dying] = False
     pop.energy[dying] = 0.0
     pop.speed[dying] = 0.0

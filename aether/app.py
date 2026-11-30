@@ -11,6 +11,12 @@ geçmesi demektir:
 Kesirli kısım bir biriktiricide (accumulator) tutulur. Hız değişince Δt
 DEĞİŞMEZ; yalnızca adım sayısı değişir. Bu yüzden 1× ile 64× aynı seed'de
 birebir aynı geçmişi üretir — determinizm hızdan bağımsızdır.
+
+Tuval ve pencere
+----------------
+Her şey sabit boyutlu bir tuvale (1744×792) çizilir. Masaüstü daha küçükse
+pencere orantılı küçültülür ve tuval her karede ölçeklenerek kopyalanır;
+fare koordinatları aynı oranla tuvale geri çevrilir.
 """
 
 from __future__ import annotations
@@ -24,6 +30,7 @@ from pathlib import Path
 os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
 import pygame  # noqa: E402
 
+from aether.brain import DEFAULT_MODEL, BrainSpec  # noqa: E402
 from aether.config import SimConfig  # noqa: E402
 from aether.sensors import sense  # noqa: E402
 from aether.viz.renderer import Renderer, UIState  # noqa: E402
@@ -34,15 +41,35 @@ RUNS_DIR = Path(__file__).resolve().parents[1] / "runs"
 MESSAGE_FRAMES = 180
 
 
+def _window_scale(w: int, h: int) -> float:
+    try:
+        dw, dh = pygame.display.get_desktop_sizes()[0]
+    except (pygame.error, IndexError):
+        return 1.0
+    if dw <= 0 or dh <= 0:
+        return 1.0
+    return min(1.0, (dw - 40) / w, (dh - 90) / h)
+
+
 class App:
-    def __init__(self, cfg: SimConfig, fps: int = 60):
+    def __init__(self, cfg: SimConfig, spec: BrainSpec | None = None, fps: int = 60):
         pygame.display.init()
         pygame.font.init()
-        self.screen = pygame.display.set_mode((Renderer.WIN_W, Renderer.WIN_H))
-        pygame.display.set_caption("AETHER v0.1 — Origin of Life")
+        W, H = Renderer.WIN_W, Renderer.WIN_H
+        self.view_scale = _window_scale(W, H)
+        self.window = pygame.display.set_mode((round(W * self.view_scale), round(H * self.view_scale)))
+        self.screen = pygame.Surface((W, H)) if self.view_scale < 1.0 else self.window  # çizim tuvali
+        pygame.display.set_caption("AETHER v0.2 — The First Brain")
         self.clock = pygame.time.Clock()
         self.fps = fps
         self.base_cfg = cfg
+        spec = spec or BrainSpec()
+        self.specs = [
+            spec if spec.kind == "instinct" else BrainSpec("instinct"),
+            spec if spec.kind == "logic" else BrainSpec("logic", hunger_threshold=cfg.hunger_threshold),
+            spec if spec.kind == "neural" else BrainSpec("neural", weights=str(DEFAULT_MODEL) if DEFAULT_MODEL.exists() else None),
+        ]
+        self.spec_idx = [s.kind for s in self.specs].index(spec.kind)
         self.renderer = Renderer(self.screen, cfg)
         self.ui = UIState()
         self.speed_idx = SPEEDS.index(1.0)
@@ -50,8 +77,12 @@ class App:
         self.restart(cfg.seed)
 
     # ---------------------------------------------------------------- durum
+    @property
+    def spec(self) -> BrainSpec:
+        return self.specs[self.spec_idx]
+
     def restart(self, seed: int) -> None:
-        self.world = World(replace(self.base_cfg, seed=seed))
+        self.world = World(replace(self.base_cfg, seed=seed), brain=self.spec.factory())
         self.step_acc = 0.0
         self.ui.selected = None
         self.ui.paused = False
@@ -80,9 +111,10 @@ class App:
         w = self.world
         out = RUNS_DIR / f"{datetime.now():%Y%m%d-%H%M%S}_seed{w.cfg.seed}_t{w.time:.0f}s"
         out.mkdir(parents=True, exist_ok=True)
-        w.stats.to_csv(out / "stats.csv")
+        w.stats.to_csv(out / "stats.csv", full=True)
         pygame.image.save(self.screen, str(out / "screenshot.png"))
-        (out / "config.json").write_text(json.dumps(asdict(w.cfg), indent=2))
+        info = {**asdict(w.cfg), "brain": asdict(self.spec), "ledger": w.ledger.totals()}
+        (out / "config.json").write_text(json.dumps(info, indent=2, ensure_ascii=False))
         return out
 
     # ---------------------------------------------------------------- girdi
@@ -90,8 +122,10 @@ class App:
         """False dönerse uygulama kapanır."""
         if ev.type == pygame.QUIT:
             return False
+        if ev.type == pygame.MOUSEMOTION:
+            self.ui.mouse = self._to_canvas(ev.pos)
         if ev.type == pygame.MOUSEBUTTONDOWN and ev.button == 1:
-            self.select_at(*ev.pos)
+            self.select_at(*self._to_canvas(ev.pos))
         if ev.type != pygame.KEYDOWN:
             return True
 
@@ -115,6 +149,12 @@ class App:
         elif k == pygame.K_n:
             self.restart(self.world.cfg.seed + 1)
             self.notify(f"Yeni deney: seed {self.world.cfg.seed}")
+        elif k == pygame.K_b:
+            self.spec_idx = (self.spec_idx + 1) % len(self.specs)
+            self.restart(self.world.cfg.seed)
+            self.notify(f"Beyin: {self.world.brain.label} (seed {self.world.cfg.seed})")
+        elif k == pygame.K_TAB:
+            self.select_next()
         elif k == pygame.K_v:
             self.ui.show_vision = not self.ui.show_vision
         elif k == pygame.K_h:
@@ -123,6 +163,9 @@ class App:
             out = self.save()
             self.notify(f"Kaydedildi: runs/{out.name}")
         return True
+
+    def _to_canvas(self, pos) -> tuple[int, int]:
+        return (round(pos[0] / self.view_scale), round(pos[1] / self.view_scale))
 
     def select_at(self, sx: int, sy: int) -> None:
         if not self.renderer.world_rect.collidepoint(sx, sy):
@@ -135,7 +178,23 @@ class App:
         hit = i >= 0 and d2[i] <= (3 * pop.radius) ** 2
         self.ui.selected = i if hit else None
 
+    def select_next(self) -> None:
+        alive = [int(i) for i in self.world.population.alive.nonzero()[0]]
+        if not alive:
+            self.ui.selected = None
+            return
+        cur = self.ui.selected if self.ui.selected is not None else -1
+        later = [i for i in alive if i > cur]
+        self.ui.selected = later[0] if later else alive[0]
+
     # ------------------------------------------------------------- döngü
+    def render(self) -> None:
+        w = self.world
+        perception = sense(w.population, w.food.pos, w.cfg)
+        self.renderer.draw(w, self.ui, perception)
+        if self.screen is not self.window:
+            pygame.transform.smoothscale(self.screen, self.window.get_size(), self.window)
+
     def run(self, max_frames: int | None = None) -> None:
         frames = 0
         running = True
@@ -148,9 +207,7 @@ class App:
                 self.message_timer -= 1
                 if self.message_timer == 0:
                     self.ui.message = ""
-            w = self.world
-            perception = sense(w.population, w.food.pos, w.cfg)
-            self.renderer.draw(w, self.ui, perception)
+            self.render()
             pygame.display.flip()
             self.clock.tick(self.fps)
             frames += 1
@@ -159,5 +216,5 @@ class App:
         pygame.quit()
 
 
-def run_app(cfg: SimConfig) -> None:
-    App(cfg).run()
+def run_app(cfg: SimConfig, spec: BrainSpec | None = None) -> None:
+    App(cfg, spec).run()
