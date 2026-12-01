@@ -8,17 +8,22 @@ algoritmalar ve robotik.
 | V0.1 — Origin of Life | Deterministik 2B dünya, enerji ekonomisi, kural tabanlı canlılar | ✓ (`git tag v0.1`) |
 | V0.2 — The First Brain | Üç beyin, enerji muhasebesi, evrim stratejisiyle öğrenme, Brain Inspector, karşılaştırmalı deneyler | ✓ (`git tag v0.2`) |
 | V0.3 — Genesis | Bireysel genomlar, enerji maliyetli üreme, doğal seçilim, soy ağacı, Evolution Inspector | ✓ (`git tag v0.3`) |
-| **V0.4 — Civilization** | İletişim, hafıza (Elman RNN), enerji paylaşımı, yaşlanma, sosyal ağ analizi, Civilization Inspector | ✓ (değerlendirme bekliyor) |
-| V0.5 — Morphogenesis | Gövde ve beynin birlikte evrimi | ⏸ |
+| V0.4 — Civilization | İletişim, hafıza (Elman RNN), enerji paylaşımı, yaşlanma, sosyal ağ analizi, Civilization Inspector | ✓ (`git tag v0.4`) |
+| **V0.5 — Morphogenesis** | MuJoCo'da gövde (morfoloji) ve sinir ağı kontrolcünün birlikte evrimsel optimizasyonu, fizik doğrulaması, NSGA-II, Morphogenesis Studio, MJCF/URDF dışa aktarma | ✓ (değerlendirme bekliyor) |
 | V0.6 — Embodiment | ROS 2 / Gazebo, Sim2Real, gömülü inference | ⏸ |
 
 Tam program, kurallar ve sürüm kapısı: **[docs/ROADMAP.md](docs/ROADMAP.md)**
 
-**V0.4 araştırma sorusu:** Bireysel doğal seçilim altında iletişim, hafıza ve
-enerji paylaşımı kapasitesi, sürdürülebilir iş birliğinin ortaya çıkmasına
-yardımcı olabilir mi? → **[docs/V0.4_RAPOR.md](docs/V0.4_RAPOR.md)**
+**V0.5 araştırma sorusu:** Mekanik tasarım ve sinir ağı kontrol politikasının birlikte
+evrimleşmesi, farklı çevre koşullarına uyum sağlayan robotlar üretebilir mi?
+**Kısa cevap: kısmen.** Ortama özgü morfolojiler çıktı: engebede büyük tekerlek, koridorda
+dar gövde, eğimde yüksek özgül tork. Ama tasarımlar mühendislik referansını genel olarak
+geçemedi: engebede daha iyi, koridorda daha kötü. Optimum kısıt sınırında oturduğu için
+güvenlik marjı ve üretim toleransı zayıf.
+→ **[docs/V0.5_RAPOR.md](docs/V0.5_RAPOR.md)**
 
-Önceki sorular: V0.3 (kısıtlama korunur mu?) → [docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md) ·
+Önceki sorular: V0.4 (iletişim ve paylaşım iş birliği üretir mi?) → [docs/V0.4_RAPOR.md](docs/V0.4_RAPOR.md) ·
+V0.3 (kısıtlama korunur mu?) → [docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md) ·
 V0.2 (israfı öğrenebilirler mi?) → [docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md)
 
 ## Hızlı başlangıç
@@ -33,6 +38,8 @@ cd ~/aether_lab
 ./run.sh --evo P-yama                     # bölgesel besin yoğunluğu (F: ısı haritası)
 ./run.sh --civ F-V04                      # V0.4 sandbox: RNN + iletişim + paylaşım (G ×2: Civilization Inspector)
 ./run.sh --civ SIGNALER                   # sabit anlamlı besin çağrısı (pozitif kontrol)
+./run.sh studio                           # V0.5 Morphogenesis Studio (referans robotlar)
+./run.sh studio --run results/v0.5/main/runs/body_D_70000_nsga2_6000.json   # evrimleşmiş bir koşu
 ./test.sh                                 # tüm testler
 ```
 
@@ -49,6 +56,14 @@ cd ~/aether_lab
 | `./run.sh civ --invasion --conditions FULL --seeds 10 --duration 3600 --out results/benim_E` | Deney E: bedavacı istilası |
 | `./scripts/v04_run_main.sh` ve `.venv/bin/python scripts/v04_analysis.py` | V0.4 raporunu yeniden üret (~5 saat, 16 iş parçacığı) |
 | `.venv/bin/python scripts/v04_performance.py` | N = 30…1 000 performans (makine boşken) |
+| `./run.sh morph --exp main --workers 14` | V0.5 ana deneyleri (kollar × ortamlar × seed'ler); `--exp pilot`, `--exp slopes` |
+| `./scripts/v05_run_main.sh` | V0.5 raporunu yeniden üret: ana + eğim + doğrulama + performans + analiz (~10 saat, 14 süreç) |
+| `.venv/bin/python scripts/v05_physics_validation.py` | Fizik doğrulaması (analitik ↔ MuJoCo, 43 kontrol, ~10 s) |
+| `.venv/bin/python scripts/v05_engine_eval.py --gazebo` | MuJoCo / PyBullet / Gazebo karşılaştırması |
+| `.venv/bin/python scripts/v05_performance.py` | CPU ölçekleme ve GPU (MuJoCo Warp) ölçümü (makine boşken); `--gpu-only` yalnız GPU bölümünü yeniler |
+| `.venv/bin/python scripts/v05_export_designs.py` | Seçilen tasarımları dışa aktar (JSON, MJCF, URDF taslağı, STL, BOM, rapor) |
+| `.venv/bin/python scripts/v05_posthoc.py` | Sonradan analizler: hız sınırı ayrıştırması, arşiv hiperhacmi (karar kuralı değil; ~20 dk) |
+| `.venv/bin/python scripts/v05_manufacturability.py` | Standart değerlere yuvarlayıp yeniden değerlendir (~2 dk, 14 süreç) |
 | `.venv/bin/python -m aether.experiments.probe --model models/neural_v02.npz --out results/probe` | Yeme kararı enerjiye bağlı mı? |
 | `.venv/bin/python scripts/v02_logic_sweep.py` | LogicBrain eşik taraması |
 | `./scripts/v02_train_main.sh`, `./scripts/v02_train_ablation.sh` | Rapordaki eğitimleri birebir yeniden üret |
@@ -77,6 +92,21 @@ cd ~/aether_lab
 (dünyada), sinir ağı topolojisi ve gerçek zamanlı aktivasyonlar (düğümün
 üstüne gel → değer ve en güçlü ağırlıklar), kural beyinlerinde etkin karar
 dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
+
+### Morphogenesis Studio (`./run.sh studio`)
+
+| Tuş | İşlev |
+|---|---|
+| `SPACE` / `R` | duraklat / bölümü baştan başlat |
+| `N` / `B` | sonraki / önceki değerlendirme parkuru |
+| `E` | ortam: A → B → C10 → C20 → C30 → D |
+| `←` / `→` | tasarım seç (en iyi + son popülasyon + referanslar) |
+| `M` | manuel sürüş (ok tuşları) ↔ kontrolcü |
+| `1`–`5` | panel: genom · Pareto (tıkla, seç) · soy ağacı · karşılaştır · kayıtlar |
+| `C` / `P` | ikinci tasarımı yan yana koş / ebeveyni karşılaştır |
+| `S` | bölüm kaydını `runs/studio/` altına kaydet; kayıtlar panelinde `ENTER` oynatır, `,` `.` kare atlar |
+| `L` / `K` / `G` | sensör ışınları / temas noktaları ve kuvvetleri / ağırlık merkezi |
+| `+` / `−` | simülasyon hızı · fare: sürükle döndür, tekerlek yakınlaş |
 
 ## Mimari
 
@@ -139,6 +169,12 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 | [docs/MATEMATIK_V04.md](docs/MATEMATIK_V04.md) | RNN, POMDP, entropi, karşılıklı bilgi, oyun teorisi, Hamilton, sosyal ağlar, graf teorisi, çoklu ajan |
 | [docs/V0.4_RAPOR.md](docs/V0.4_RAPOR.md) | V0.4 deney raporu |
 | [docs/V0.4_GOREVLER.md](docs/V0.4_GOREVLER.md) | V0.4 görevleri: RNN, karşılıklı bilgi, karşılıklılık (`exercises/v04/`) + 3 bilimsel deney |
+| [docs/V0.5_TEKNIK_KARAR.md](docs/V0.5_TEKNIK_KARAR.md) | V0.5: fizik motoru kararı, genom, uygulanabilirlik, ön kayıt (§9), pilot (Ek A) |
+| [docs/V0.5_FIZIK_DOGRULAMA.md](docs/V0.5_FIZIK_DOGRULAMA.md) | Fizik doğrulaması: protokol (ölçümden önce), sonuçlar, protokol değişiklikleri |
+| [docs/MATEMATIK_V05.md](docs/MATEMATIK_V05.md) | Rijit cisim, diferansiyel sürüş, Newton–Euler, atalet, sürtünme ve çekiş, devrilme, DC motor, enerji, Pareto, NSGA-II |
+| [docs/V0.5_RAPOR.md](docs/V0.5_RAPOR.md) | V0.5 deney raporu |
+| [docs/V0.5_GOREVLER.md](docs/V0.5_GOREVLER.md) | V0.5 görevleri: eğimde tork ve çekiş, ağırlık merkezi ve devrilme, Pareto sıralama (`exercises/v05/`) + 3 bilimsel deney |
+| [docs/HATA_KAYDI.md](docs/HATA_KAYDI.md) | Sürümler boyunca hata ve düzeltme kaydı |
 
 ## Öğrenme görevleri
 
@@ -146,13 +182,23 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 ./test.sh exercises/v02 -v     # başlangıçta 25 test kırmızı; fonksiyonları sen yazınca yeşile döner
 ./test.sh exercises/v03 -v     # V0.3: 16 test
 ./test.sh exercises/v04 -v     # V0.4: 16 test
+./test.sh exercises/v05 -v     # V0.5: 14 test
 ```
 
-Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1–V0.4 testlerini çalıştırır.
+Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1–V0.5 testlerini çalıştırır.
 
 ## Ortam
 
 - Python 3.12 (sistem). `.venv`, `--system-site-packages` ile oluşturuldu:
   NumPy, pytest ve matplotlib (yalnızca rapor grafikleri için) sistemden;
   venv'e yalnızca `pygame` kurulu. V0.2 yeni bağımlılık eklemedi.
+- V0.5 venv'e sabit sürümle `mujoco==3.17.0` ve (yalnız motor karşılaştırması için) `pybullet==3.2.7`
+  ekledi (`requirements.txt`). Var olan bir venv için: `.venv/bin/pip install -r requirements.txt`.
+  İsteğe bağlı GPU ölçümü: `requirements-gpu.txt` (`mujoco-warp`, `warp-lang`; ana boru hattı GPU kullanmaz).
+- Studio'nun 3B görünümü MuJoCo'nun ekran dışı çizicisini GLFW ile kullanır (`MUJOCO_GL=glfw`).
 - Ortamı sıfırlamak için: `rm -rf .venv && ./run.sh`
+
+## Lisans
+
+[MIT](LICENSE). Ham koşu dosyaları (`results/**/runs/`) depoya dahil değildir; raporlardaki
+komutlarla yeniden üretilebilir.

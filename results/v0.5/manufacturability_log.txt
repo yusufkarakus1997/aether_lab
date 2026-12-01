@@ -1,0 +1,13 @@
+body           n=32  geçerli başarı 0.84 → 0.41  Δ -0.427 [-0.597, -0.256]  yuvarlanınca uygulanamaz 7
+               delta_success                Δ -0.203 [-0.342, -0.065] n=32
+               delta_nospeed                Δ -0.195 [-0.335, -0.056] n=32
+               delta_success_feasible_only  Δ -0.012 [-0.037, +0.013] n=25
+coevo_classic  n=32  geçerli başarı 0.85 → 0.60  Δ -0.247 [-0.404, -0.089]  yuvarlanınca uygulanamaz 4
+               delta_success                Δ -0.103 [-0.207, +0.001] n=32
+               delta_nospeed                Δ -0.098 [-0.201, +0.004] n=32
+               delta_success_feasible_only  Δ -0.000 [-0.022, +0.022] n=28
+coevo          n=32  geçerli başarı 0.66 → 0.47  Δ -0.192 [-0.324, -0.061]  yuvarlanınca uygulanamaz 3
+               delta_success                Δ -0.070 [-0.162, +0.021] n=32
+               delta_nospeed                Δ -0.070 [-0.162, +0.021] n=32
+               delta_success_feasible_only  Δ +0.003 [-0.019, +0.026] n=29
+→ results/v0.5/manufacturability.json

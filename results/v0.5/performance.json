@@ -1,0 +1,128 @@
+{
+ "cpu_count": 16,
+ "load_avg_start": [
+  1.60693359375,
+  2.0498046875,
+  6.0732421875
+ ],
+ "raw_mj_step_us": 25.15785860014148,
+ "episode_profile": {
+  "A": {
+   "compile_ms": 6.66963700496126,
+   "episode_s": 0.24992725798801985,
+   "sim_s": 4.32,
+   "realtime_x": 17.285029391260228,
+   "physics_frac": 0.2608937866773099,
+   "steps": 2160,
+   "us_per_physics_step_total": 115.70706388334253
+  },
+  "B": {
+   "compile_ms": 15.425924997543916,
+   "episode_s": 0.12159711599815637,
+   "sim_s": 4.12,
+   "realtime_x": 33.88238253991539,
+   "physics_frac": 0.5164566232498671,
+   "steps": 2060,
+   "us_per_physics_step_total": 59.02772621269727
+  },
+  "C20": {
+   "compile_ms": 7.099691007169895,
+   "episode_s": 0.11357040901202708,
+   "sim_s": 4.04,
+   "realtime_x": 35.57264638865714,
+   "physics_frac": 0.4949399726240983,
+   "steps": 2020,
+   "us_per_physics_step_total": 56.22297475842925
+  },
+  "D": {
+   "compile_ms": 6.524893004097976,
+   "episode_s": 0.17411138900206424,
+   "sim_s": 6.18,
+   "realtime_x": 35.494518970994655,
+   "physics_frac": 0.40635385989860395,
+   "steps": 3090,
+   "us_per_physics_step_total": 56.34672783238325
+  }
+ },
+ "nn_inference": {
+  "numpy_single_us": 3.315020199806895,
+  "torch_cuda_batch1_us": 56.72371300170198,
+  "torch_cuda_batch32_us": 36.11198950238759,
+  "torch_cuda_batch4096_us": 91.54403200227534
+ },
+ "scaling": {
+  "1": {
+   "wall_s": 3.7925378370127873,
+   "episodes": 24,
+   "episodes_per_s": 6.328216363664213,
+   "sim_s_per_wall_s": 44.23950589564924,
+   "worker_rss_mb": 709.3984375
+  },
+  "2": {
+   "wall_s": 3.7992392840096727,
+   "episodes": 48,
+   "episodes_per_s": 12.634108149498118,
+   "sim_s_per_wall_s": 71.74067744223348,
+   "worker_rss_mb": 709.3984375
+  },
+  "4": {
+   "wall_s": 3.881162484001834,
+   "episodes": 96,
+   "episodes_per_s": 24.734857248495096,
+   "sim_s_per_wall_s": 131.95015723020114,
+   "worker_rss_mb": 709.5234375
+  },
+  "8": {
+   "wall_s": 4.184874298996874,
+   "episodes": 192,
+   "episodes_per_s": 45.879514241568245,
+   "sim_s_per_wall_s": 239.37158643931548,
+   "worker_rss_mb": 709.5234375
+  },
+  "14": {
+   "wall_s": 6.152057218001573,
+   "episodes": 336,
+   "episodes_per_s": 54.61587694874298,
+   "sim_s_per_wall_s": 305.2507370225697,
+   "worker_rss_mb": 709.6484375
+  }
+ },
+ "gpu": {
+  "warp": "1.17.0",
+  "device": "cuda:0",
+  "steps": 500,
+  "worlds": {
+   "1": {
+    "us_per_batch_step": 345.9458400029689,
+    "world_steps_per_s": 2890.62588522937,
+    "pos_diff_vs_cpu_m": 0.0016196050854912682,
+    "repeat_bitwise_equal": false
+   },
+   "64": {
+    "us_per_batch_step": 449.7965940099675,
+    "world_steps_per_s": 142286.53763123372,
+    "pos_diff_vs_cpu_m": 0.0016198228884968307,
+    "repeat_bitwise_equal": false
+   },
+   "128": {
+    "us_per_batch_step": 569.0748979977798,
+    "world_steps_per_s": 224926.45599085867,
+    "pos_diff_vs_cpu_m": 0.0016197792773341815,
+    "repeat_bitwise_equal": false
+   },
+   "256": {
+    "error": "RuntimeError(\"Failed to allocate 759169024 bytes on device 'cuda:0'\")"
+   }
+  },
+  "load_avg": [
+   1.7607421875,
+   1.623046875,
+   4.17822265625
+  ]
+ },
+ "load_avg_end": [
+  2.91552734375,
+  2.30419921875,
+  6.0283203125
+ ]
+}

@@ -1,0 +1,16 @@
+[morph] 14 görev, 0 hazır, 14 koşulacak, 14 işçi
+  [1/14] body          A    79001 başarı(ev)=1.00 683s  (geçen 684s)
+  [2/14] body          A    79000 başarı(ev)=1.00 859s  (geçen 860s)
+  [3/14] brain         A    79001 başarı(ev)=0.05 1060s  (geçen 1060s)
+  [4/14] coevo         D    79001 başarı(ev)=0.00 1322s  (geçen 1323s)
+  [5/14] brain         A    79001 başarı(ev)=1.00 1436s  (geçen 1436s)
+  [6/14] brain         A    79000 başarı(ev)=1.00 1574s  (geçen 1575s)
+  [7/14] body          D    79000 başarı(ev)=1.00 1604s  (geçen 1605s)
+  [8/14] body          D    79001 başarı(ev)=0.00 1688s  (geçen 1688s)
+  [9/14] brain         D    79000 başarı(ev)=0.00 1693s  (geçen 1693s)
+  [10/14] coevo         A    79001 başarı(ev)=1.00 1704s  (geçen 1705s)
+  [11/14] coevo         A    79000 başarı(ev)=1.00 1782s  (geçen 1782s)
+  [12/14] brain         A    79000 başarı(ev)=1.00 1811s  (geçen 1811s)
+  [13/14] brain         D    79001 başarı(ev)=0.00 1836s  (geçen 1837s)
+  [14/14] coevo         D    79000 başarı(ev)=0.40 2082s  (geçen 2082s)
+[morph] bitti: 2082 s → results/v0.5/pilot

@@ -12,8 +12,8 @@ mühendislik, matematik ve bilimsel araştırma yeteneklerini geliştirmek.
 | V0.1 | Origin of Life | ✅ tamamlandı | `git tag v0.1`, [V0.1_RAPOR.md](V0.1_RAPOR.md) |
 | V0.2 | The First Brain | ✅ tamamlandı | `git tag v0.2`, [V0.2_RAPOR.md](V0.2_RAPOR.md), 130 test |
 | V0.3 | Genesis | ✅ tamamlandı | `git tag v0.3`, [V0.3_RAPOR.md](V0.3_RAPOR.md), 173 test |
-| V0.4 | Civilization | 🟡 tamamlandı, kullanıcı değerlendirmesi bekleniyor (commit yok) | [V0.4_RAPOR.md](V0.4_RAPOR.md) |
-| V0.5 | Morphogenesis | ⏸ | — |
+| V0.4 | Civilization | ✅ tamamlandı | `git tag v0.4` (`cb659c1`), [V0.4_RAPOR.md](V0.4_RAPOR.md), 278 test |
+| V0.5 | Morphogenesis | 🟡 tamamlandı, kullanıcı değerlendirmesi bekleniyor (commit yok) | [V0.5_RAPOR.md](V0.5_RAPOR.md), [V0.5_FIZIK_DOGRULAMA.md](V0.5_FIZIK_DOGRULAMA.md) |
 | V0.6 | Embodiment | ⏸ | — |
 
 ## Sürümler
@@ -49,6 +49,10 @@ mühendislik, matematik ve bilimsel araştırma yeteneklerini geliştirmek.
 - Beyin ve gövdenin birlikte evrimleşmesi; fiziksel uygulanabilirlik kısıtları.
 - Çok amaçlı optimizasyon; farklı arazilere adaptasyon.
 - Evrimleşen tasarımların dışa aktarılması; fizik motoru değerlendirmesi.
+- *Uygulandı (V0.5):* MuJoCo 3.17 ile bağımsız robot tasarım modülü (`aether/morpho/`), sabit
+  topoloji (4 tekerlekli kızaklı sürüş). Değişken tekerlek sayısı, Ackermann direksiyon ve eklemli
+  yapılar sonraki ayrı alt deneylere bırakıldı. Kızaklı dönüş fiziği kısmen doğrulandı
+  (V0.5_FIZIK_DOGRULAMA B.3); V0.6'dan önce gerçek ölçümle karşılaştırılmalı.
 
 ### V0.6 — Embodiment
 - Öğrenilmiş politikaların dışa aktarılması; Gazebo ve ROS 2 adaptörleri.

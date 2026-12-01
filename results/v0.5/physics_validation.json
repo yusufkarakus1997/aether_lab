@@ -1,0 +1,595 @@
+{
+ "mujoco": "3.17.0",
+ "elapsed_s": 7.406081856999663,
+ "n": 43,
+ "passed": 26,
+ "checks": [
+  {
+   "check": "1 en büyük hız (V-ref)",
+   "measured": 2.5920190546163826,
+   "analytic": 2.593860755973699,
+   "tolerance": 0.02,
+   "pass": true,
+   "rel_err": 0.00071002321657975
+  },
+  {
+   "check": "2 ivmelenme (V-ref, μ=0.8)",
+   "measured": 2.5920178901097772,
+   "analytic": 2.593859728914036,
+   "tolerance": 0.03,
+   "pass": true,
+   "max_err_frac": 0.01665892512594472,
+   "t90_measured": 0.38200000000000034,
+   "t90_analytic": 0.378
+  },
+  {
+   "check": "2 ivmelenme (V-ref, μ=2.0)",
+   "measured": 2.592018238804645,
+   "analytic": 2.5938600630969777,
+   "tolerance": 0.03,
+   "pass": true,
+   "max_err_frac": 0.027385006886225565,
+   "t90_measured": 0.3420000000000003,
+   "t90_analytic": 0.327
+  },
+  {
+   "check": "1 en büyük hız (V-farm)",
+   "measured": 1.3183692122953872,
+   "analytic": 1.3187763563126087,
+   "tolerance": 0.02,
+   "pass": true,
+   "rel_err": 0.00030872862959109397
+  },
+  {
+   "check": "2 ivmelenme (V-farm, μ=0.8)",
+   "measured": 1.3183692123081923,
+   "analytic": 1.3187763562975816,
+   "tolerance": 0.03,
+   "pass": false,
+   "max_err_frac": 0.033228788938851006,
+   "t90_measured": 0.16200000000000014,
+   "t90_analytic": 0.157
+  },
+  {
+   "check": "2 ivmelenme (V-farm, μ=2.0)",
+   "measured": 1.3183692122795325,
+   "analytic": 1.318776356306461,
+   "tolerance": 0.03,
+   "pass": false,
+   "max_err_frac": 0.05304714533131225,
+   "t90_measured": 0.14200000000000013,
+   "t90_analytic": 0.129
+  },
+  {
+   "check": "1 en büyük hız (V-small)",
+   "measured": 2.832113640628121,
+   "analytic": 2.836076154556042,
+   "tolerance": 0.02,
+   "pass": true,
+   "rel_err": 0.0013971817793240534
+  },
+  {
+   "check": "2 ivmelenme (V-small, μ=0.8)",
+   "measured": 2.829979080528924,
+   "analytic": 2.8340117083538687,
+   "tolerance": 0.03,
+   "pass": true,
+   "max_err_frac": 0.008507460828332352,
+   "t90_measured": 0.6620000000000005,
+   "t90_analytic": 0.66
+  },
+  {
+   "check": "2 ivmelenme (V-small, μ=2.0)",
+   "measured": 2.8302325989855572,
+   "analytic": 2.834253420949909,
+   "tolerance": 0.03,
+   "pass": true,
+   "max_err_frac": 0.005949412223889022,
+   "t90_measured": 0.6320000000000005,
+   "t90_analytic": 0.627
+  },
+  {
+   "check": "3a yerinde dönüş (V-ref, μ=0.8)",
+   "measured": -3.7956937473699965,
+   "analytic": -5.23010778288056,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.27426089385877594,
+   "model_converged": true
+  },
+  {
+   "check": "3b dönüş yarıçapı (V-ref, u=1.0/0.5, μ=0.8)",
+   "measured": 4.357628954706824,
+   "analytic": 2.5694660597775285,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.6959278127550436,
+   "yaw_rate": -0.4397894186736471,
+   "yaw_rate_model": -0.7491741696036597,
+   "kinematic_radius": 0.78,
+   "icr_expansion": 5.586703788085671,
+   "model_converged": true,
+   "speed": 1.9376808321240921
+  },
+  {
+   "check": "3b dönüş yarıçapı (V-ref, u=1.0/0.0, μ=0.8)",
+   "measured": 0.528643816494964,
+   "analytic": 0.3750245170485085,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.4096246844218593,
+   "yaw_rate": -2.13632936418162,
+   "yaw_rate_model": -3.0015164585893888,
+   "kinematic_radius": 0.26,
+   "icr_expansion": 2.0332454480575537,
+   "model_converged": false,
+   "speed": 1.1463126760059594
+  },
+  {
+   "check": "3a yerinde dönüş (V-farm, μ=0.8)",
+   "measured": -1.3788182918141223,
+   "analytic": -1.5930968163672325,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.13450439568496123,
+   "model_converged": true
+  },
+  {
+   "check": "3b dönüş yarıçapı (V-farm, u=1.0/0.5, μ=0.8)",
+   "measured": 3.551980210507193,
+   "analytic": 2.962027224449142,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.19917203366277855,
+   "yaw_rate": -0.2753605666028338,
+   "yaw_rate_model": -0.33266694354055376,
+   "kinematic_radius": 1.4249999999999998,
+   "icr_expansion": 2.4926176915839955,
+   "model_converged": true,
+   "speed": 0.9884464856305546
+  },
+  {
+   "check": "3b dönüş yarıçapı (V-farm, u=1.0/0.0, μ=0.8)",
+   "measured": 1.0184997896602055,
+   "analytic": 0.8482580542433211,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.20069568990859338,
+   "yaw_rate": -0.6332233319830496,
+   "yaw_rate_model": -0.7674556113927427,
+   "kinematic_radius": 0.475,
+   "icr_expansion": 2.1442100834951696,
+   "model_converged": true,
+   "speed": 0.6636330718179437
+  },
+  {
+   "check": "3a yerinde dönüş (V-ref, μ=0.5)",
+   "measured": -4.870288943440183,
+   "analytic": -5.595379419052985,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.1295873650933796,
+   "model_converged": true
+  },
+  {
+   "check": "3c Coulomb sürtünme yasası (kayan gövde, V-ref, μ=0.8)",
+   "measured": {
+    "stop_dist": 0.25576984470420117,
+    "dir_change_deg": 1.2664812245814736
+   },
+   "analytic": {
+    "stop_dist": 0.254841997961264,
+    "dir_change_deg": 0.0
+   },
+   "tolerance": {
+    "dist_rel": 0.02,
+    "dir_deg": 1.0
+   },
+   "pass": false,
+   "rel_err": 0.0036408706192854402,
+   "post_hoc": true
+  },
+  {
+   "check": "3c Coulomb sürtünme yasası (kayan gövde, V-ref, μ=0.5)",
+   "measured": {
+    "stop_dist": 0.4076032375082167,
+    "dir_change_deg": 0.01827526273829781
+   },
+   "analytic": {
+    "stop_dist": 0.4077471967380224,
+    "dir_change_deg": 0.0
+   },
+   "tolerance": {
+    "dist_rel": 0.02,
+    "dir_deg": 1.0
+   },
+   "pass": true,
+   "rel_err": 0.00035306001109848247,
+   "post_hoc": true
+  },
+  {
+   "check": "3d dönüş farkının tasarıma bağımlılığı (sim/model, yerinde dönüş)",
+   "measured": {
+    "mean": 0.8577461639442872,
+    "sd": 0.21013395586525943,
+    "min": 0.2942617660668048,
+    "max": 1.0616922200790588
+   },
+   "analytic": 1.0,
+   "tolerance": "tanı",
+   "pass": true,
+   "ratios": [
+    0.9277858656178514,
+    0.9926309645411409,
+    0.742543344676211,
+    0.7838154452012672,
+    0.8303834066032139,
+    0.2942617660668048,
+    0.8935693575415414,
+    0.5185691418745406,
+    1.0229140625697994,
+    1.052372763932284,
+    0.871334331996466,
+    0.7310073322640994,
+    1.0616922200790588,
+    1.031089926123578,
+    0.9693149755410068,
+    1.0006537184797306
+   ],
+   "post_hoc": true,
+   "diagnostic": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-ref, u=1.0/-1.0, μ=0.8)",
+   "measured": -3.7956937473699965,
+   "analytic": -5.230107054724665,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.27426079281854815,
+   "quasi_static_wz": -5.23010778288056,
+   "dynamic_wheels": [
+    21.993853064414196,
+    -21.929137458705277,
+    21.804280492971287,
+    -21.73683588806176
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-ref, u=1.0/0.5, μ=0.8)",
+   "measured": -0.4397894186736471,
+   "analytic": -0.7491635286494064,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.4129593848935753,
+   "quasi_static_wz": -0.7491741696036597,
+   "dynamic_wheels": [
+    21.40087189360011,
+    16.99913360591262,
+    22.730986664821355,
+    15.750045239406528
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-ref, u=1.0/0.0, μ=0.8)",
+   "measured": -2.13632936418162,
+   "analytic": -3.001218809411283,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.28817940315365387,
+   "quasi_static_wz": -3.0015164585893888,
+   "dynamic_wheels": [
+    19.39696815343463,
+    1.452565386516354,
+    23.23085068220763,
+    0.46893450626964156
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-farm, u=1.0/-1.0, μ=0.8)",
+   "measured": -1.3788182918141223,
+   "analytic": -1.5930966867020426,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.13450432524061667,
+   "quasi_static_wz": -1.5930968163672325,
+   "dynamic_wheels": [
+    6.216736078040958,
+    -6.216405348084625,
+    6.214404746628362,
+    -6.214073160882308
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-farm, u=1.0/0.5, μ=0.8)",
+   "measured": -0.2753605666028338,
+   "analytic": -0.33266640046978396,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.17226216349479284,
+   "quasi_static_wz": -0.33266694354055376,
+   "dynamic_wheels": [
+    6.185997700410362,
+    3.6673600965929505,
+    6.245222421604001,
+    3.6081933188953186
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "3e dönüş: zaman alanı Coulomb modeli (V-farm, u=1.0/0.0, μ=0.8)",
+   "measured": -0.6332233319830496,
+   "analytic": -0.7674554376478258,
+   "tolerance": 0.1,
+   "pass": false,
+   "rel_err": 0.17490540698517187,
+   "quasi_static_wz": -0.7674556113927427,
+   "dynamic_wheels": [
+    6.167125816181711,
+    0.3458313186896989,
+    6.259109797105956,
+    0.25407744515386516
+   ],
+   "post_hoc": true
+  },
+  {
+   "check": "4 eğim torku (V-ref, 10°)",
+   "measured": {
+    "drift_m_s": 5.6286749119060596e-05,
+    "accel": 0.1669991997979285
+   },
+   "analytic": {
+    "tau_req": 0.4765204080661836,
+    "accel": 0.16668211471593708
+   },
+   "tolerance": {
+    "drift": 0.02,
+    "accel_rel": 0.1
+   },
+   "pass": true,
+   "accel_rel_err": 0.0019023341678367292,
+   "u_hold": 0.054471925933491504,
+   "tau_test": 0.9444989354876971,
+   "window_s": 0.5
+  },
+  {
+   "check": "4 eğim torku (V-ref, 20°)",
+   "measured": {
+    "drift_m_s": 0.00011124416442408391,
+    "accel": 0.2208061574473685
+   },
+   "analytic": {
+    "tau_req": 0.9385619846642376,
+    "accel": 0.2200075647842137
+   },
+   "tolerance": {
+    "drift": 0.02,
+    "accel_rel": 0.1
+   },
+   "pass": true,
+   "accel_rel_err": 0.003629841837202579,
+   "u_hold": 0.10728874996161838,
+   "tau_test": 1.4952347173857903,
+   "window_s": 0.5
+  },
+  {
+   "check": "4 eğim torku (V-ref, 30°)",
+   "measured": {
+    "drift_m_s": 0.00016348584711514108,
+    "accel": 0.27050155962087463
+   },
+   "analytic": {
+    "tau_req": 1.3720858302935488,
+    "accel": 0.2689851314574058
+   },
+   "tolerance": {
+    "drift": 0.02,
+    "accel_rel": 0.1
+   },
+   "pass": true,
+   "accel_rel_err": 0.005637591026881487,
+   "u_hold": 0.15684565961288854,
+   "tau_test": 2.009398667464671,
+   "window_s": 0.5
+  },
+  {
+   "check": "5 statik devrilme (V-tall, left)",
+   "measured": 39.24333851273775,
+   "analytic": 40.29802601273775,
+   "tolerance": 1.5,
+   "pass": true,
+   "err_deg": -1.0546875
+  },
+  {
+   "check": "5 statik devrilme (V-pitch, forward)",
+   "measured": 44.68385672198028,
+   "analytic": 44.88679796446671,
+   "tolerance": 1.5,
+   "pass": true,
+   "err_deg": -0.20294124248643186
+  },
+  {
+   "check": "5 statik devrilme (V-ref, left)",
+   "measured": 68.83783973026024,
+   "analytic": 69.59707210007095,
+   "tolerance": 1.5,
+   "pass": true,
+   "err_deg": -0.7592323698107037
+  },
+  {
+   "check": "5 statik devrilme (V-short, forward; formül alt sınır)",
+   "measured": 37.77040430896945,
+   "analytic": 31.090716808969447,
+   "tolerance": "≥ analitik − 1,5°",
+   "pass": true,
+   "err_deg": 6.6796875
+  },
+  {
+   "check": "6 kayma başlangıcı (V-ref, μ=0.6)",
+   "measured": 30.885631532073518,
+   "analytic": 30.96375653207352,
+   "tolerance": 1.5,
+   "pass": true,
+   "err_deg": -0.07812500000000355
+  },
+  {
+   "check": "6 kayma başlangıcı (V-ref, μ=0.8)",
+   "measured": 38.581683254090095,
+   "analytic": 38.659808254090095,
+   "tolerance": 1.5,
+   "pass": true,
+   "err_deg": -0.078125
+  },
+  {
+   "check": "7a enerji defteri kapanışı (V-ref)",
+   "measured": 1.0059794122133196e-15,
+   "analytic": 0.0,
+   "tolerance": 1e-09,
+   "pass": true,
+   "E": {
+    "batt_motor": 565.0554889164498,
+    "driver": 28.252774445822453,
+    "copper": 251.29338539290754,
+    "em": 283.2502093011559,
+    "wheel": 229.43266953393643,
+    "dump": 2.259119776564506,
+    "static": 26.29999999999926
+   }
+  },
+  {
+   "check": "7b kararlı batarya gücü (V-ref, u=0.7)",
+   "measured": 26.89215582058379,
+   "analytic": 26.89215546366117,
+   "tolerance": 0.03,
+   "pass": true,
+   "rel_err": 1.327236933247197e-08
+  },
+  {
+   "check": "7b kararlı batarya gücü (V-farm, u=0.7)",
+   "measured": 67.41506780595071,
+   "analytic": 67.41506783225725,
+   "tolerance": 0.03,
+   "pass": true,
+   "rel_err": 3.902174727219746e-10
+  },
+  {
+   "check": "7c tırmanma enerjisi (V-ref, 20°)",
+   "measured": 227.25336813486513,
+   "analytic": 227.37054606435854,
+   "tolerance": 0.05,
+   "pass": true,
+   "rel_err": 0.0005153610769806589,
+   "potential_J": 113.54157918228947,
+   "efficiency": 0.4996255066059457
+  },
+  {
+   "check": "7d bedava enerji yok (V-ref, u = 0, 20° iniş)",
+   "measured": {
+    "batt_motor_J": 3.693425896348709e-15,
+    "KE": 0.2914643465262887
+   },
+   "analytic": {
+    "PE_lost": 24.883446059973686
+   },
+   "tolerance": "kesin",
+   "pass": true
+  },
+  {
+   "check": "8a serbest düşme (V-ref, 0.5 m)",
+   "measured": 0.32200000000000023,
+   "analytic": 0.3199133419869256,
+   "tolerance": "Δt + %1 (0.0052 s)",
+   "pass": true
+  },
+  {
+   "check": "8b/8c statik temas (V-ref)",
+   "measured": {
+    "sum_N": 109.76686642350919,
+    "front_frac": 0.4919397164061877,
+    "penetration_m": 0.0001431807844972932
+   },
+   "analytic": {
+    "mg": 109.76686642348392,
+    "front_frac": 0.49193983208387626
+   },
+   "tolerance": {
+    "sum": 0.01,
+    "split": 0.03,
+    "pen": 0.002
+   },
+   "pass": true,
+   "err_sum": 2.3018694535879975e-13,
+   "err_split": 1.1567768853915084e-07
+  },
+  {
+   "check": "8b/8c statik temas (V-short)",
+   "measured": {
+    "sum_N": 68.30098300798532,
+    "front_frac": 0.6157300866215939,
+    "penetration_m": 0.00017309888969530007
+   },
+   "analytic": {
+    "mg": 68.30098300802979,
+    "front_frac": 0.6156525762314046
+   },
+   "tolerance": {
+    "sum": 0.01,
+    "split": 0.03,
+    "pen": 0.002
+   },
+   "pass": true,
+   "err_sum": 6.510267121432127e-13,
+   "err_split": 7.751039018932815e-05
+  },
+  {
+   "check": "9 zaman adımı (V-ref, seçilen Δt = 2 ms)",
+   "measured": {
+    "düz+dönüş": {
+     "0.0005": {
+      "pos_err_m": 0.02935153659991818,
+      "energy_rel_err": 0.0003351316851675911
+     },
+     "0.001": {
+      "pos_err_m": 0.02996013056678931,
+      "energy_rel_err": 0.0018971029919729956
+     },
+     "0.002": {
+      "pos_err_m": 0.03021967524514157,
+      "energy_rel_err": 0.0023993154130590253
+     },
+     "0.004": {
+      "pos_err_m": 0.12863942206566195,
+      "energy_rel_err": 0.003267615931997992
+     }
+    },
+    "20° yokuş": {
+     "0.0005": {
+      "pos_err_m": 0.001745977876594111,
+      "energy_rel_err": 0.00021794899265106102
+     },
+     "0.001": {
+      "pos_err_m": 0.0005789157391287459,
+      "energy_rel_err": 0.000549579242570786
+     },
+     "0.002": {
+      "pos_err_m": 0.0004305485347387117,
+      "energy_rel_err": 0.0012118819978657902
+     },
+     "0.004": {
+      "pos_err_m": 0.005120263109598202,
+      "energy_rel_err": 0.002428511349709936
+     }
+    }
+   },
+   "analytic": "Δt = 0,25 ms",
+   "tolerance": {
+    "pos": 0.02,
+    "energy": 0.01
+   },
+   "pass": false
+  }
+ ]
+}

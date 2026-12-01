@@ -1,0 +1,25 @@
+* A1 gövdenin katkısı: coevo − brain (geçerli başarı, havuz)     +0.125 [-0.004, +0.254] n=32 → sonuçsuz
+* A2 kontrolcünün katkısı (klasik aile): coevo_classic − body    +0.008 [-0.081, +0.096] n=32 → sonuçsuz
+* A3 sinir ağı ↔ klasik (gövde serbest): body − coevo            +0.178 [+0.048, +0.309] n=32 → destekleniyor
+* A4 brain − random                                              +0.425 [+0.287, +0.563] n=32 → destekleniyor
+* A4 body − random                                               +0.728 [+0.634, +0.822] n=32 → destekleniyor
+* A4 coevo − random                                              +0.550 [+0.434, +0.666] n=32 → destekleniyor
+* A4 coevo_classic − random                                      +0.736 [+0.648, +0.824] n=32 → destekleniyor
+  A1-A coevo − brain                                             +0.069 [-0.129, +0.266] n=8 → sonuçsuz
+  A3-A body − coevo                                              +0.094 [-0.161, +0.349] n=8 → sonuçsuz
+  A1-B coevo − brain                                             +0.531 [+0.237, +0.825] n=8 → destekleniyor
+  A3-B body − coevo                                              +0.225 [-0.064, +0.514] n=8 → sonuçsuz
+  A1-C20 coevo − brain                                           -0.106 [-0.235, +0.023] n=8 → sonuçsuz
+  A3-C20 body − coevo                                            -0.100 [-0.326, +0.126] n=8 → sonuçsuz
+  A1-D coevo − brain                                             +0.006 [-0.246, +0.259] n=8 → sonuçsuz
+  A3-D body − coevo                                              +0.494 [+0.257, +0.731] n=8 → destekleniyor
+* B1 tekerlek çapı: B − A                                        +0.109 [+0.067, +0.152] n=16 → destekleniyor
+* B2 dış genişlik: D − A                                         -0.354 [-0.429, -0.278] n=16 → destekleniyor
+* B3 özgül tork (4τ/(r·m·g)): C20 − A                            +0.668 [+0.062, +1.274] n=16 → destekleniyor
+* C1 uzmanlaşma S = ev − diğerleri (body)                        +0.342 [+0.213, +0.470] n=32 → destekleniyor
+* D1 bozulma kırılganlığı: Δ(body) − Δ(ref)                      +0.025 [-0.006, +0.056] n=32 → sonuçsuz
+* E1 J/m ↔ süre eğriliği c (body, arşiv; > 0: iç optimum)        +0.012 [+0.007, +0.018] n=31 → destekleniyor
+* E2 Spearman(kütle, J/m) (body, arşiv)                          +0.846 [+0.802, +0.890] n=31 → destekleniyor
+* F1 body − ref (geçerli başarı)                                 -0.084 [-0.170, +0.001] n=32 → sonuçsuz
+* F2 body − ref (J/m)                                            -13.266 [-60.445, +33.914] n=32 → sonuçsuz
+A5 bütçe: {'all_within': True, 'min': 6000, 'max': 6000}  B4: {'stat': 9.556676812962156, 'p': 0.0004997501249375312, 'n': 64}

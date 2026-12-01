@@ -1,0 +1,9 @@
+bileşen,açıklama,adet,birim_kütle_kg,toplam_kütle_kg,birim_maliyet_eur,toplam_maliyet_eur,kaynak
+şasi,"Al sac kutu 0.600×0.400×0.080 m, t = 2 mm",1,3.4095,3.4095,51.14,51.14,varsayımsal katalog
+görev-yükü,ortak görev yükü (bütün tasarımlarda aynı),1,1.0,1.0,0.0,0.0,varsayımsal katalog
+motor,"M2-orta + 2 kademe dişli, G = 30.0, η = 0.81",4,0.392,1.568,40.0,160.0,varsayımsal katalog
+batarya,"Li-ion 150 Wh, 24 V, 3C",1,1.2038,1.2038,85.0,85.0,varsayımsal katalog
+elektronik,denetleyici + 4 sürücü + IMU,1,0.4,0.4,124.0,124.0,varsayımsal katalog
+sensör-direği,Al boru h = 150 mm,1,0.045,0.045,3.0,3.0,varsayımsal katalog
+sensör,"mesafe tarayıcı R = 4.0 m, FOV = 120°",1,0.17,0.17,104.0,104.0,varsayımsal katalog
+tekerlek,Ø 200 mm × 60 mm,4,0.8482,3.3929,13.0,52.0,varsayımsal katalog

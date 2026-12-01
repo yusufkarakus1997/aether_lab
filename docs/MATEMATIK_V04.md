@@ -1266,33 +1266,43 @@ eşitliktir (§14).
 
 ## Kaynaklar
 
-*Künyeler hafızadan derlendi; cilt ve sayfa numaraları ayrıca kontrol edilmedi.*
+*V0.4'te künyeler hafızadan derlenmişti. V0.5'te (2026-12-01) her künye Crossref DOI
+kayıtları, yayıncı sayfaları ve Open Library ile tek tek kontrol edildi
+([HATA_KAYDI.md](HATA_KAYDI.md#h-04-kay)). Sonuç:*
 
-- Axelrod, R. & Hamilton, W. D. (1981). The evolution of cooperation. *Science* 211: 1390–1396.
-- Bengio, Y., Simard, P. & Frasconi, P. (1994). Learning long-term dependencies with gradient descent is difficult. *IEEE Trans. Neural Networks* 5: 157–166.
-- Bernstein, D. S., Givan, R., Immerman, N. & Zilberstein, S. (2002). The complexity of decentralized control of Markov decision processes. *Math. Oper. Res.* 27: 819–840.
-- Blondel, V. D., Guillaume, J.-L., Lambiotte, R. & Lefebvre, E. (2008). Fast unfolding of communities in large networks. *J. Stat. Mech.* P10008.
-- Cover, T. M. & Thomas, J. A. (2006). *Elements of Information Theory*, 2. baskı. Wiley.
-- Elman, J. L. (1990). Finding structure in time. *Cognitive Science* 14: 179–211.
-- Fletcher, J. A. & Doebeli, M. (2009). A simple and general explanation for the evolution of altruism. *Proc. R. Soc. B* 276: 13–19.
-- Fortunato, S. & Barthélemy, M. (2007). Resolution limit in community detection. *PNAS* 104: 36–41.
-- Gompertz, B. (1825). On the nature of the function expressive of the law of human mortality. *Phil. Trans. R. Soc.* 115: 513–583.
-- Grafen, A. (1990). Biological signals as handicaps. *J. Theor. Biol.* 144: 517–546.
-- Guimerà, R., Sales-Pardo, M. & Amaral, L. A. N. (2004). Modularity from fluctuations in random graphs and complex networks. *Phys. Rev. E* 70: 025101.
-- Hamilton, W. D. (1964). The genetical evolution of social behaviour I–II. *J. Theor. Biol.* 7: 1–52.
-- Kaelbling, L. P., Littman, M. L. & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. *Artificial Intelligence* 101: 99–134.
-- Lewis, D. (1969). *Convention: A Philosophical Study*. Harvard University Press.
-- Maynard Smith, J. & Price, G. R. (1973). The logic of animal conflict. *Nature* 246: 15–18.
-- Miller, G. A. (1955). Note on the bias of information estimates. *Information Theory in Psychology* (ed. H. Quastler), 95–100.
-- Newman, M. E. J. (2006). Modularity and community structure in networks. *PNAS* 103: 8577–8582.
-- Nowak, M. A. (2006). Five rules for the evolution of cooperation. *Science* 314: 1560–1563.
-- Nowak, M. A., Tarnita, C. E. & Wilson, E. O. (2010). The evolution of eusociality. *Nature* 466: 1057–1062.
-- Queller, D. C. (1985). Kinship, reciprocity and synergism in the evolution of social behaviour. *Nature* 318: 366–367.
-- Queller, D. C. (1992). A general model for kin selection. *Evolution* 46: 376–380.
-- Shannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal* 27: 379–423, 623–656.
-- Singh, S. P., Jaakkola, T. & Jordan, M. I. (1994). Learning without state-estimation in partially observable Markovian decision processes. *ICML 1994*.
-- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press.
-- Taylor, P. D. (1992). Altruism in viscous populations — an inclusive fitness model. *Evolutionary Ecology* 6: 352–356.
-- Taylor, P. D. & Irwin, A. J. (2000). Overlapping generations can promote altruistic behavior. *Evolution* 54: 1135–1141.
-- Wilson, D. S., Pollock, G. B. & Dugatkin, L. A. (1992). Can altruism evolve in purely viscous populations? *Evolutionary Ecology* 6: 331–341.
-- Zahavi, A. (1975). Mate selection — a selection for a handicap. *J. Theor. Biol.* 53: 205–214.
+- *28 künyeden 27'si doğruydu.*
+- *Singh ve ark. 1994'e yayın yeri ve sayfalar eklendi.*
+- *Metinde atıflanan ama listede olmayan Hamilton 1970 eklendi.*
+- *Gompertz 1825, Hamilton 1964 ve Miller 1955 tamamlandı.*
+- *Doğrulanabilen her kaynağın DOI'si eklendi.*
+- *⚠ işareti tam doğrulanamayan alanı gösterir.*
+
+- Axelrod, R. & Hamilton, W. D. (1981). The evolution of cooperation. *Science* 211: 1390–1396. doi:10.1126/science.7466396
+- Bengio, Y., Simard, P. & Frasconi, P. (1994). Learning long-term dependencies with gradient descent is difficult. *IEEE Trans. Neural Networks* 5: 157–166. doi:10.1109/72.279181
+- Bernstein, D. S., Givan, R., Immerman, N. & Zilberstein, S. (2002). The complexity of decentralized control of Markov decision processes. *Math. Oper. Res.* 27: 819–840. doi:10.1287/moor.27.4.819.297
+- Blondel, V. D., Guillaume, J.-L., Lambiotte, R. & Lefebvre, E. (2008). Fast unfolding of communities in large networks. *J. Stat. Mech.* P10008. doi:10.1088/1742-5468/2008/10/P10008
+- Cover, T. M. & Thomas, J. A. (2006). *Elements of Information Theory*, 2. baskı. Wiley-Interscience. ISBN 978-0-471-24195-9, doi:10.1002/047174882X
+- Elman, J. L. (1990). Finding structure in time. *Cognitive Science* 14: 179–211. doi:10.1207/s15516709cog1402_1
+- Fletcher, J. A. & Doebeli, M. (2009). A simple and general explanation for the evolution of altruism. *Proc. R. Soc. B* 276: 13–19. doi:10.1098/rspb.2008.0829
+- Fortunato, S. & Barthélemy, M. (2007). Resolution limit in community detection. *PNAS* 104: 36–41. doi:10.1073/pnas.0605965104
+- Gompertz, B. (1825). On the nature of the function expressive of the law of human mortality, and on a new mode of determining the value of life contingencies. *Phil. Trans. R. Soc. Lond.* 115: 513–583. doi:10.1098/rstl.1825.0026
+- Grafen, A. (1990). Biological signals as handicaps. *J. Theor. Biol.* 144: 517–546. doi:10.1016/S0022-5193(05)80088-8
+- Guimerà, R., Sales-Pardo, M. & Amaral, L. A. N. (2004). Modularity from fluctuations in random graphs and complex networks. *Phys. Rev. E* 70: 025101. doi:10.1103/PhysRevE.70.025101
+- Hamilton, W. D. (1964). The genetical evolution of social behaviour. I & II. *J. Theor. Biol.* 7: 1–16, 17–52. doi:10.1016/0022-5193(64)90038-4, doi:10.1016/0022-5193(64)90039-6
+- Hamilton, W. D. (1970). Selfish and spiteful behaviour in an evolutionary model. *Nature* 228: 1218–1220. doi:10.1038/2281218a0 *(V0.5'te eklendi; metinde atıflıydı)*
+- Kaelbling, L. P., Littman, M. L. & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. *Artificial Intelligence* 101: 99–134. doi:10.1016/S0004-3702(98)00023-X
+- Lewis, D. (1969). *Convention: A Philosophical Study*. Harvard University Press, Cambridge, MA. (DOI yok; Open Library, LCCN 69012727)
+- Maynard Smith, J. & Price, G. R. (1973). The logic of animal conflict. *Nature* 246: 15–18. doi:10.1038/246015a0
+- Miller, G. A. (1955). Note on the bias of information estimates. In H. Quastler (ed.), *Information Theory in Psychology: Problems and Methods*, 95–100. Free Press, Glencoe, IL. ⚠ *Sayfa aralığı kitabın kendisinden değil, onu atıflayan bir makalenin kaynakçasından doğrulandı (Panzeri ve ark. 2007, doi:10.1152/jn.00559.2007); kitap ve bölüm varlığı doğrulandı.*
+- Newman, M. E. J. (2006). Modularity and community structure in networks. *PNAS* 103: 8577–8582. doi:10.1073/pnas.0601602103
+- Nowak, M. A. (2006). Five rules for the evolution of cooperation. *Science* 314: 1560–1563. doi:10.1126/science.1133755
+- Nowak, M. A., Tarnita, C. E. & Wilson, E. O. (2010). The evolution of eusociality. *Nature* 466: 1057–1062. doi:10.1038/nature09205
+- Queller, D. C. (1985). Kinship, reciprocity and synergism in the evolution of social behaviour. *Nature* 318: 366–367. doi:10.1038/318366a0
+- Queller, D. C. (1992). A general model for kin selection. *Evolution* 46: 376–380. doi:10.1111/j.1558-5646.1992.tb02045.x
+- Shannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal* 27: 379–423, 623–656. doi:10.1002/j.1538-7305.1948.tb01338.x, doi:10.1002/j.1538-7305.1948.tb00917.x
+- Singh, S. P., Jaakkola, T. & Jordan, M. I. (1994). Learning without state-estimation in partially observable Markovian decision processes. *Machine Learning Proceedings 1994* (ICML), 284–292. doi:10.1016/B978-1-55860-335-6.50042-8 *(V0.5'te düzeltildi: yayın yeri ve sayfalar eklendi)*
+- Skyrms, B. (2010). *Signals: Evolution, Learning, and Information*. Oxford University Press. doi:10.1093/acprof:oso/9780199580828.001.0001
+- Taylor, P. D. (1992). Altruism in viscous populations — an inclusive fitness model. *Evolutionary Ecology* 6: 352–356. doi:10.1007/BF02270971
+- Taylor, P. D. & Irwin, A. J. (2000). Overlapping generations can promote altruistic behavior. *Evolution* 54: 1135–1141. doi:10.1111/j.0014-3820.2000.tb00549.x
+- Wilson, D. S., Pollock, G. B. & Dugatkin, L. A. (1992). Can altruism evolve in purely viscous populations? *Evolutionary Ecology* 6: 331–341. doi:10.1007/BF02270969
+- Zahavi, A. (1975). Mate selection — a selection for a handicap. *J. Theor. Biol.* 53: 205–214. doi:10.1016/0022-5193(75)90111-3

@@ -1,0 +1,268 @@
+[morph] 172 görev, 0 hazır, 172 koşulacak, 14 işçi
+  [1/172] coevo         D    70007 başarı(ev)=0.00 1055s  (geçen 1055s)
+  [2/172] coevo         D    70000 başarı(ev)=0.00 2038s  (geçen 2038s)
+  [3/172] coevo         C20  70001 başarı(ev)=0.55 2113s  (geçen 2114s)
+  [4/172] coevo         A    70000 başarı(ev)=1.00 2132s  (geçen 2132s)
+  [5/172] coevo         C20  70000 başarı(ev)=1.00 2184s  (geçen 2184s)
+  [6/172] coevo         D    70005 başarı(ev)=0.15 2423s  (geçen 2424s)
+  [7/172] coevo         A    70001 başarı(ev)=1.00 2473s  (geçen 2473s)
+  [8/172] coevo         B    70001 başarı(ev)=0.10 2810s  (geçen 2810s)
+  [9/172] coevo         D    70001 başarı(ev)=0.35 3164s  (geçen 3165s)
+  [10/172] coevo         D    70003 başarı(ev)=0.35 3179s  (geçen 3179s)
+  [11/172] coevo         A    70002 başarı(ev)=1.00 2237s  (geçen 3293s)
+  [12/172] coevo         D    70006 başarı(ev)=0.35 3368s  (geçen 3369s)
+  [13/172] coevo         C20  70003 başarı(ev)=1.00 1510s  (geçen 3934s)
+  [14/172] coevo         B    70000 başarı(ev)=0.15 4377s  (geçen 4377s)
+  [15/172] coevo         A    70004 başarı(ev)=1.00 1940s  (geçen 4413s)
+  [16/172] coevo         D    70002 başarı(ev)=0.25 4561s  (geçen 4561s)
+  [17/172] coevo         A    70003 başarı(ev)=1.00 2925s  (geçen 5058s)
+  [18/172] coevo         C20  70002 başarı(ev)=1.00 2984s  (geçen 5099s)
+  [19/172] coevo         A    70005 başarı(ev)=1.00 2069s  (geçen 5249s)
+  [20/172] coevo         D    70004 başarı(ev)=0.55 5424s  (geçen 5425s)
+  [21/172] coevo         C20  70005 başarı(ev)=1.00 2130s  (geçen 5499s)
+  [22/172] coevo         C20  70004 başarı(ev)=1.00 2435s  (geçen 5600s)
+  [23/172] coevo         B    70005 başarı(ev)=0.80 2750s  (geçen 6043s)
+  [24/172] coevo         A    70006 başarı(ev)=1.00 2312s  (geçen 6246s)
+  [25/172] coevo         B    70002 başarı(ev)=0.80 4212s  (geçen 6251s)
+  [26/172] coevo         B    70003 başarı(ev)=0.95 4324s  (geçen 6508s)
+  [27/172] coevo         A    70007 başarı(ev)=0.40 2728s  (geçen 7289s)
+  [28/172] coevo         C20  70006 başarı(ev)=1.00 3229s  (geçen 7643s)
+  [29/172] coevo         B    70006 başarı(ev)=0.95 3448s  (geçen 7825s)
+  [30/172] coevo         B    70004 başarı(ev)=0.95 5364s  (geçen 8175s)
+  [31/172] coevo         C20  70007 başarı(ev)=1.00 3528s  (geçen 8627s)
+  [32/172] brain         D    70000 başarı(ev)=0.05 3398s  (geçen 8647s)
+  [33/172] brain         D    70001 başarı(ev)=0.35 3733s  (geçen 9157s)
+  [34/172] brain         D    70002 başarı(ev)=0.50 3693s  (geçen 9192s)
+  [35/172] brain         D    70004 başarı(ev)=0.20 3163s  (geçen 9207s)
+  [36/172] brain         D    70003 başarı(ev)=0.00 3806s  (geçen 9406s)
+  [37/172] brain         A    70000 başarı(ev)=1.00 2526s  (geçen 9815s)
+  [38/172] brain         D    70006 başarı(ev)=0.30 3675s  (geçen 9926s)
+  [39/172] coevo         B    70007 başarı(ev)=0.90 4870s  (geçen 9927s)
+  [40/172] brain         D    70007 başarı(ev)=0.55 3534s  (geçen 10043s)
+  [41/172] brain         D    70005 başarı(ev)=0.00 3846s  (geçen 10092s)
+  [42/172] brain         C20  70000 başarı(ev)=1.00 2374s  (geçen 10199s)
+  [43/172] brain         C20  70001 başarı(ev)=1.00 2094s  (geçen 10741s)
+  [44/172] brain         A    70001 başarı(ev)=0.90 2818s  (geçen 10992s)
+  [45/172] brain         C20  70002 başarı(ev)=1.00 1907s  (geçen 11114s)
+  [46/172] brain         B    70001 başarı(ev)=0.10 2984s  (geçen 11611s)
+  [47/172] brain         A    70002 başarı(ev)=0.45 2515s  (geçen 11673s)
+  [48/172] brain         B    70000 başarı(ev)=0.05 4438s  (geçen 12081s)
+  [49/172] brain         C20  70003 başarı(ev)=1.00 2180s  (geçen 12105s)
+  [50/172] brain         C20  70004 başarı(ev)=1.00 2225s  (geçen 12317s)
+  [51/172] brain         A    70005 başarı(ev)=1.00 2166s  (geçen 12365s)
+  [52/172] brain         A    70003 başarı(ev)=1.00 3218s  (geçen 12625s)
+  [53/172] brain         A    70004 başarı(ev)=0.65 2933s  (geçen 12860s)
+  [54/172] brain         C20  70005 başarı(ev)=1.00 2072s  (geçen 13065s)
+  [55/172] brain         B    70003 başarı(ev)=0.05 3531s  (geçen 13346s)
+  [56/172] brain         C20  70006 başarı(ev)=1.00 1794s  (geçen 13467s)
+  [57/172] brain         A    70006 başarı(ev)=0.90 2366s  (geçen 13481s)
+  [58/172] brain         B    70002 başarı(ev)=0.15 4377s  (geçen 13569s)
+  [59/172] random        D    70000 başarı(ev)=0.00 1545s  (geçen 13912s)
+  [60/172] random        D    70001 başarı(ev)=0.00 1388s  (geçen 14014s)
+  [61/172] brain         B    70004 başarı(ev)=0.10 4034s  (geçen 14076s)
+  [62/172] random        D    70003 başarı(ev)=0.00 1136s  (geçen 14202s)
+  [63/172] brain         B    70005 başarı(ev)=0.20 3691s  (geçen 14432s)
+  [64/172] brain         C20  70007 başarı(ev)=1.00 2269s  (geçen 14586s)
+  [65/172] random        D    70002 başarı(ev)=0.00 1750s  (geçen 14611s)
+  [66/172] brain         A    70007 başarı(ev)=0.35 2547s  (geçen 14628s)
+  [67/172] random        D    70004 başarı(ev)=0.05 1293s  (geçen 14640s)
+  [68/172] random        D    70007 başarı(ev)=0.00 1119s  (geçen 14689s)
+  [69/172] random        D    70005 başarı(ev)=0.00 1252s  (geçen 14720s)
+  [70/172] random        D    70006 başarı(ev)=0.00 1500s  (geçen 14981s)
+  [71/172] random        A    70000 başarı(ev)=0.00 1401s  (geçen 15313s)
+  [72/172] random        C20  70000 başarı(ev)=0.10 1377s  (geçen 15455s)
+  [73/172] random        A    70001 başarı(ev)=0.05 1511s  (geçen 15713s)
+  [74/172] random        C20  70001 başarı(ev)=0.15 1347s  (geçen 15935s)
+  [75/172] brain         B    70007 başarı(ev)=0.10 3867s  (geçen 15973s)
+  [76/172] random        C20  70002 başarı(ev)=0.20 1438s  (geçen 16078s)
+  [77/172] brain         B    70006 başarı(ev)=0.25 4585s  (geçen 16196s)
+  [78/172] random        A    70002 başarı(ev)=0.05 1727s  (geçen 16338s)
+  [79/172] random        C20  70003 başarı(ev)=0.00 1422s  (geçen 16403s)
+  [80/172] random        A    70003 başarı(ev)=0.05 1720s  (geçen 16409s)
+  [81/172] random        B    70000 başarı(ev)=0.05 2629s  (geçen 16643s)
+  [82/172] random        B    70001 başarı(ev)=0.10 2560s  (geçen 16993s)
+  [83/172] random        A    70004 başarı(ev)=0.20 1691s  (geçen 17004s)
+  [84/172] random        C20  70004 başarı(ev)=0.00 1387s  (geçen 17101s)
+  [85/172] random        B    70002 başarı(ev)=0.15 2519s  (geçen 17147s)
+  [86/172] random        B    70003 başarı(ev)=0.00 2556s  (geçen 17276s)
+  [87/172] random        A    70005 başarı(ev)=0.75 1486s  (geçen 17420s)
+  [88/172] random        C20  70005 başarı(ev)=0.35 1427s  (geçen 17506s)
+  [89/172] random        A    70006 başarı(ev)=0.45 1591s  (geçen 17788s)
+  [90/172] random        C20  70006 başarı(ev)=0.00 1447s  (geçen 17850s)
+  [91/172] random        A    70007 başarı(ev)=0.00 1530s  (geçen 17939s)
+  [92/172] random        B    70004 başarı(ev)=0.10 2633s  (geçen 18088s)
+  [93/172] random        C20  70007 başarı(ev)=0.25 1433s  (geçen 18426s)
+  [94/172] random        B    70005 başarı(ev)=0.30 2488s  (geçen 18462s)
+  [95/172] random        B    70006 başarı(ev)=0.20 2482s  (geçen 18820s)
+  [96/172] random        B    70007 başarı(ev)=0.05 2405s  (geçen 19049s)
+  [97/172] coevo_classic A    70000 başarı(ev)=1.00 1266s  (geçen 19204s)
+  [98/172] coevo_classic D    70002 başarı(ev)=1.00 2259s  (geçen 19406s)
+  [99/172] coevo_classic A    70001 başarı(ev)=1.00 1246s  (geçen 19706s)
+  [100/172] coevo_classic D    70000 başarı(ev)=0.45 2711s  (geçen 19715s)
+  [101/172] coevo_classic C20  70000 başarı(ev)=1.00 1293s  (geçen 19719s)
+  [102/172] coevo_classic B    70000 başarı(ev)=0.95 1961s  (geçen 20048s)
+  [103/172] coevo_classic D    70004 başarı(ev)=0.85 2745s  (geçen 20164s)
+  [104/172] coevo_classic C20  70001 başarı(ev)=1.00 1130s  (geçen 20176s)
+  [105/172] coevo_classic D    70001 başarı(ev)=1.00 3180s  (geçen 20279s)
+  [106/172] coevo_classic A    70002 başarı(ev)=1.00 1206s  (geçen 20410s)
+  [107/172] coevo_classic D    70003 başarı(ev)=0.75 3242s  (geçen 20518s)
+  [108/172] coevo_classic D    70007 başarı(ev)=0.60 2927s  (geçen 20776s)
+  [109/172] coevo_classic B    70001 başarı(ev)=0.90 1976s  (geçen 20795s)
+  [110/172] coevo_classic C20  70002 başarı(ev)=1.00 1235s  (geçen 20941s)
+  [111/172] coevo_classic A    70003 başarı(ev)=1.00 1283s  (geçen 20998s)
+  [112/172] coevo_classic B    70002 başarı(ev)=0.95 1642s  (geçen 21048s)
+  [113/172] coevo_classic D    70005 başarı(ev)=0.55 3624s  (geçen 21128s)
+  [114/172] coevo_classic D    70006 başarı(ev)=0.85 3348s  (geçen 21136s)
+  [115/172] coevo_classic C20  70003 başarı(ev)=1.00 1119s  (geçen 21168s)
+  [116/172] coevo_classic A    70004 başarı(ev)=1.00 1202s  (geçen 21366s)
+  [117/172] coevo_classic C20  70004 başarı(ev)=1.00 1173s  (geçen 21452s)
+  [118/172] coevo_classic B    70003 başarı(ev)=1.00 1835s  (geçen 21554s)
+  [119/172] coevo_classic A    70005 başarı(ev)=1.00 1287s  (geçen 21697s)
+  [120/172] coevo_classic A    70006 başarı(ev)=1.00 1214s  (geçen 22010s)
+  [121/172] coevo_classic C20  70006 başarı(ev)=1.00 1104s  (geçen 22102s)
+  [122/172] coevo_classic B    70005 başarı(ev)=1.00 1641s  (geçen 22160s)
+  [123/172] coevo_classic C20  70005 başarı(ev)=1.00 1402s  (geçen 22179s)
+  [124/172] coevo_classic C20  70007 başarı(ev)=1.00 1088s  (geçen 22224s)
+  [125/172] coevo_classic B    70004 başarı(ev)=1.00 2111s  (geçen 22287s)
+  [126/172] coevo_classic A    70007 başarı(ev)=1.00 1322s  (geçen 22370s)
+  [127/172] coevo_classic B    70006 başarı(ev)=1.00 1590s  (geçen 22531s)
+  [128/172] coevo_classic B    70007 başarı(ev)=0.95 1930s  (geçen 23059s)
+  [129/172] body          A    70000 başarı(ev)=1.00 1368s  (geçen 23547s)
+  [130/172] body          D    70003 başarı(ev)=0.95 2051s  (geçen 23605s)
+  [131/172] body          A    70001 başarı(ev)=1.00 1314s  (geçen 23683s)
+  [132/172] body          D    70002 başarı(ev)=0.40 2234s  (geçen 23685s)
+  [133/172] body          C20  70000 başarı(ev)=1.00 1455s  (geçen 23742s)
+  [134/172] body          D    70000 başarı(ev)=0.65 2616s  (geçen 23784s)
+  [135/172] body          B    70000 başarı(ev)=0.95 1844s  (geçen 24068s)
+  [136/172] body          C20  70001 başarı(ev)=1.00 1156s  (geçen 24215s)
+  [137/172] body          D    70007 başarı(ev)=1.00 2378s  (geçen 24538s)
+  [138/172] body          B    70001 başarı(ev)=0.95 2082s  (geçen 24613s)
+  [139/172] body          A    70002 başarı(ev)=1.00 1154s  (geçen 24701s)
+  [140/172] body          D    70001 başarı(ev)=0.75 3377s  (geçen 24743s)
+  [141/172] body          C20  70002 başarı(ev)=1.00 1062s  (geçen 24745s)
+  [142/172] body          A    70003 başarı(ev)=1.00 1144s  (geçen 24829s)
+  [143/172] body          C20  70003 başarı(ev)=1.00 1214s  (geçen 24997s)
+  [144/172] body          D    70006 başarı(ev)=1.00 2934s  (geçen 25036s)
+  [145/172] body          B    70002 başarı(ev)=0.95 1489s  (geçen 25094s)
+  [146/172] body          A    70004 başarı(ev)=1.00 1308s  (geçen 25376s)
+  [147/172] body          B    70003 başarı(ev)=1.00 1663s  (geçen 25406s)
+  [148/172] ref           D    0 başarı(ev)=0.95 53s  (geçen 25458s)
+  [149/172] ref           A    0 başarı(ev)=1.00 34s  (geçen 25492s)
+  [150/172] body          D    70004 başarı(ev)=0.80 3815s  (geçen 25512s)
+  [151/172] ref           B    0 başarı(ev)=0.75 43s  (geçen 25535s)
+  [152/172] ref           C20  0 başarı(ev)=1.00 34s  (geçen 25546s)
+  [153/172] ref           C10  0 başarı(ev)=1.00 31s  (geçen 25567s)
+  [154/172] ref           C30  0 başarı(ev)=1.00 38s  (geçen 25583s)
+  [155/172] farm          D    0 başarı(ev)=0.05 26s  (geçen 25593s)
+  [156/172] body          D    70005 başarı(ev)=0.70 3587s  (geçen 25597s)
+  [157/172] farm          A    0 başarı(ev)=1.00 57s  (geçen 25640s)
+  [158/172] farm          C20  0 başarı(ev)=1.00 53s  (geçen 25649s)
+  [159/172] farm          B    0 başarı(ev)=1.00 61s  (geçen 25653s)
+  [160/172] farm          C10  0 başarı(ev)=1.00 47s  (geçen 25688s)
+  [161/172] farm          C30  0 başarı(ev)=0.95 55s  (geçen 25704s)
+  [162/172] body          C20  70004 başarı(ev)=1.00 1175s  (geçen 25712s)
+  [163/172] body          A    70006 başarı(ev)=1.00 1071s  (geçen 25816s)
+  [164/172] body          A    70005 başarı(ev)=1.00 1224s  (geçen 25837s)
+  [165/172] body          C20  70005 başarı(ev)=1.00 1228s  (geçen 25971s)
+  [166/172] body          A    70007 başarı(ev)=1.00 975s  (geçen 26012s)
+  [167/172] body          C20  70006 başarı(ev)=1.00 1015s  (geçen 26012s)
+  [168/172] body          B    70004 başarı(ev)=1.00 1857s  (geçen 26072s)
+  [169/172] body          B    70005 başarı(ev)=1.00 1455s  (geçen 26156s)
+  [170/172] body          C20  70007 başarı(ev)=0.80 816s  (geçen 26192s)
+  [171/172] body          B    70007 başarı(ev)=1.00 1240s  (geçen 26334s)
+  [172/172] body          B    70006 başarı(ev)=0.85 1538s  (geçen 26367s)
+[morph] bitti: 26368 s → results/v0.5/main
+[morph] 36 görev, 0 hazır, 36 koşulacak, 14 işçi
+  [1/36] brain         C30  70000 başarı(ev)=0.00 1273s  (geçen 1273s)
+  [2/36] coevo         C10  70005 başarı(ev)=1.00 1691s  (geçen 1692s)
+  [3/36] coevo         C30  70004 başarı(ev)=1.00 1761s  (geçen 1762s)
+  [4/36] coevo         C10  70003 başarı(ev)=1.00 1800s  (geçen 1801s)
+  [5/36] coevo         C10  70001 başarı(ev)=1.00 2012s  (geçen 2012s)
+  [6/36] coevo         C10  70002 başarı(ev)=1.00 2019s  (geçen 2020s)
+  [7/36] coevo         C10  70004 başarı(ev)=1.00 2037s  (geçen 2038s)
+  [8/36] coevo         C10  70000 başarı(ev)=1.00 2216s  (geçen 2217s)
+  [9/36] brain         C10  70000 başarı(ev)=0.95 2243s  (geçen 2243s)
+  [10/36] coevo         C30  70001 başarı(ev)=0.60 2516s  (geçen 2516s)
+  [11/36] coevo         C30  70003 başarı(ev)=1.00 2707s  (geçen 2708s)
+  [12/36] coevo         C30  70002 başarı(ev)=1.00 2722s  (geçen 2722s)
+  [13/36] brain         C30  70001 başarı(ev)=0.00 1191s  (geçen 2883s)
+  [14/36] brain         C30  70002 başarı(ev)=0.00 1224s  (geçen 3024s)
+  [15/36] coevo         C30  70000 başarı(ev)=1.00 3143s  (geçen 3143s)
+  [16/36] coevo         C30  70005 başarı(ev)=1.00 3219s  (geçen 3220s)
+  [17/36] brain         C10  70001 başarı(ev)=1.00 1975s  (geçen 3248s)
+  [18/36] brain         C30  70004 başarı(ev)=0.00 1303s  (geçen 3520s)
+  [19/36] brain         C10  70002 başarı(ev)=1.00 1945s  (geçen 3707s)
+  [20/36] brain         C30  70005 başarı(ev)=0.00 1311s  (geçen 3828s)
+  [21/36] body          C10  70001 başarı(ev)=1.00 969s  (geçen 3851s)
+  [22/36] brain         C10  70004 başarı(ev)=1.00 1881s  (geçen 3919s)
+  [23/36] body          C10  70000 başarı(ev)=1.00 1272s  (geçen 3979s)
+  [24/36] brain         C10  70003 başarı(ev)=1.00 1974s  (geçen 3986s)
+  [25/36] body          C10  70002 başarı(ev)=1.00 903s  (geçen 4046s)
+  [26/36] brain         C30  70003 başarı(ev)=1.00 2081s  (geçen 4101s)
+  [27/36] body          C10  70003 başarı(ev)=1.00 996s  (geçen 4245s)
+  [28/36] body          C30  70000 başarı(ev)=1.00 1613s  (geçen 4335s)
+  [29/36] body          C30  70001 başarı(ev)=1.00 1352s  (geçen 4376s)
+  [30/36] brain         C10  70005 başarı(ev)=1.00 2252s  (geçen 4495s)
+  [31/36] body          C30  70002 başarı(ev)=1.00 1292s  (geçen 4512s)
+  [32/36] body          C30  70003 başarı(ev)=1.00 1059s  (geçen 4579s)
+  [33/36] body          C10  70004 başarı(ev)=1.00 928s  (geçen 4635s)
+  [34/36] body          C10  70005 başarı(ev)=1.00 885s  (geçen 4737s)
+  [35/36] body          C30  70004 başarı(ev)=1.00 924s  (geçen 4752s)
+  [36/36] body          C30  70005 başarı(ev)=1.00 1483s  (geçen 5401s)
+[morph] bitti: 5402 s → results/v0.5/slopes
+GEÇTİ 8b/8c statik temas (V-short)                            ölçülen={sum_N: 68.3, front_frac: 0.6157, penetration_m: 0.0001731} analitik={mg: 68.3, front_frac: 0.6157} {err_sum: 6.51e-13, err_split: 7.751e-05}
+KALDI 9 zaman adımı (V-ref, seçilen Δt = 2 ms)                ölçülen={} analitik=Δt = 0,25 ms {}
+26/43 geçti, 7 s → results/v0.5/physics_validation.json
+[perf] ham mj_step
+  25.2 µs/adım
+[perf] bölüm profili
+  A: 17× gerçek zaman, fizik payı %26, derleme 6.7 ms
+  B: 34× gerçek zaman, fizik payı %52, derleme 15.4 ms
+  C20: 36× gerçek zaman, fizik payı %49, derleme 7.1 ms
+  D: 35× gerçek zaman, fizik payı %41, derleme 6.5 ms
+[perf] NN çıkarımı
+  {'numpy_single_us': 3.3, 'torch_cuda_batch1_us': 56.7, 'torch_cuda_batch32_us': 36.1, 'torch_cuda_batch4096_us': 91.5}
+[perf] CPU ölçekleme
+   1 işçi: 6.3 bölüm/s, 44 sim-s/s, işçi bellek 709 MB
+   2 işçi: 12.6 bölüm/s, 72 sim-s/s, işçi bellek 709 MB
+   4 işçi: 24.7 bölüm/s, 132 sim-s/s, işçi bellek 710 MB
+   8 işçi: 45.9 bölüm/s, 239 sim-s/s, işçi bellek 710 MB
+  14 işçi: 54.6 bölüm/s, 305 sim-s/s, işçi bellek 710 MB
+[perf] GPU (MuJoCo Warp)
+Warp DeprecationWarning: warp.config.quiet is deprecated; use warp.config.log_level = warp.LOG_WARNING to suppress the init banner.
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 18: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 20: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 22: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 24: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+Warp CUDA error 1: invalid argument (in function wp_cuda_graph_create_exec, /builds/omniverse/warp/warp/native/warp.cu:3651)
+  GPU 1: RuntimeError('Graph creation error: Warp CUDA error 1: invalid argument (in function wp_cuda_graph_create_exec, /builds/
+→ results/v0.5/performance.json
+* A1 gövdenin katkısı: coevo − brain (geçerli başarı, havuz)     +0.125 [-0.004, +0.254] n=32 → sonuçsuz
+* A2 kontrolcünün katkısı (klasik aile): coevo_classic − body    +0.008 [-0.081, +0.096] n=32 → sonuçsuz
+* A3 sinir ağı ↔ klasik (gövde serbest): body − coevo            +0.178 [+0.048, +0.309] n=32 → destekleniyor
+* A4 brain − random                                              +0.425 [+0.287, +0.563] n=32 → destekleniyor
+* A4 body − random                                               +0.728 [+0.634, +0.822] n=32 → destekleniyor
+* A4 coevo − random                                              +0.550 [+0.434, +0.666] n=32 → destekleniyor
+* A4 coevo_classic − random                                      +0.736 [+0.648, +0.824] n=32 → destekleniyor
+  A1-A coevo − brain                                             +0.069 [-0.129, +0.266] n=8 → sonuçsuz
+  A3-A body − coevo                                              +0.094 [-0.161, +0.349] n=8 → sonuçsuz
+  A1-B coevo − brain                                             +0.531 [+0.237, +0.825] n=8 → destekleniyor
+  A3-B body − coevo                                              +0.225 [-0.064, +0.514] n=8 → sonuçsuz
+  A1-C20 coevo − brain                                           -0.106 [-0.235, +0.023] n=8 → sonuçsuz
+  A3-C20 body − coevo                                            -0.100 [-0.326, +0.126] n=8 → sonuçsuz
+  A1-D coevo − brain                                             +0.006 [-0.246, +0.259] n=8 → sonuçsuz
+  A3-D body − coevo                                              +0.494 [+0.257, +0.731] n=8 → destekleniyor
+* B1 tekerlek çapı: B − A                                        +0.109 [+0.067, +0.152] n=16 → destekleniyor
+* B2 dış genişlik: D − A                                         -0.354 [-0.429, -0.278] n=16 → destekleniyor
+* B3 özgül tork (4τ/(r·m·g)): C20 − A                            +0.668 [+0.062, +1.274] n=16 → destekleniyor
+* C1 uzmanlaşma S = ev − diğerleri (body)                        +0.342 [+0.213, +0.470] n=32 → destekleniyor
+* D1 bozulma kırılganlığı: Δ(body) − Δ(ref)                      +0.025 [-0.006, +0.056] n=32 → sonuçsuz
+* E1 J/m ↔ süre eğriliği c (body, arşiv; > 0: iç optimum)        +0.012 [+0.007, +0.018] n=31 → destekleniyor
+* E2 Spearman(kütle, J/m) (body, arşiv)                          +0.846 [+0.802, +0.890] n=31 → destekleniyor
+* F1 body − ref (geçerli başarı)                                 -0.084 [-0.170, +0.001] n=32 → sonuçsuz
+* F2 body − ref (J/m)                                            -13.266 [-60.445, +33.914] n=32 → sonuçsuz
+A5 bütçe: {'all_within': True, 'min': 6000, 'max': 6000}  B4: {'stat': 9.556676812962156, 'p': 0.0004997501249375312, 'n': 64}

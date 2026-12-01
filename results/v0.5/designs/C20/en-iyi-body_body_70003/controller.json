@@ -1,0 +1,35 @@
+{
+ "type": "classic",
+ "params": {
+  "k_beta": 2.5,
+  "k_obs": 1.5,
+  "v": 0.9,
+  "d_slow": 1.5,
+  "k_goal": 1.0,
+  "r_safe": 0.55,
+  "r_free": 1.0,
+  "f_min": 0.15
+ },
+ "fov_deg": 261.2413982915688,
+ "inputs": [
+  "sin β",
+  "cos β",
+  "tanh(d/5)",
+  "v_x/2",
+  "ω_z/2",
+  "yunuslama/0,5",
+  "yatış/0,5",
+  "ışın 0: exp(−d/2 m)",
+  "ışın 1: exp(−d/2 m)",
+  "ışın 2: exp(−d/2 m)",
+  "ışın 3: exp(−d/2 m)",
+  "ışın 4: exp(−d/2 m)",
+  "ışın 5: exp(−d/2 m)",
+  "ışın 6: exp(−d/2 m)"
+ ],
+ "outputs": [
+  "u_sol (PWM görev oranı, −1…1)",
+  "u_sağ"
+ ],
+ "rate_hz": 50
+}

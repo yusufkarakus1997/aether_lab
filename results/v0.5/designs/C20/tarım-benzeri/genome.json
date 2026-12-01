@@ -1,0 +1,49 @@
+{
+ "schema": "aether.morph/1",
+ "id": 0,
+ "generation": 0,
+ "parents": [],
+ "op": "export",
+ "body_genes": [
+  1.0,
+  0.8333333333333331,
+  0.7058823529411765,
+  0.8235294117647057,
+  0.7500000000000001,
+  0.75,
+  0.7,
+  0.9123832565324135,
+  0.9463948908766786,
+  0.5,
+  0.0,
+  1.0,
+  0.7499999999999999,
+  0.7333333333333333,
+  0.625
+ ],
+ "body": {
+  "chassis_length": 1.0,
+  "chassis_width": 0.7,
+  "wheelbase": 0.75,
+  "track": 0.95,
+  "wheel_diameter": 0.4,
+  "wheel_width": 0.12,
+  "motor": 3,
+  "gear_ratio": 59.999999999999986,
+  "battery_wh": 499.99999999999994,
+  "battery_x": 0.5,
+  "electronics_x": 0.0,
+  "sensor_x": 1.0,
+  "sensor_height": 0.3,
+  "sensor_range": 6.0,
+  "sensor_fov": 180.0
+ },
+ "motor_name": "M4-güçlü",
+ "brain": null,
+ "meta": {
+  "arm": "ref",
+  "env": "C20",
+  "title": "C20 — tarım-benzeri"
+ },
+ "controller_type": "klasik (sabit)"
+}

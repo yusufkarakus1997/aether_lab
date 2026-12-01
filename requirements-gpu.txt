@@ -1,0 +1,4 @@
+# İSTEĞE BAĞLI: yalnız GPU ölçümü (scripts/v05_performance.py). Ana boru hattı GPU kullanmaz (V0.5_TEKNIK_KARAR §12).
+# warp-lang 1.18+ CUDA 13.4 ile derlenmiş; CUDA 13.0 sürücüsünde CUDA graph oluşturamadı → 1.17.0.
+mujoco-warp==3.17.0
+warp-lang==1.17.0

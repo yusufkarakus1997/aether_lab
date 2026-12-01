@@ -425,7 +425,9 @@ Kısıt ihlal edildiğinde, yani örtüşme `δ = 2r − d > 0` olduğunda, kıs
 
 - **Kütle merkezi korunur:** `Δp_i + Δp_j = 0`. Bunu bir test doğruluyor.
 - Bu yöntem, Müller ve arkadaşlarının (2007) *Position Based Dynamics*
-  yönteminin en basit hali. Kuvvet ve ivme hesaplamak yerine konumu doğrudan
+  yönteminin en basit hali (Müller, M., Heidelberger, B., Hennix, M. & Ratcliff, J.,
+  *J. Vis. Commun. Image Represent.* 18: 109–118, doi:10.1016/j.jvcir.2007.01.005;
+  künye V0.5'te doğrulandı). Kuvvet ve ivme hesaplamak yerine konumu doğrudan
   düzeltmek, sert (rijit) temaslarda çok daha kararlı çalışır.
 
 ### 6.1 Jacobi ve Gauss–Seidel

@@ -38,7 +38,7 @@ from dataclasses import asdict, dataclass, field, replace
 
 import numpy as np
 
-from aether.aging import AgingConfig, aging_deaths
+from aether.aging import AgingConfig, aging_deaths, step_ages
 from aether.brain.social import KIND_NEURAL, NET_KINDS, SocialGenomeBrain, SocialInit, SocialLayout, share_propensity, signal_level, social_founder_genomes
 from aether.comm import COMM_MODES, CommChannel, CommConfig
 from aether.config import SimConfig
@@ -281,7 +281,7 @@ class CivWorld(EvoWorld):
         died = apply_deaths(pop, t, ledger=led)
         self._aging_now = np.zeros(pop.n, dtype=bool)
         if civ.aging.enabled:
-            ages = t - pop.birth_time
+            ages = step_ages(self.step_count, cfg.dt, pop.birth_time, civ.aging)
             old = aging_deaths(ages, pop.alive, cfg.dt, civ.aging, self.rng_aging)
             if old.any():
                 led.aging_loss[old] += pop.energy[old]

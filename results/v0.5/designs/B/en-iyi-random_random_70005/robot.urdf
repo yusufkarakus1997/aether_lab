@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!-- AETHER V0.5 URDF TASLAĞI
+     Bu tasarım bir SİMÜLASYON çıktısıdır ve üretime hazır DEĞİLDİR. Bütün katalog değerleri varsayımsaldır. Fizik modeli kısmen doğrulanmıştır (docs/V0.5_FIZIK_DOGRULAMA.md): özellikle kızaklı dönüş, bağımsız Coulomb modeline göre %13–41 sapar. Üretilebilirlik, yapısal dayanım, ısıl tasarım ve güvenlik ayrı mühendislik doğrulaması gerektirir.
+     Uyumluluk sınırları:
+     - URDF motor modeli taşımaz: DC motor eğrisi, dişli verimi, akım sınırı, batarya sınırlayıcı YOK.
+       effort/velocity sınırları tekerlekteki en büyük tork ve boşta hızdır (bilgi amaçlı).
+     - İç bileşenler (motor, batarya, elektronik, yük, sensör) base_link ataletine toplandı.
+     - Sürtünme, yuvarlanma direnci ve temas parametreleri yok (simülatöre özgü etiketler eklenmedi).
+     - Çarpışma geometrisi: şasi kutusu + silindir tekerlekler; görsel = çarpışma.
+     - Tekerlek ekseni y; URDF silindiri z ekseninde olduğundan rpy = (−π/2, 0, 0) döndürülür.
+-->
+<robot name="aether_morph">
+  <!-- MuJoCo içe aktarıcısı için: kök bağlantı dünyaya kaynaştırılmasın (ROS araçları bu etiketi yok sayar) -->
+  <mujoco><compiler fusestatic="false" discardvisual="true" balanceinertia="false"/></mujoco>
+  <link name="base_link">
+    <inertial><origin xyz="-0.0126956 0 0.0105695" rpy="0 0 0"/><mass value="10.9425"/>
+      <inertia ixx="0.175855" ixy="0" ixz="-0.0121394" iyy="0.703001" iyz="0" izz="0.829654"/></inertial>
+    <visual><geometry><box size="0.683852 0.38934 0.08"/></geometry></visual>
+    <collision><geometry><box size="0.683852 0.38934 0.08"/></geometry></collision>
+  </link>
+  <link name="wheel_fl">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1.43732"/><inertia ixx="0.00800785" ixy="0" ixz="0" iyy="0.00800785" iyz="0" izz="0.0154821"/></inertial>
+    <visual><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></visual>
+    <collision><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></collision>
+  </link>
+  <joint name="wheel_fl_joint" type="continuous"><parent link="base_link"/><child link="wheel_fl"/>
+    <origin xyz="0.306545 0.353371 0" rpy="-1.5707963267948966 0 0"/><axis xyz="0 0 1"/>
+    <limit effort="8.44444" velocity="63.9474"/>
+    <dynamics damping="0.002" friction="0.270222"/></joint>
+  <link name="wheel_fr">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1.43732"/><inertia ixx="0.00800785" ixy="0" ixz="0" iyy="0.00800785" iyz="0" izz="0.0154821"/></inertial>
+    <visual><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></visual>
+    <collision><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></collision>
+  </link>
+  <joint name="wheel_fr_joint" type="continuous"><parent link="base_link"/><child link="wheel_fr"/>
+    <origin xyz="0.306545 -0.353371 0" rpy="-1.5707963267948966 0 0"/><axis xyz="0 0 1"/>
+    <limit effort="8.44444" velocity="63.9474"/>
+    <dynamics damping="0.002" friction="0.270222"/></joint>
+  <link name="wheel_rl">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1.43732"/><inertia ixx="0.00800785" ixy="0" ixz="0" iyy="0.00800785" iyz="0" izz="0.0154821"/></inertial>
+    <visual><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></visual>
+    <collision><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></collision>
+  </link>
+  <joint name="wheel_rl_joint" type="continuous"><parent link="base_link"/><child link="wheel_rl"/>
+    <origin xyz="-0.306545 0.353371 0" rpy="-1.5707963267948966 0 0"/><axis xyz="0 0 1"/>
+    <limit effort="8.44444" velocity="63.9474"/>
+    <dynamics damping="0.002" friction="0.270222"/></joint>
+  <link name="wheel_rr">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1.43732"/><inertia ixx="0.00800785" ixy="0" ixz="0" iyy="0.00800785" iyz="0" izz="0.0154821"/></inertial>
+    <visual><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></visual>
+    <collision><geometry><cylinder radius="0.146775" length="0.0471939"/></geometry></collision>
+  </link>
+  <joint name="wheel_rr_joint" type="continuous"><parent link="base_link"/><child link="wheel_rr"/>
+    <origin xyz="-0.306545 -0.353371 0" rpy="-1.5707963267948966 0 0"/><axis xyz="0 0 1"/>
+    <limit effort="8.44444" velocity="63.9474"/>
+    <dynamics damping="0.002" friction="0.270222"/></joint>
+</robot>

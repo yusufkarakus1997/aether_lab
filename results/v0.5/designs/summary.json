@@ -1,0 +1,472 @@
+{
+ "A": [
+  {
+   "label": "en-iyi-body",
+   "arm": "body",
+   "seed": 70006,
+   "valid_success": 1.0,
+   "time_succ": 3.313,
+   "jpm": 21.86816644281677,
+   "mass": 5.577920840095622,
+   "cost": 454.6057100951128,
+   "dir": "results/v0.5/designs/A/en-iyi-body_body_70006"
+  },
+  {
+   "label": "en-iyi-coevo_classic",
+   "arm": "coevo_classic",
+   "seed": 70005,
+   "valid_success": 1.0,
+   "time_succ": 3.6830000000000007,
+   "jpm": 25.01413359012348,
+   "mass": 6.616833373776688,
+   "cost": 391.24348504765527,
+   "dir": "results/v0.5/designs/A/en-iyi-coevo_classic_coevo_classic_70005"
+  },
+  {
+   "label": "en-iyi-coevo",
+   "arm": "coevo",
+   "seed": 70004,
+   "valid_success": 1.0,
+   "time_succ": 3.4450000000000003,
+   "jpm": 24.384187072682156,
+   "mass": 8.579455365999351,
+   "cost": 1056.5626431599528,
+   "dir": "results/v0.5/designs/A/en-iyi-coevo_coevo_70004"
+  },
+  {
+   "label": "en-iyi-brain",
+   "arm": "brain",
+   "seed": 70000,
+   "valid_success": 1.0,
+   "time_succ": 5.851,
+   "jpm": 67.58640729563416,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/A/en-iyi-brain_brain_70000"
+  },
+  {
+   "label": "en-iyi-random",
+   "arm": "random",
+   "seed": 70005,
+   "valid_success": 0.75,
+   "time_succ": 13.678666666666665,
+   "jpm": 337.9309221402328,
+   "mass": 16.691758414874922,
+   "cost": 1052.6700004699053,
+   "dir": "results/v0.5/designs/A/en-iyi-random_random_70005"
+  },
+  {
+   "label": "pareto-1",
+   "arm": "body",
+   "seed": 70006,
+   "valid_success": 1.0,
+   "time_succ": 3.313,
+   "jpm": 21.86816644281677,
+   "mass": 5.577920840095622,
+   "cost": 454.6057100951128,
+   "dir": "results/v0.5/designs/A/pareto-1_body_70006"
+  },
+  {
+   "label": "pareto-2",
+   "arm": "coevo_classic",
+   "seed": 70005,
+   "valid_success": 1.0,
+   "time_succ": 3.6830000000000007,
+   "jpm": 25.01413359012348,
+   "mass": 6.616833373776688,
+   "cost": 391.24348504765527,
+   "dir": "results/v0.5/designs/A/pareto-2_coevo_classic_70005"
+  },
+  {
+   "label": "pareto-3",
+   "arm": "body",
+   "seed": 70007,
+   "valid_success": 1.0,
+   "time_succ": 3.28,
+   "jpm": 33.02626880604559,
+   "mass": 12.789100105397463,
+   "cost": 1298.1105220005686,
+   "dir": "results/v0.5/designs/A/pareto-3_body_70007"
+  },
+  {
+   "label": "pareto-4",
+   "arm": "body",
+   "seed": 70002,
+   "valid_success": 1.0,
+   "time_succ": 3.2700000000000005,
+   "jpm": 35.200552248636164,
+   "mass": 9.534793020285168,
+   "cost": 653.1744438888304,
+   "dir": "results/v0.5/designs/A/pareto-4_body_70002"
+  },
+  {
+   "label": "pareto-5",
+   "arm": "coevo_classic",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 3.1480000000000006,
+   "jpm": 37.02111177844303,
+   "mass": 10.26175778590724,
+   "cost": 664.6372315283685,
+   "dir": "results/v0.5/designs/A/pareto-5_coevo_classic_70003"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z-optimize",
+   "arm": "brain",
+   "seed": 70007,
+   "valid_success": 0.35,
+   "time_succ": 4.685714285714285,
+   "jpm": 280.86847297661274,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/A/en-ba\u015far\u0131s\u0131z-optimize_brain_70007"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z",
+   "arm": "random",
+   "seed": 70000,
+   "valid_success": 0.0,
+   "time_succ": null,
+   "jpm": 117.64077371576644,
+   "mass": 23.09480101479873,
+   "cost": 899.8385639108277,
+   "dir": "results/v0.5/designs/A/en-ba\u015far\u0131s\u0131z_random_70000"
+  }
+ ],
+ "B": [
+  {
+   "label": "en-iyi-body",
+   "arm": "body",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 3.149,
+   "jpm": 37.9980026919726,
+   "mass": 10.519236601069911,
+   "cost": 583.7573499836518,
+   "dir": "results/v0.5/designs/B/en-iyi-body_body_70003"
+  },
+  {
+   "label": "en-iyi-coevo_classic",
+   "arm": "coevo_classic",
+   "seed": 70003,
+   "valid_success": 0.95,
+   "time_succ": 3.346,
+   "jpm": 40.189902352385474,
+   "mass": 13.136104589391325,
+   "cost": 591.276510022558,
+   "dir": "results/v0.5/designs/B/en-iyi-coevo_classic_coevo_classic_70003"
+  },
+  {
+   "label": "en-iyi-coevo",
+   "arm": "coevo",
+   "seed": 70003,
+   "valid_success": 0.95,
+   "time_succ": 3.964210526315789,
+   "jpm": 65.1820057528498,
+   "mass": 17.84517094779142,
+   "cost": 1315.1708621967869,
+   "dir": "results/v0.5/designs/B/en-iyi-coevo_coevo_70003"
+  },
+  {
+   "label": "en-iyi-brain",
+   "arm": "brain",
+   "seed": 70006,
+   "valid_success": 0.25,
+   "time_succ": 11.064000000000002,
+   "jpm": 286.95423117306984,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/B/en-iyi-brain_brain_70006"
+  },
+  {
+   "label": "en-iyi-random",
+   "arm": "random",
+   "seed": 70005,
+   "valid_success": 0.3,
+   "time_succ": 8.173333333333334,
+   "jpm": 535.4398870947406,
+   "mass": 16.691758414874922,
+   "cost": 1052.6700004699053,
+   "dir": "results/v0.5/designs/B/en-iyi-random_random_70005"
+  },
+  {
+   "label": "pareto-1",
+   "arm": "body",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 3.149,
+   "jpm": 37.9980026919726,
+   "mass": 10.519236601069911,
+   "cost": 583.7573499836518,
+   "dir": "results/v0.5/designs/B/pareto-1_body_70003"
+  },
+  {
+   "label": "pareto-2",
+   "arm": "body",
+   "seed": 70005,
+   "valid_success": 1.0,
+   "time_succ": 3.306,
+   "jpm": 49.3272104156767,
+   "mass": 13.581679527607657,
+   "cost": 580.6602288059493,
+   "dir": "results/v0.5/designs/B/pareto-2_body_70005"
+  },
+  {
+   "label": "pareto-3",
+   "arm": "body",
+   "seed": 70007,
+   "valid_success": 1.0,
+   "time_succ": 3.1450000000000005,
+   "jpm": 97.25853970160937,
+   "mass": 27.145120435479136,
+   "cost": 1340.5685131208127,
+   "dir": "results/v0.5/designs/B/pareto-3_body_70007"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z-optimize",
+   "arm": "brain",
+   "seed": 70000,
+   "valid_success": 0.05,
+   "time_succ": 6.54,
+   "jpm": 391.08738092415916,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/B/en-ba\u015far\u0131s\u0131z-optimize_brain_70000"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z",
+   "arm": "random",
+   "seed": 70003,
+   "valid_success": 0.0,
+   "time_succ": null,
+   "jpm": 130.85951612752007,
+   "mass": 18.314108011993923,
+   "cost": 1247.5946344602476,
+   "dir": "results/v0.5/designs/B/en-ba\u015far\u0131s\u0131z_random_70003"
+  }
+ ],
+ "C20": [
+  {
+   "label": "en-iyi-body",
+   "arm": "body",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 2.8739999999999997,
+   "jpm": 65.1774953173513,
+   "mass": 7.36244159389779,
+   "cost": 598.7291386279564,
+   "dir": "results/v0.5/designs/C20/en-iyi-body_body_70003"
+  },
+  {
+   "label": "en-iyi-coevo_classic",
+   "arm": "coevo_classic",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 2.684,
+   "jpm": 65.26576573062118,
+   "mass": 7.867887572318618,
+   "cost": 617.9054612003646,
+   "dir": "results/v0.5/designs/C20/en-iyi-coevo_classic_coevo_classic_70003"
+  },
+  {
+   "label": "en-iyi-coevo",
+   "arm": "coevo",
+   "seed": 70004,
+   "valid_success": 1.0,
+   "time_succ": 3.075,
+   "jpm": 96.98104019777202,
+   "mass": 12.895950952908064,
+   "cost": 1284.2218413375285,
+   "dir": "results/v0.5/designs/C20/en-iyi-coevo_coevo_70004"
+  },
+  {
+   "label": "en-iyi-brain",
+   "arm": "brain",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 4.05,
+   "jpm": 102.49346320722708,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/C20/en-iyi-brain_brain_70003"
+  },
+  {
+   "label": "en-iyi-random",
+   "arm": "random",
+   "seed": 70005,
+   "valid_success": 0.35,
+   "time_succ": 14.7,
+   "jpm": 628.474623454721,
+   "mass": 16.691758414874922,
+   "cost": 1052.6700004699053,
+   "dir": "results/v0.5/designs/C20/en-iyi-random_random_70005"
+  },
+  {
+   "label": "pareto-1",
+   "arm": "body",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 2.8739999999999997,
+   "jpm": 65.1774953173513,
+   "mass": 7.36244159389779,
+   "cost": 598.7291386279564,
+   "dir": "results/v0.5/designs/C20/pareto-1_body_70003"
+  },
+  {
+   "label": "pareto-2",
+   "arm": "coevo_classic",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 2.684,
+   "jpm": 65.26576573062118,
+   "mass": 7.867887572318618,
+   "cost": 617.9054612003646,
+   "dir": "results/v0.5/designs/C20/pareto-2_coevo_classic_70003"
+  },
+  {
+   "label": "pareto-3",
+   "arm": "brain",
+   "seed": 70003,
+   "valid_success": 1.0,
+   "time_succ": 4.05,
+   "jpm": 102.49346320722708,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/C20/pareto-3_brain_70003"
+  },
+  {
+   "label": "pareto-4",
+   "arm": "brain",
+   "seed": 70005,
+   "valid_success": 1.0,
+   "time_succ": 4.0489999999999995,
+   "jpm": 105.75504833498242,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/C20/pareto-4_brain_70005"
+  },
+  {
+   "label": "pareto-5",
+   "arm": "brain",
+   "seed": 70001,
+   "valid_success": 1.0,
+   "time_succ": 4.026999999999999,
+   "jpm": 106.34984754185732,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/C20/pareto-5_brain_70001"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z-optimize",
+   "arm": "body",
+   "seed": 70002,
+   "valid_success": 0.45,
+   "time_succ": 2.872,
+   "jpm": 86.3061032570783,
+   "mass": 8.694632508205299,
+   "cost": 617.5655204579482,
+   "dir": "results/v0.5/designs/C20/en-ba\u015far\u0131s\u0131z-optimize_body_70002"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z",
+   "arm": "random",
+   "seed": 70004,
+   "valid_success": 0.0,
+   "time_succ": null,
+   "jpm": 631.080803091504,
+   "mass": 17.100906808966172,
+   "cost": 962.4146920650599,
+   "dir": "results/v0.5/designs/C20/en-ba\u015far\u0131s\u0131z_random_70004"
+  }
+ ],
+ "D": [
+  {
+   "label": "en-iyi-body",
+   "arm": "body",
+   "seed": 70006,
+   "valid_success": 1.0,
+   "time_succ": 5.53,
+   "jpm": 41.26527896827707,
+   "mass": 6.81607989130224,
+   "cost": 497.15759325275855,
+   "dir": "results/v0.5/designs/D/en-iyi-body_body_70006"
+  },
+  {
+   "label": "en-iyi-coevo_classic",
+   "arm": "coevo_classic",
+   "seed": 70002,
+   "valid_success": 1.0,
+   "time_succ": 5.816000000000001,
+   "jpm": 58.0126373605299,
+   "mass": 9.501015006386668,
+   "cost": 642.7263836440791,
+   "dir": "results/v0.5/designs/D/en-iyi-coevo_classic_coevo_classic_70002"
+  },
+  {
+   "label": "en-iyi-coevo",
+   "arm": "coevo",
+   "seed": 70004,
+   "valid_success": 0.55,
+   "time_succ": 20.963636363636365,
+   "jpm": 422.7624340429576,
+   "mass": 24.259896760167567,
+   "cost": 1452.7521498934166,
+   "dir": "results/v0.5/designs/D/en-iyi-coevo_coevo_70004"
+  },
+  {
+   "label": "en-iyi-brain",
+   "arm": "brain",
+   "seed": 70007,
+   "valid_success": 0.55,
+   "time_succ": 12.943636363636365,
+   "jpm": 474.2113515699438,
+   "mass": 11.189283019723131,
+   "cost": 579.142752,
+   "dir": "results/v0.5/designs/D/en-iyi-brain_brain_70007"
+  },
+  {
+   "label": "en-iyi-random",
+   "arm": "random",
+   "seed": 70004,
+   "valid_success": 0.05,
+   "time_succ": 24.54,
+   "jpm": 2731.1266356636283,
+   "mass": 20.74304895288838,
+   "cost": 1312.3165270246398,
+   "dir": "results/v0.5/designs/D/en-iyi-random_random_70004"
+  },
+  {
+   "label": "pareto-1",
+   "arm": "body",
+   "seed": 70006,
+   "valid_success": 1.0,
+   "time_succ": 5.53,
+   "jpm": 41.26527896827707,
+   "mass": 6.81607989130224,
+   "cost": 497.15759325275855,
+   "dir": "results/v0.5/designs/D/pareto-1_body_70006"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z-optimize",
+   "arm": "coevo",
+   "seed": 70007,
+   "valid_success": 0.0,
+   "time_succ": null,
+   "jpm": 1392.1200180374558,
+   "mass": 15.656972506080267,
+   "cost": 1241.215389617574,
+   "dir": "results/v0.5/designs/D/en-ba\u015far\u0131s\u0131z-optimize_coevo_70007"
+  },
+  {
+   "label": "en-ba\u015far\u0131s\u0131z",
+   "arm": "random",
+   "seed": 70003,
+   "valid_success": 0.0,
+   "time_succ": null,
+   "jpm": 3017.054005173444,
+   "mass": 51.05236566846185,
+   "cost": 1649.8811885433854,
+   "dir": "results/v0.5/designs/D/en-ba\u015far\u0131s\u0131z_random_70003"
+  }
+ ]
+}

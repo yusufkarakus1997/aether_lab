@@ -45,6 +45,13 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | V0.4 pilot | 33 000–33 009 | Süre/örneklem seçimi, performans | V0.4 |
 | Kullanıcı (V0.4) | 41 000–41 899 | V0.4 görevleri B1–B3 | V0.4 |
 | V0.4 görev ve birim testleri | 41 900–41 916 | exercises/v04 ve tests/ | V0.4 |
+| V0.5 ana | 70 000–70 007 | Optimizasyon koşu seed'leri (8 bağımsız tekrar; eğim taraması ilk 6) | V0.5 |
+| V0.5 pilot | 79 000–79 001 | Bütçe, algoritma (ES ↔ NSGA-II), görev tanımı kontrolü | V0.5 |
+| V0.5 klasik kontrolcü ayarı | 999 | Klasik kontrolcünün tek seferlik ayarı (eğitim parkurları) | V0.5 |
+| V0.5 değerlendirme parkurları | 60 000–63 999 | Ayrık değerlendirme parkurları; hiçbir eğitimde kullanılmaz | V0.5 |
+| V0.5 eğitim parkurları | 100 000 + 100·koşu + i | Koşuya özgü eğitim parkurları (aynı koşu seed'ini paylaşan kollar ortak) | V0.5 |
+| Kullanıcı (V0.5) | 71 000–71 899 | V0.5 görevleri B1–B3 | V0.5 |
+| V0.5 görev ve birim testleri | 71 900–71 909; 41 905–41 906 | exercises/v05; tests/test_aging_v05.py | V0.5 |
 
 **Kurallar:**
 
@@ -72,6 +79,12 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | Nedensel müdahale (V0.4) | Evrimleşmiş bir yeteneğin katkısı, koşu sonundaki dünyanın kopyasında ölçülür (ortak rastgele sayılar). Bir girdiyi SIFIRLAMAK dağılım dışı bir müdahaledir. Bilgi ya da hafıza testi için dağılımı koruyan **karıştırma** kolu kullanılır |
 | Kontrollü koşu ve sandbox (V0.4) | Bilimsel koşular müdahale kabul etmez (`mode="controlled"`). Arayüz koşuları sandbox'tır ve `runs/sandbox/` altına kaydedilir; rapora girmez |
 | Davranış kavramları (V0.4) | "Topluluk", "lider", "aile", "medeniyet" gibi kelimeler ancak operasyonel tanım + boş modele karşı ölçüm varsa kullanılır |
+| Yeni ölçütlerin bağımsız kontrolü (V0.5) | Her yeni ölçüt için ölçütten bağımsız bir sayım ya da analitik durum testi yazılır (V0.4 Deney E dersi; HATA_KAYDI H-04-E) |
+| Optimizasyon tekrarları (V0.5) | İstatistik birimi bağımsız optimizasyon koşusudur. Aynı koşudan çıkan adaylar bağımsız sayılmaz; her koşudan yalnız ön kayıtlı kuralla seçilen tasarım değerlendirilir |
+| Eşit bütçe (V0.5) | Karşılaştırılan optimizasyon kolları aynı simülasyon bütçesini (bölüm sayısı) alır; statik kontrol (fizik yok) bütçe harcamaz ve bu açıkça yazılır |
+| Eğitim/değerlendirme ayrımı (V0.5) | Seçilen tasarımın başarısı yalnız ayrık değerlendirme parkurlarında raporlanır; eğitim skoru yalnız öğrenme eğrisidir |
+| Yapay seçilim terimi (V0.5) | Mühendislik amaç fonksiyonuyla yapılan seçim "yapay seçilim / evrimsel optimizasyon" diye adlandırılır; doğal seçilimle karıştırılmaz |
+| Fizik doğrulaması (V0.5) | Fiziksel bir simülatörle tasarım optimizasyonundan önce analitik doğrulama protokolü ve toleranslar ölçümden önce yazılır; başarısız kontrol varsa sonuçlar "doğrulanmış tasarım" olarak sunulmaz |
 
 ## 5. Determinizm ve yeniden üretim
 

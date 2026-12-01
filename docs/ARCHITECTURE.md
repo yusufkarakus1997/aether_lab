@@ -105,6 +105,21 @@ iletişim alımı (adım t−1−gecikme'nin sinyalleri; gürültü, kayıp, kar
 | `social_graph.py` (V0.4) | Zaman kutulu etkileşim grafikleri, karşılıklılık, Louvain, boş modeller, karşılıklı bilgi | Kimlikler kalıcı birey kimliği |
 | `experiments/civ_batch.py` (V0.4) | Koşullar, ölçümler, fork kolları, Deney E istilası | Analiz birimi koşu |
 | `viz/civilization.py` (V0.4) | Civilization Inspector: bağlantılar, paylaşım, hafıza, sosyal ağ, kontroller | Çizim salt-okur (`test_civ_ui.py`) |
+| `morpho/` (V0.5) | Bağımsız robot tasarım modülü (MuJoCo 3.17). V0.1–V0.4 ekosistemine dokunmaz | Fizik MuJoCo'da; geri kalan her şey saf Python/NumPy |
+| `morpho/catalog.py` | Varsayımsal bileşen kataloğu (motor, dişli, batarya, sensör, malzeme) | Motor torku ve hızı aynı (V, R, k)'dan türetilir; bağımsız gen yok |
+| `morpho/genome.py` | 15 genli morfoloji genomu, kod çözme, mutasyon, çaprazlama, `Individual` (JSON), `Lineage` | Kütle/KM/atalet gen değil; konumlar şasiye göre kesir |
+| `morpho/body.py` | Genom → bileşenler → kütle, KM, atalet (paralel eksen), statik analiz, 10 statik kısıt | MuJoCo'nun derlediği atalet ile 10⁻⁹ eşit (iki bağımsız yol) |
+| `morpho/motor.py` | DC motor + dişli (afin aktüatör), enerji defteri, batarya akım sınırlayıcı, ısıl model | Defter özdeşliği; batarya enerji kazanamaz (geri kazanım yok) |
+| `morpho/mjcf.py` | Robot + parkur → MJCF | Yuvarlanma direnci eklem sürtünmesi (condim 6 titreşim üretti) |
+| `morpho/worlds.py` | A düz, B engebeli, C eğim, D koridor; parkur seed'leri; model bozulmaları | Eğitim ve değerlendirme seed aralıkları ayrık |
+| `morpho/control.py` | Sinir ağı (14-12-2) ve klasik kontrolcü; ortak G/Ç anlamı | Işın ölçeği gövdeden bağımsız (exp(−d/2 m)) |
+| `morpho/sim.py` | `Episode`: 50 Hz kontrol, 500 Hz fizik, ölçütler, bitiş koşulları, anomali | Stüdyo ve başsız koşu AYNI `step_control` |
+| `morpho/validation.py` | Analitik referanslar (hız, ivme, eğim, devrilme, kayma, enerji, temas, Δt, kızaklı dönüş) | MuJoCo'dan bağımsız hesap; protokol ölçümden önce |
+| `morpho/pareto.py` | Baskınlık, kısıtlı baskınlık, baskınlanmayan sıralama, kalabalık, kesin hiperhacim | Saf fonksiyonlar |
+| `morpho/optim.py` | NSGA-II, OpenAI-ES sarmalayıcısı, rastgele arama; kollar; eşit bölüm bütçesi; checkpoint | Statik ihlalli aday simüle edilmez, bütçe harcamaz |
+| `morpho/export.py` | Genom JSON, MJCF, URDF taslağı, STL, BOM, kontrolcü, rapor | URDF MuJoCo'da ve ROS 2 `check_urdf`'te geçerli |
+| `experiments/morph_batch.py` (V0.5) | Koşu = bağımsız optimizasyon tekrarı; ev, aktarım, dayanıklılık değerlendirmesi | Analiz birimi koşu |
+| `viz/studio.py` (V0.5) | Morphogenesis Studio: 3B görünüm, telemetri, genom, Pareto, soy, karşılaştırma, kayıt | Çizim fiziği değiştirmez (bit düzeyinde testli) |
 
 ## 4. Değişmezler (testlerle korunur)
 
@@ -131,6 +146,15 @@ iletişim alımı (adım t−1−gecikme'nin sinyalleri; gürültü, kayıp, kar
 | Checkpoint'ten devam, gizli durum dahil | `test_checkpoint_resume_bitwise_including_hidden_state` |
 | Sandbox müdahaleleri (arayüz tuşları dahil) yeniden oynatılınca aynı | `test_controlled_mode_rejects_interventions_and_sandbox_replays`, `test_view_keys_do_not_log_but_controls_do_and_replay` |
 | Medeniyet arayüzü durumu değiştirmez | `test_rendering_never_mutates_world` (test_civ_ui) |
+| Yaşlanma "v0.4" modu = V0.4 (varsayılan); "v0.5" adım sınırlarında S(a)'yı tam üretir | `test_aging.py`, `test_aging_v05.py` |
+| V0.4 Deney E ölçütü: her yanlış tanım yakalanır; kayıtlı sonuçta çapraz doğrulama | `test_e_metric_v04.py` |
+| Python bileşik kütle/KM/atalet = MuJoCo derlemesi | `test_morpho_body.py::test_mass_com_inertia_match_mujoco` |
+| Enerji defteri özdeşliği; batarya enerji kazanmaz | `test_morpho_physics.py` |
+| Aynı robot + kontrolcü + parkur ⇒ bit düzeyinde aynı bölüm | `test_episode_is_bitwise_deterministic` |
+| Eşit bölüm bütçesi (aşılamaz) | `test_equal_budget_never_exceeded` |
+| Checkpoint'ten devam = kesintisiz optimizasyon | `test_checkpoint_resume_identical` |
+| Dışa aktarılan MJCF/URDF yeniden yüklenince aynı kütle | `test_export_and_reload` |
+| Stüdyo çizimi fiziği değiştirmez | `test_morpho_studio.py::test_rendering_does_not_change_physics` |
 
 ## 5. Rastgelelik akışları
 
@@ -212,7 +236,13 @@ V0.3'ten gelen notlar:
 | Ölçek (yüzlerce+ ajan) | Algı ve çarpışma O(N²) | Uzamsal ızgara (spatial hashing) |
 | Çoklu ajan RL | Öğrenme katmanı ES | PPO + parametre paylaşımı (PyTorch zaten `~/.local`'da) |
 
-### V0.5 — Morphogenesis
+### V0.5 — Morphogenesis ✅ (uygulandı, ayrı modül olarak)
+
+V0.4'te öngörülen yol (2B ekosisteme bireysel gövde) yerine görev tanımına uygun olarak
+**bağımsız** bir robot tasarım modülü (`aether/morpho/`, MuJoCo) kuruldu; ekosistem
+değişmedi. Fizik motoru kararı: MuJoCo 3.17 (V0.5_TEKNIK_KARAR §2). Pareto: kendi NSGA-II
+(`pareto.py`, `optim.py`); `es.py` arayüzü değişmeden sarmalandı. Dışa aktarım: MJCF +
+URDF taslağı (SDF yok). Aşağıdaki tablo V0.4'teki analizdir:
 
 | Gereksinim | Bugünkü durum | Gereken |
 |---|---|---|

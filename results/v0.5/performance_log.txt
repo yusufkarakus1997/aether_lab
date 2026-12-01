@@ -1,0 +1,34 @@
+[perf] ham mj_step
+  25.2 µs/adım
+[perf] bölüm profili
+  A: 17× gerçek zaman, fizik payı %26, derleme 6.7 ms
+  B: 34× gerçek zaman, fizik payı %52, derleme 15.4 ms
+  C20: 36× gerçek zaman, fizik payı %49, derleme 7.1 ms
+  D: 35× gerçek zaman, fizik payı %41, derleme 6.5 ms
+[perf] NN çıkarımı
+  {'numpy_single_us': 3.3, 'torch_cuda_batch1_us': 56.7, 'torch_cuda_batch32_us': 36.1, 'torch_cuda_batch4096_us': 91.5}
+[perf] CPU ölçekleme
+   1 işçi: 6.3 bölüm/s, 44 sim-s/s, işçi bellek 709 MB
+   2 işçi: 12.6 bölüm/s, 72 sim-s/s, işçi bellek 709 MB
+   4 işçi: 24.7 bölüm/s, 132 sim-s/s, işçi bellek 710 MB
+   8 işçi: 45.9 bölüm/s, 239 sim-s/s, işçi bellek 710 MB
+  14 işçi: 54.6 bölüm/s, 305 sim-s/s, işçi bellek 710 MB
+[perf] GPU (MuJoCo Warp)
+Warp DeprecationWarning: warp.config.quiet is deprecated; use warp.config.log_level = warp.LOG_WARNING to suppress the init banner.
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 18: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 20: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 22: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+/home/yusuf/aether_lab/.venv/lib/python3.12/site-packages/mujoco_warp/_src/io.py:452: UserWarning: geom 24: friction[0] (0.0) < MJ_MINMU (1e-05) with condim=3 may cause NaN
+  warnings.warn(
+Warp CUDA error 1: invalid argument (in function wp_cuda_graph_create_exec, /builds/omniverse/warp/warp/native/warp.cu:3651)
+  GPU 1: RuntimeError('Graph creation error: Warp CUDA error 1: invalid argument (in function wp_cuda_graph_create_exec, /builds/
+→ results/v0.5/performance.json
+[perf] GPU (MuJoCo Warp), yalnız
+  GPU     1 dünya: 346 µs/toplu adım, 3 bin dünya-adım/s, CPU'dan sapma 1.6 mm, tekrar eşit False
+  GPU    64 dünya: 450 µs/toplu adım, 142 bin dünya-adım/s, CPU'dan sapma 1.6 mm, tekrar eşit False
+  GPU   128 dünya: 569 µs/toplu adım, 225 bin dünya-adım/s, CPU'dan sapma 1.6 mm, tekrar eşit False
+  GPU 256: RuntimeError("Failed to allocate 759169024 bytes on device 'cuda:0'")
+→ results/v0.5/performance.json

@@ -3,9 +3,80 @@
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esinlidir;
 sürümler [Semantik Sürümleme](https://semver.org/lang/tr/) izler (0.x: araştırma sürümleri).
 
+## [0.5.0] — 2026-12-01 — Morphogenesis
+
+*Yerel commit ve `v0.5` tag'i kullanıcı değerlendirmesinden sonra. V0.4 commit'i `cb659c1`, tag `v0.4`.*
+
+### Eklendi
+- **Robot tasarım modülü** `aether/morpho/` (V0.1–V0.4 ekosisteminden bağımsız), fizik motoru
+  **MuJoCo 3.17.0** (motor karşılaştırması: MuJoCo, PyBullet 3.2.7, Gazebo Harmonic;
+  `scripts/v05_engine_eval.py`).
+- **Morfoloji genomu** (`genome.py`): 15 gen (şasi, dingil, iz, tekerlek, motor seçimi,
+  redüksiyon, batarya, bileşen yerleşimi, sensör konumu/menzili/açısı); kod çözme, mutasyon,
+  çaprazlama, soy (`Lineage`), JSON şeması `aether.morph/1`.
+- **Fiziksel gövde** (`body.py`): bileşenlerden kütle, ağırlık merkezi, atalet (paralel eksen;
+  MuJoCo derlemesiyle 10⁻⁹ eşit), statik devrilme açıları, aks yükleri, 10 statik kısıt.
+- **Varsayımsal bileşen kataloğu** (`catalog.py`): 5 DC motor, dişli kademeleri, Li-ion batarya,
+  sensör, malzeme; motor torku ve hızı aynı (V, R, k)'dan.
+- **Motor ve enerji** (`motor.py`): DC motor + dişli (MuJoCo afin aktüatör, örtük), akım sınırı,
+  batarya akım sınırlayıcı, birinci dereceden motor ısıl modeli, kapanan enerji defteri (sürücü,
+  bakır, elektromekanik, fren).
+- **Test dünyaları** (`worlds.py`): A düz, B engebeli (yükseklik alanı + basamaklar), C eğim
+  (0–30°), D dar koridor (rota izleme + engeller); ayrık eğitim/değerlendirme parkurları; model
+  bozulmaları (kütle, sürtünme, verim, gürültü, gecikme).
+- **Bölüm koşucusu** (`sim.py`): ölçütler (başarı, süre, J/m, devrilme, kayma, çarpışma),
+  takılma, sayısal anomali, güvenlik hız sınırı; görev başarısızlığı ile kısıt ihlali ayrı.
+- **Kontrolcüler** (`control.py`): ortak G/Ç anlamlı sinir ağı (14-12-2) ve klasik "boşluğu izle"
+  kontrolcüsü.
+- **Fizik doğrulaması** (`validation.py`, `scripts/v05_physics_validation.py`): 43 kontrol,
+  protokol ölçümden önce; bağımsız yarı-statik ve zaman alanı kızaklı dönüş modelleri.
+- **Optimizasyon** (`pareto.py`, `optim.py`): NSGA-II (kısıtlı baskınlık, SBX, polinom mutasyonu),
+  OpenAI-ES sarmalayıcısı, rastgele arama; kollar brain/body/coevo/coevo_classic/random; eşit bölüm
+  bütçesi; checkpoint'ten devam.
+- **Deneyler** (`aether/experiments/morph_batch.py`, `./run.sh morph`, `scripts/v05_*`): pilot, ana,
+  eğim taraması; ev, aktarım ve dayanıklılık değerlendirmesi; ön kayıtlı analiz.
+- **Morphogenesis Studio** (`aether/viz/studio.py`, `./run.sh studio`): 3B görünüm, telemetri,
+  genom, Pareto, soy ağacı, yan yana karşılaştırma, kayıt ve yeniden oynatma, manuel sürüş.
+- **Dışa aktarma** (`export.py`, `scripts/v05_export_designs.py`): genom JSON, MJCF, URDF taslağı
+  (ROS 2 `check_urdf` geçerli), STL, BOM, kontrolcü ağırlıkları, tasarım raporu.
+- **Belgeler:** V0.5_TEKNIK_KARAR (karar + ön kayıt), V0.5_FIZIK_DOGRULAMA, MATEMATIK_V05,
+  V0.5_GOREVLER, V0.5_RAPOR, HATA_KAYDI.
+- **Öğrenme görevleri** `exercises/v05/` (14 test, başlangıçta kırmızı).
+- 5 yeni test dosyası (`tests/test_morpho_*.py`, `test_aging_v05.py`, `test_e_metric_v04.py`).
+
+### Değişti
+- **Yaşlanma:** `AgingConfig.model` eklendi; "v0.5" adım kaymasını düzeltir. Varsayılan "v0.4"
+  (V0.4 deneyleri bit düzeyinde aynı).
+- MATEMATIK_V04 kaynakları Crossref, yayıncı ve Open Library ile doğrulandı. Singh ve ark. 1994
+  düzeltildi, Hamilton 1970 eklendi, DOI'ler eklendi.
+- `requirements.txt`: `mujoco==3.17.0`, `pybullet==3.2.7` (sabit). İsteğe bağlı
+  `requirements-gpu.txt`.
+
+### Düzeltildi
+- V0.4 yaşlanma adım kayması (yeni modelde; HATA_KAYDI H-04-AG).
+- V0.4 Deney E ölçütü kalıcı olarak belgelendi ve regresyon testiyle korundu (H-04-E).
+- Dışa aktarma raporu, hiç başarılı parkuru olmayan tasarımda çöküyordu (`time_succ = null`).
+  Rapor artık geçerli başarıyı ve ihlal türlerini de gösteriyor
+  (test: `test_export_report_handles_no_success`).
+- Performans betiğinin GPU bölümü 1 dünyada CUDA graph oluşturamıyordu (küçük temas
+  tamponları). Ön ölçümdeki tampon boyutlarına dönüldü, `--gpu-only` eklendi; CPU sapması ve
+  tekrar karşılaştırması graph'sız koşularla ölçülüyor.
+
+### Sonuçlar (özet; ayrıntı V0.5_RAPOR)
+- Ortama özgü morfolojiler: ön kayıtlı B1–B4'ün dördü de destekleniyor.
+- Evrimsel tasarım mühendislik referansını genel olarak **geçemedi** (F1 sonuçsuz,
+  −0,08): engebede daha iyi, koridorda daha kötü.
+- Sonradan bulgu: optimum kısıt sınırında oturuyor. Açık çevrim hız kontrolünde güvenlik
+  hız sınırı ayrık parkurlarda aşılıyor; standart değerlere yuvarlama performansı düşürüyor.
+- Eğim taraması (0–30°): ön kayıtlı öngörü tutmadı. Referans 30°'de de 1,00; evrilen
+  klasik gövdeler eğitim eğiminden düz zeminde hız sınırını aşıyor. Özgül tork eğimle artıyor.
+- GPU (MuJoCo Warp, RTX 4060) kullanılmadı: 128 dünyada 225 bin dünya-adım/s, 14 CPU
+  çekirdeğinin altında ve bit düzeyinde tekrarlanmıyor.
+- Sonradan analiz betiği `scripts/v05_posthoc.py` (karar kuralı değil).
+
 ## [0.4.0] — 2026-12-01 — Civilization
 
-*Yerel commit ve `v0.4` tag'i kullanıcı değerlendirmesinden sonra.*
+*Yerel commit `cb659c1`, tag `v0.4` (V0.5'in başında, kullanıcı kabulünden sonra).*
 
 ### Eklendi
 - **Yaşlanma** (`aether/aging.py`): Gompertz tehlike, adım başına kesin ölüm

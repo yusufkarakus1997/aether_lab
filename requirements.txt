@@ -1,5 +1,9 @@
-# Sistem paketleri (venv --system-site-packages ile görünür): numpy, pytest
+# Sistem paketleri (venv --system-site-packages ile görünür): numpy, scipy, networkx, matplotlib, pytest
 numpy>=1.24
 pytest>=7.0
 # Projeye özel (venv içine kurulur):
 pygame>=2.5
+# V0.5 Morphogenesis — fizik motoru (sürüm SABİT; V0.5_TEKNIK_KARAR §2)
+mujoco==3.17.0
+# Yalnız motor karşılaştırması (scripts/v05_engine_eval.py); kaynak koddan derlenir
+pybullet==3.2.7

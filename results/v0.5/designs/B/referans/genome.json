@@ -1,0 +1,49 @@
+{
+ "schema": "aether.morph/1",
+ "id": 0,
+ "generation": 0,
+ "parents": [],
+ "op": "export",
+ "body_genes": [
+  0.4666666666666666,
+  0.3333333333333333,
+  0.29411764705882354,
+  0.3176470588235294,
+  0.25,
+  0.25,
+  0.3,
+  0.7012776489190615,
+  0.5924099058189876,
+  0.5,
+  0.0,
+  1.0,
+  0.37499999999999994,
+  0.4666666666666667,
+  0.375
+ ],
+ "body": {
+  "chassis_length": 0.6,
+  "chassis_width": 0.4,
+  "wheelbase": 0.4,
+  "track": 0.52,
+  "wheel_diameter": 0.2,
+  "wheel_width": 0.06,
+  "motor": 1,
+  "gear_ratio": 30.0,
+  "battery_wh": 149.99999999999997,
+  "battery_x": 0.5,
+  "electronics_x": 0.0,
+  "sensor_x": 1.0,
+  "sensor_height": 0.15,
+  "sensor_range": 4.0,
+  "sensor_fov": 120.0
+ },
+ "motor_name": "M2-orta",
+ "brain": null,
+ "meta": {
+  "arm": "ref",
+  "env": "B",
+  "title": "B — referans"
+ },
+ "controller_type": "klasik (sabit)"
+}

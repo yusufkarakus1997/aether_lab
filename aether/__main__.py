@@ -77,6 +77,14 @@ def main(argv: list[str] | None = None) -> None:
         from aether.experiments.civ_batch import main as civ_main
 
         return civ_main(argv[1:])
+    if argv and argv[0] == "studio":
+        from aether.viz.studio import main as studio_main
+
+        return studio_main(argv[1:])
+    if argv and argv[0] == "morph":
+        from aether.experiments.morph_batch import main as morph_main
+
+        return morph_main(argv[1:])
 
     p = argparse.ArgumentParser(prog="aether", description=f"AETHER v{__version__} — yapay yaşam")
     p.add_argument("--seed", type=int, default=SimConfig.seed, help="rastgelelik tohumu")

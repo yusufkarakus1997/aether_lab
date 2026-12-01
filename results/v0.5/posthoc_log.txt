@@ -1,0 +1,54 @@
+SONRADAN analiz — karar kuralı değil
+  F1 body − ref [valid]                    -0.084 [-0.170, +0.001] n=32
+  F1 coevo_classic − ref [valid]           -0.077 [-0.155, +0.002] n=32
+  A3 body − coevo [valid]                  +0.178 [+0.048, +0.309] n=32
+  A1 coevo − brain [valid]                 +0.125 [-0.004, +0.254] n=32
+  F1-A body − ref [valid]                  -0.056 [-0.173, +0.061] n=8
+  F1-B body − ref [valid]                  +0.131 [-0.008, +0.271] n=8
+  F1-C20 body − ref [valid]                -0.206 [-0.398, -0.015] n=8
+  F1-D body − ref [valid]                  -0.206 [-0.412, -0.001] n=8
+  F1 body − ref [nospeed]                  -0.003 [-0.072, +0.066] n=32
+  F1 coevo_classic − ref [nospeed]         -0.005 [-0.074, +0.064] n=32
+  A3 body − coevo [nospeed]                +0.219 [+0.104, +0.334] n=32
+  A1 coevo − brain [nospeed]               +0.166 [+0.038, +0.293] n=32
+  F1-A body − ref [nospeed]                +0.000 [+0.000, +0.000] n=8
+  F1-B body − ref [nospeed]                +0.212 [+0.169, +0.256] n=8
+  F1-C20 body − ref [nospeed]              -0.025 [-0.084, +0.034] n=8
+  F1-D body − ref [nospeed]                -0.200 [-0.397, -0.003] n=8
+  F1 body − ref [raw]                      +0.005 [-0.058, +0.068] n=32
+  F1 coevo_classic − ref [raw]             +0.006 [-0.058, +0.071] n=32
+  A3 body − coevo [raw]                    +0.225 [+0.109, +0.341] n=32
+  A1 coevo − brain [raw]                   +0.167 [+0.040, +0.294] n=32
+  F1-A body − ref [raw]                    +0.000 [+0.000, +0.000] n=8
+  F1-B body − ref [raw]                    +0.212 [+0.169, +0.256] n=8
+  F1-C20 body − ref [raw]                  -0.025 [-0.084, +0.034] n=8
+  F1-D body − ref [raw]                    -0.169 [-0.340, +0.003] n=8
+  C1 [valid_success] +0.342 [+0.213, +0.470] n=32
+  C1 [success] +0.225 [+0.141, +0.309] n=32
+  P4 body           hız ihlali payı 0.32  ham − geçerli +0.178
+  P4 coevo_classic  hız ihlali payı 0.28  ham − geçerli +0.169
+  P4 coevo          hız ihlali payı 0.12  ham − geçerli +0.025
+  P4 brain          hız ihlali payı 0.03  ham − geçerli +0.000
+  P5 body|A             -0.242 [-0.488, +0.003] n=8
+  P5 body|B             -0.628 [-0.812, -0.443] n=8
+  P5 body|C20           +0.072 [-0.438, +0.582] n=8
+  P5 body|D             +1.001 [-0.504, +2.507] n=8
+  P5 coevo_classic|A    -0.110 [-0.424, +0.203] n=8
+  P5 coevo_classic|B    -0.632 [-0.783, -0.482] n=8
+  P5 coevo_classic|C20  -0.049 [-0.251, +0.153] n=8
+  P5 coevo_classic|D    +0.772 [-0.169, +1.713] n=8
+  P5 coevo|A            +0.122 [-0.461, +0.705] n=8
+  P5 coevo|B            -0.005 [-0.804, +0.794] n=8
+  P5 coevo|C20          +0.295 [-0.415, +1.004] n=8
+  P5 coevo|D            +7.009 [+3.549, +10.470] n=8
+  P6 arşiv HV brain                  +1.109 [+0.970, +1.248] n=32
+  P6 arşiv HV body                   +1.677 [+1.595, +1.759] n=32
+  P6 arşiv HV coevo                  +1.298 [+1.110, +1.485] n=32
+  P6 arşiv HV coevo_classic          +1.687 [+1.626, +1.748] n=32
+  P6 arşiv HV random                 +0.108 [+0.007, +0.208] n=32
+  P6 arşiv HV coevo − brain          +0.189 [+0.026, +0.351] n=32
+  P6 arşiv HV body − coevo           +0.379 [+0.219, +0.539] n=32
+  P6 arşiv HV coevo_classic − body   +0.010 [-0.035, +0.055] n=32
+  P6 arşiv HV body − random          +1.569 [+1.445, +1.693] n=32
+  P6 arşiv HV coevo − random         +1.190 [+0.998, +1.382] n=32
+→ results/v0.5/posthoc.json

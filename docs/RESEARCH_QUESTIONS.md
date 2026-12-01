@@ -79,11 +79,25 @@ kapasitesi, sürdürülebilir iş birliğinin ortaya çıkmasına yardımcı ola
 | Farklı kaynak dağılımları, farklı sosyal davranış? | 🟡 (keşif, 10 seed) | SPI her çevrede düştü; yamalarda paylaşım miktarı kalabalık yüzünden 2,4 kat (eğilim değil) |
 | Paylaşımı mümkün kılacak koşullar (partner seçimi, akraba işareti, itibar) | ❓ | Uygulanmadı; V0.5'e değil, ayrı bir araştırma sorusu |
 
-## V0.5 — Morphogenesis 📝
+## V0.5 — Morphogenesis
 
-- RQ4: Beyin ve gövdenin birlikte evrimi, sabit gövdeyle evrime göre daha iyi bir
-  (hız × enerji × algı) Pareto cephesi üretir mi?
-- RQ4b: Farklı arazilerde farklı morfolojiler (tür ayrışması) ortaya çıkar mı?
+**RQ4:** Mekanik tasarım ile sinir kontrolünün birlikte evrimleşmesi (mühendislik
+hedefleriyle yapay seçilim), farklı ortamlara uyum sağlamış robotlar üretebilir mi?
+Ön kayıt: [V0.5_TEKNIK_KARAR.md](V0.5_TEKNIK_KARAR.md) §9, cevap: [V0.5_RAPOR.md](V0.5_RAPOR.md).
+Bütün tasarımlar "bu simülasyon modeli içinde"; fizik modeli kısmen doğrulandı.
+
+| Alt soru | Durum | Bulgu |
+|---|---|---|
+| RQ4 (ana) | 🟡 (kısmen evet) | Ortama özgü morfolojiler çıktı; ama tasarımlar mühendislik referansını genel olarak geçemedi |
+| Yalnız beyin optimizasyonu yeterli mi? | ✅ (hayır) | Sabit referans gövdede sinir ağı, aynı gövdedeki klasik kontrolcünün 0,39 altında (C20 dışında) |
+| Birlikte evrimin avantajı var mı? | 🟡 (ortama bağlı) | Havuzda sonuçsuz (+0,13); engebede +0,53. Hız ihlalleri ayrılınca havuzda da pozitif (sonradan) |
+| Ortama özgü morfolojiler? | ✅ (evet) | Engebede büyük tekerlek (+0,11 m), koridorda dar gövde (−0,35 m), eğimde yüksek özgül tork; ortak dağılım farklı (p = 0,0005) |
+| Ortamlar arası aktarım? | 🟡 (kısmi) | Uzmanlaşma S = +0,34. Koridora yalnız koridor tasarımları aktarılıyor. Eğim tasarımları (açık çevrim hız) eğitim eğiminden düz zeminde hız sınırını aşıyor; ham başarı 0–30°'de 0,94–1,00 |
+| Mühendislik referansını geçiyor mu? | ✅ (genel olarak hayır) | body − ref −0,08 (sonuçsuz). Engebede daha iyi (+0,13, J/m −%63), koridorda daha kötü (−0,21) |
+| Enerji/hız/kararlılık/üretilebilirlik Pareto | ✅ | İç enerji–süre optimumu var; kütle J/m'nin ana belirleyicisi (ρ = 0,85). Tasarımlar kısıt sınırında: standart değerlere yuvarlayınca geçerli başarı 0,84 → 0,41 |
+| Klasik kontrolcü mü sinir ağı mı? (gövde serbest) | ✅ (klasik, bu bütçede) | body − coevo +0,18; koridorda +0,49. Sinir ağı 3 eğitim parkuruna aşırı uyuyor |
+| Eğim taraması öngörüsü (referans 30°'de düşer) | ❌ (tutmadı) | Referans 0–30°'de 1,00. Evrilen tasarımların 30°'deki kazancı başarıda değil, süre ve enerjide (3,9 s / 129 J/m ↔ 5,0 s / 157 J/m) |
+| Güvenlik kısıtları optimizasyonda nasıl davranır? | 🟡 (keşif) | Optimum kısıt sınırında oturuyor; açık çevrim kontrolde hız sınırı ayrık parkurlarda aşılıyor. Marj ya da kapalı çevrim hız kontrolü denenmedi |
 
 ## V0.6 — Embodiment 📝
 
