@@ -73,6 +73,10 @@ def main(argv: list[str] | None = None) -> None:
         from aether.experiments.evo_batch import main_single
 
         return main_single(argv[1:])
+    if argv and argv[0] == "civ":
+        from aether.experiments.civ_batch import main as civ_main
+
+        return civ_main(argv[1:])
 
     p = argparse.ArgumentParser(prog="aether", description=f"AETHER v{__version__} — yapay yaşam")
     p.add_argument("--seed", type=int, default=SimConfig.seed, help="rastgelelik tohumu")
@@ -82,6 +86,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--hunger", type=float, help="logic: açlık eşiği θ (E < θ·E_max)")
     p.add_argument("--weights", type=str, help="neural: model dosyası (.npz)")
     p.add_argument("--evo", metavar="KOŞUL", help="V0.3 ekosistem modu (ör. A-v, B, C-dusuk, P-yama)")
+    p.add_argument("--civ", metavar="KOŞUL", help="V0.4 medeniyet sandbox'ı (ör. FULL, F-V04, B-RNN, S-cycles)")
     p.add_argument("--headless", action="store_true", help="pencere açmadan çalıştır")
     p.add_argument("--steps", type=int, default=9000, help="headless adım sayısı")
     p.add_argument("--csv", type=Path, help="headless: zaman serisini CSV'ye yaz")
@@ -104,6 +109,10 @@ def main(argv: list[str] | None = None) -> None:
             from aether.experiments.evo_batch import conditions
 
             evo = conditions()[args.evo]
+        if args.civ:
+            from aether.experiments.civ_batch import conditions as civ_conditions
+
+            evo = civ_conditions()[args.civ]
         run_app(cfg, spec, evo=evo)
 
 

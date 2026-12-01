@@ -15,6 +15,16 @@ Her canlı için enerji akışları ayrı ayrı biriktirilir. Korunum yasası:
 
     V0.3 ile tam denklem:  Σ E_son = Σ E_başlangıç + U − B − M − C + D
 
+    V0.4 ek terimler (hepsi varsayılan 0; eski kapanış değerleri değişmez):
+    S (signal)    : iletişim sinyali maliyeti  Σ c_s·Σ_k s_k·Δt
+    L (share_loss): paylaşımda kaybolan enerji (1 − η)·gönderilen
+                    Bağışçıdan çıkan (share_out) ve alıcıya giren (share_in)
+                    toplamı değiştirmez: share_out − share_in = L
+    Z (hazard)    : tehlikeli bölgelerin ek bazal maliyeti
+    A (aging_loss): yaşlılıktan ölen canlının ölüm anındaki enerjisi (sistemden çıkar)
+
+    Tam denklem: Σ E_son = Σ E_başlangıç + U − B − M − C − S − L − Z − A + D
+
 Defter yalnızca GÖZLEMLER; simülasyonun hiçbir sayısını değiştirmez. Bu
 yüzden V0.1 davranışı bit düzeyinde aynı kalır (tests/test_v01_regression.py).
 """
@@ -35,6 +45,13 @@ class EnergyLedger:
         self.movement = np.zeros(n)
         self.overdraft = np.zeros(n)
         self.repro_cost = np.zeros(n)
+        # V0.4
+        self.signal = np.zeros(n)
+        self.share_out = np.zeros(n)
+        self.share_in = np.zeros(n)
+        self.share_loss = np.zeros(n)
+        self.hazard = np.zeros(n)
+        self.aging_loss = np.zeros(n)
         # Besine temas ettiği halde "yeme" kararı verdiği adım sayısı
         self.declined = np.zeros(n, dtype=np.int64)
         # Her yeme olayından hemen önceki enerji (israf davranışını incelemek için)
@@ -78,6 +95,10 @@ class EnergyLedger:
             - self.basal.sum()
             - self.movement.sum()
             - self.repro_cost.sum()
+            - self.signal.sum()
+            - self.share_loss.sum()
+            - self.hazard.sum()
+            - self.aging_loss.sum()
             + self.overdraft.sum()
         )
         return float(np.sum(final_energy) - expected)
@@ -92,5 +113,11 @@ class EnergyLedger:
             "movement": float(self.movement.sum()),
             "overdraft": float(self.overdraft.sum()),
             "repro_cost": float(self.repro_cost.sum()),
+            "signal": float(self.signal.sum()),
+            "share_out": float(self.share_out.sum()),
+            "share_in": float(self.share_in.sum()),
+            "share_loss": float(self.share_loss.sum()),
+            "hazard": float(self.hazard.sum()),
+            "aging_loss": float(self.aging_loss.sum()),
             "declined": int(self.declined.sum()),
         }

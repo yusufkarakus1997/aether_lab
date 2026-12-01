@@ -77,7 +77,7 @@ class World:
         perception = sense(pop, self.food.pos, cfg)
         action = self.brain.act(perception, pop)
         integrate_motion(pop, action.thrust, action.turn, cfg)
-        resolve_creature_collisions(pop, cfg.collision_iterations)
+        resolve_creature_collisions(pop, cfg.collision_iterations, cfg.neighbor_search)
         resolve_walls(pop, cfg)
 
         contact = food_contact(pop, self.food, cfg)

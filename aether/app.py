@@ -39,6 +39,8 @@ from aether.world import World  # noqa: E402
 
 SPEEDS = (0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 16.0, 32.0, 64.0)
 INTERVENTION_KEYS = (pygame.K_1, pygame.K_2, pygame.K_3, pygame.K_4, pygame.K_5, pygame.K_6, pygame.K_7, pygame.K_8)
+CIV_KEYS = (pygame.K_c, pygame.K_k, pygame.K_x, pygame.K_i, pygame.K_9, pygame.K_0, pygame.K_m, pygame.K_LEFTBRACKET,
+            pygame.K_RIGHTBRACKET, pygame.K_y)
 RUNS_DIR = Path(__file__).resolve().parents[1] / "runs"
 MESSAGE_FRAMES = 180
 
@@ -62,7 +64,8 @@ class App:
         self.window = pygame.display.set_mode((round(W * self.view_scale), round(H * self.view_scale)))
         self.screen = pygame.Surface((W, H)) if self.view_scale < 1.0 else self.window  # çizim tuvali
         self.evo_condition = evo  # V0.3: EvoCondition verilirse ekosistem modu
-        pygame.display.set_caption("AETHER v0.3 — Genesis" if evo else "AETHER v0.2 — The First Brain")
+        pygame.display.set_caption("AETHER v0.4 — Civilization" if hasattr(evo, "civ") else
+                                   ("AETHER v0.3 — Genesis" if evo else "AETHER v0.2 — The First Brain"))
         self.clock = pygame.time.Clock()
         self.fps = fps
         self.base_cfg = cfg
@@ -88,8 +91,21 @@ class App:
     def evo(self) -> bool:
         return self.evo_condition is not None
 
+    @property
+    def civ(self) -> bool:
+        return hasattr(self.evo_condition, "civ")
+
     def restart(self, seed: int) -> None:
-        if self.evo:
+        if self.civ:  # V0.4: arayüz koşuları HER ZAMAN sandbox (kontrollü bilimsel koşulardan ayrı)
+            from aether.civilization import CivWorld
+
+            c = self.evo_condition
+            self.world = CivWorld(c.sim_config(seed), c.eco, c.founders, c.layout, replace(c.civ, mode="sandbox"))
+            self.world.condition_name = c.name
+            from aether.viz.civilization import CivState
+
+            self.renderer.civ_state = CivState()
+        elif self.evo:
             c = self.evo_condition
             self.world = EvoWorld(c.sim_config(seed), c.eco, c.founders)
             self.world.condition_name = c.name
@@ -133,13 +149,17 @@ class App:
     def save(self) -> Path:
         """İstatistik CSV'si + ekran görüntüsü + parametreler (tekrar üretilebilirlik)."""
         w = self.world
-        out = RUNS_DIR / f"{datetime.now():%Y%m%d-%H%M%S}_seed{w.cfg.seed}_t{w.time:.0f}s"
+        base = RUNS_DIR / "sandbox" if self.civ else RUNS_DIR  # sandbox kayıtları bilimsel koşulardan ayrı
+        out = base / f"{datetime.now():%Y%m%d-%H%M%S}_seed{w.cfg.seed}_t{w.time:.0f}s"
         out.mkdir(parents=True, exist_ok=True)
         w.stats.to_csv(out / "stats.csv", full=True)
         pygame.image.save(self.screen, str(out / "screenshot.png"))
         info = {**asdict(w.cfg), "brain": asdict(self.spec), "ledger": w.ledger.totals()}
         if self.evo:
             info["ecosystem"] = w.describe()
+            if self.civ:
+                info["mode"] = "sandbox"
+                info["condition"] = self.evo_condition.name
             save_checkpoint(w, out / "checkpoint.pkl")
             with (out / "events.jsonl").open("w") as f:
                 for e in w.events.events:
@@ -156,7 +176,11 @@ class App:
             self.ui.mouse = self._to_canvas(ev.pos)
         if ev.type == pygame.MOUSEBUTTONDOWN and ev.button == 1:
             pos = self._to_canvas(ev.pos)
-            ident = self.renderer.evo_inspector.hit(pos) if self.evo and self.ui.inspector_mode == "evo" else None
+            ident = None
+            if self.evo and self.ui.inspector_mode == "evo":
+                ident = self.renderer.evo_inspector.hit(pos)
+            elif self.civ and self.ui.inspector_mode == "civ":
+                ident = self.renderer.civ_inspector.hit(pos)
             if ident is not None:
                 self.select_id(ident)
             else:
@@ -187,7 +211,10 @@ class App:
         elif self.evo and k in INTERVENTION_KEYS:
             self._intervene_key(k)
         elif k == pygame.K_g and self.evo:
-            self.ui.inspector_mode = "evo" if self.ui.inspector_mode == "brain" else "brain"
+            modes = ("brain", "evo", "civ") if self.civ else ("brain", "evo")
+            self.ui.inspector_mode = modes[(modes.index(self.ui.inspector_mode) + 1) % len(modes)]
+        elif self.civ and k in CIV_KEYS:
+            self._civ_key(k)
         elif k == pygame.K_l and self.evo:
             self.ui.lineage_colors = not self.ui.lineage_colors
         elif k == pygame.K_f:
@@ -235,6 +262,36 @@ class App:
         self.ui.selected = later[0] if later else alive[0]
         if self.evo:
             self.ui.selected_id = int(self.world.slot_id[self.ui.selected])
+
+    def _civ_key(self, k) -> None:
+        """V0.4 canlı kontroller. Görünüm tuşları (C/K/X) dünyayı değiştirmez; diğerleri müdahaledir ve günlüğe yazılır."""
+        w, ui = self.world, self.ui
+        if k == pygame.K_c:
+            ui.show_comm = not ui.show_comm
+            return
+        if k == pygame.K_k:
+            order = ("lineage", "community", "energy")
+            ui.color_mode = order[(order.index(ui.color_mode) + 1) % 3]
+            self.notify(f"Renk: {ui.color_mode}")
+            return
+        if k == pygame.K_x:
+            ui.group_filter = not ui.group_filter
+            return
+        civ = w.civ
+        change = {
+            pygame.K_i: ("comm_mode", {"on": "off", "off": "scrambled", "scrambled": "on"}[civ.comm.mode]),
+            pygame.K_9: ("comm_noise", max(0.0, round(civ.comm.noise - 0.05, 3))),
+            pygame.K_0: ("comm_noise", round(civ.comm.noise + 0.05, 3)),
+            pygame.K_m: ("memory_reset", True),
+            pygame.K_LEFTBRACKET: ("share_efficiency", max(0.0, round(civ.share.efficiency - 0.1, 2))),
+            pygame.K_RIGHTBRACKET: ("share_efficiency", min(1.0, round(civ.share.efficiency + 0.1, 2))),
+            pygame.K_y: ("cycles", w._cycle_start is None),
+        }[k]
+        try:
+            w.intervene(source="ui", **{change[0]: change[1]})
+            self.notify(f"Müdahale: {change[0]} = {change[1]} (olay günlüğüne yazıldı)")
+        except (ValueError, RuntimeError) as e:
+            self.notify(f"Reddedildi: {e}")
 
     def _intervene_key(self, k) -> None:
         """1–8: parametre müdahalesi. Her değişiklik olay günlüğüne zaman damgasıyla yazılır."""

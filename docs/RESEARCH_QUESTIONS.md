@@ -60,12 +60,24 @@ bencil beslenme mi baskın hale gelir? Ön kayıt:
 | RQ2c: Çaprazlama uyum hızını değiştirir mi? | ❓ | Uygulanmadı (yalnızca eşeysiz üreme) |
 | Kısıtlama uzun vadede tamamen kaybolur mu? | ❓ | 2 saatte denge görülmedi; daha uzun koşular gerekli |
 
-## V0.4 — Civilization 📝
+## V0.4 — Civilization
 
-- RQ3: İletişimin enerji maliyeti varken besin sinyalleri kendiliğinden
-  evrimleşir mi ve grubun hayatta kalmasını artırır mı?
-- RQ3b: Kısa süreli hafıza, dar görüşlü (120°) canlıların arama verimini artırır mı?
-- RQ3c: Kaynak kıtlığı arttıkça paylaşım mı, rekabet mi seçilir?
+**RQ3:** Bireysel doğal seçilim altında iletişim, hafıza ve enerji paylaşımı
+kapasitesi, sürdürülebilir iş birliğinin ortaya çıkmasına yardımcı olabilir mi?
+Ön kayıt: [V0.4_TEKNIK_KARAR.md](V0.4_TEKNIK_KARAR.md), cevap: [V0.4_RAPOR.md](V0.4_RAPOR.md).
+
+| Alt soru | Durum | Bulgu |
+|---|---|---|
+| RQ3 (ana) | ✅ (hayır, bu kurguda) | Paylaşma eğilimi seçilimle %81 aşındı; sinyaller alıcıya nedensel bilgi taşımadı; tam V0.4 popülasyonu V0.3'ten küçük |
+| İletişim avantaj sağlıyor mu? | ✅ (hayır) | Bilgili − karıştırılmış kanal RMST farkı yok; kanalın kendisi −18 s RMST |
+| Sinyaller bilgi taşıyor mu? | ✅ (kısmen) | Gönderici durumu hakkında ~0,1 bit (kanal kapalıyken de); alıcıya nedensel değer 0. Sabit anlamlı kontrolde +%5,9 |
+| Hafıza arama verimini artırıyor mu? | 🟡 | RNN mimarisi +%4,8 (parametreden bağımsız); bireysel geçmişin nedensel katkısı gösterilemedi |
+| Paylaşım hangi şartlarda evrimleşiyor? | ✅ (hiçbirinde, denenenlerde) | η 0,9 / 0,5, yakın / rastgele doğum, iletişimli / iletişimsiz, RNN |
+| Birey–popülasyon çatışması azalıyor mu? | ✅ (hayır) | Paylaşım ne bireye ne popülasyona yarıyor; V0.4 popülasyonu daha küçük |
+| Akraba yakınlığı iş birliğini destekliyor mu? | ✅ (hayır) | Yakınlığı bozmak aşınmayı değiştirmedi |
+| Bedavacılar ortaya çıkıyor / üstün geliyor mu? | ✅ (hayır, bu koşulda) | Sokulan bedavacılar nötr kontrolden farklı yayılmadı; paylaşım zaten tabandaydı |
+| Farklı kaynak dağılımları, farklı sosyal davranış? | 🟡 (keşif, 10 seed) | SPI her çevrede düştü; yamalarda paylaşım miktarı kalabalık yüzünden 2,4 kat (eğilim değil) |
+| Paylaşımı mümkün kılacak koşullar (partner seçimi, akraba işareti, itibar) | ❓ | Uygulanmadı; V0.5'e değil, ayrı bir araştırma sorusu |
 
 ## V0.5 — Morphogenesis 📝
 

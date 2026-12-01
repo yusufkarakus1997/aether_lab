@@ -44,6 +44,10 @@ def food_contact(pop: Population, food: FoodField, cfg: SimConfig) -> np.ndarray
     contact = np.zeros(pop.n, dtype=bool)
     if food.count == 0:
         return contact
+    if cfg.neighbor_search == "kdtree":
+        from aether.spatial import food_contact_sparse
+
+        return food_contact_sparse(pop.pos, pop.alive, food.pos, pop.radius + cfg.food_radius)
     d = food.pos[None, :, :] - pop.pos[:, None, :]
     dist = np.hypot(d[..., 0], d[..., 1])
     contact = (dist < pop.radius + cfg.food_radius).any(axis=1)
@@ -77,16 +81,23 @@ def consume_food(
     if m == 0 or alive_idx.size == 0:
         return 0
 
-    d = food.pos[None, :, :] - pop.pos[alive_idx][:, None, :]  # (A, M, 2)
-    dist = np.hypot(d[..., 0], d[..., 1])
-    reach = dist < pop.radius + cfg.food_radius
-    masked = np.where(reach, dist, np.inf)
-    eater_local = np.argmin(masked, axis=0)  # her besin için en yakın canlı
-    eaten = np.isfinite(masked[eater_local, np.arange(m)])
-    if not eaten.any():
-        return 0
+    if cfg.neighbor_search == "kdtree":  # V0.4: aynı seçim kuralı, seyrek çiftlerle
+        from aether.spatial import food_eaters_sparse
 
-    eaters = alive_idx[eater_local[eaten]]
+        eaten, local = food_eaters_sparse(pop.pos[alive_idx], food.pos, pop.radius + cfg.food_radius)
+        if not eaten.any():
+            return 0
+        eaters = alive_idx[local]
+    else:
+        d = food.pos[None, :, :] - pop.pos[alive_idx][:, None, :]  # (A, M, 2)
+        dist = np.hypot(d[..., 0], d[..., 1])
+        reach = dist < pop.radius + cfg.food_radius
+        masked = np.where(reach, dist, np.inf)
+        eater_local = np.argmin(masked, axis=0)  # her besin için en yakın canlı
+        eaten = np.isfinite(masked[eater_local, np.arange(m)])
+        if not eaten.any():
+            return 0
+        eaters = alive_idx[eater_local[eaten]]
     before = pop.energy.copy() if ledger is not None else None
     np.add.at(pop.energy, eaters, cfg.food_energy)
     uncapped = pop.energy.copy() if ledger is not None else None

@@ -76,6 +76,10 @@ class UIState:
     lineage_colors: bool = True  # canlı rengi: soy (L tuşu) ya da enerji
     show_heat: bool = False  # besin yoğunluğu ısı haritası (F tuşu)
     selected_id: int | None = None  # seçili BİREY kimliği (ölse de kayıtta kalır)
+    # V0.4 medeniyet modu
+    show_comm: bool = True  # iletişim bağlantıları ve paylaşım olayları (C)
+    color_mode: str = "lineage"  # "lineage" | "community" | "energy" (K)
+    group_filter: bool = False  # seçilinin soyu/topluluğu dışındakileri söndür (X)
 
 
 class Renderer:
@@ -102,6 +106,11 @@ class Renderer:
         self.evo_panel = EvolutionPanel(self.PANEL, self.font, self.font_bold, self.font_small)
         self.evo_inspector = EvolutionInspector(self.INSPECTOR, self.font, self.font_bold, self.font_small)
         self._heat = (None, None)  # (besin alanı kimliği, yüzey)
+        from aether.viz.civilization import CivInspector, CivPanel, CivState
+
+        self.civ_panel = CivPanel(self.PANEL, self.font, self.font_bold, self.font_small)
+        self.civ_inspector = CivInspector(self.INSPECTOR, self.font, self.font_bold, self.font_small)
+        self.civ_state = CivState()
 
     # ------------------------------------------------------------ dönüşümler
     def set_world(self, cfg: SimConfig) -> None:
@@ -126,18 +135,25 @@ class Renderer:
     # ------------------------------------------------------------------ çizim
     def draw(self, world: World, ui: UIState, perception: Perception) -> None:
         evo = hasattr(world, "registry")
+        civ = hasattr(world, "civ")
+        if civ:
+            self.civ_state.update(world)
         self.screen.fill(theme.BG)
         self._draw_world(world, ui, perception)
         self._draw_top_bar(world, ui)
-        if evo:
+        if civ and ui.inspector_mode == "civ":
+            self.civ_panel.draw(self.screen, world, self.civ_state)
+        elif evo:
             self.evo_panel.draw(self.screen, world)
         else:
             self._draw_panel(world)
-        if evo and ui.inspector_mode == "evo":
+        if civ and ui.inspector_mode == "civ":
+            self.civ_inspector.draw(self.screen, world, ui, self.civ_state)
+        elif evo and ui.inspector_mode == "evo":
             self.evo_inspector.draw(self.screen, world, ui)
         else:
             self.inspector.draw(self.screen, world, ui, perception)
-        self._draw_bottom_bar(evo)
+        self._draw_bottom_bar(evo, civ)
         if world.extinct:
             lines = ["TÜM CANLILAR ÖLDÜ", "", f"t = {world.time:.1f} s"]
             lines += (["Popülasyon yok oldu: geçerli bir deney sonucu (yeni canlı eklenmez).", "R: yeniden · N: yeni seed"]
@@ -178,11 +194,15 @@ class Renderer:
                     pygame.draw.circle(scr, theme.ACCENT, self.to_screen(*pop.pos[k]), max(3, round(pop.radius * s)) + 3, 1)
 
         if ui.show_heat and hasattr(world.food, "density_grid"):
-            key = id(world.food)
+            key = (id(world.food), round(world.time / 5.0) if hasattr(world.food, "update") else 0)  # hareketli yamalar
             if self._heat[0] != key:
                 self._heat = (key, heat_overlay(self.world_rect.size, world.food.density_grid(50, 35)))
             scr.blit(self._heat[1], self.world_rect.topleft)
 
+        if hasattr(world, "civ"):
+            from aether.viz.civilization import draw_civ_overlay
+
+            draw_civ_overlay(scr, self, world, ui, self.civ_state)
         fr = max(2, round(cfg.food_radius * s))
         for x, y in world.food.pos:
             pygame.draw.circle(scr, theme.FOOD, self.to_screen(x, y), fr)
@@ -197,7 +217,13 @@ class Renderer:
                 if now - pop.death_time[i] < CORPSE_SECONDS:
                     pygame.draw.circle(scr, theme.TEXT_DIM, c, r, 1)
                 continue
-            if ui.lineage_colors and hasattr(world, "registry") and world.slot_id[i] >= 0:
+            if hasattr(world, "civ") and world.slot_id[i] >= 0:
+                from aether.viz.civilization import creature_color, in_filter
+
+                col = creature_color(world, i, ui, self.civ_state)
+                if not in_filter(world, i, ui, self.civ_state):
+                    col = tuple(int(0.25 * v) for v in col)
+            elif ui.lineage_colors and hasattr(world, "registry") and world.slot_id[i] >= 0:
                 col = lineage_color(world.registry.root[world.slot_id[i]])
             else:
                 col = theme.energy_color(pop.energy[i] / cfg.energy_max)
@@ -217,10 +243,12 @@ class Renderer:
 
     def _draw_top_bar(self, world: World, ui: UIState) -> None:
         scr = self.screen
-        name = "Genesis" if hasattr(world, "registry") else "The First Brain"
+        name = "Civilization" if hasattr(world, "civ") else ("Genesis" if hasattr(world, "registry") else "The First Brain")
         scr.blit(self.font_title.render(f"AETHER v{__version__} · {name}", True, theme.TEXT), (12, 11))
         state, col = ("DURAKLATILDI", theme.WARN) if ui.paused else ("ÇALIŞIYOR", theme.ACCENT)
         label = f"ekosistem {getattr(world, 'condition_name', '')}" if hasattr(world, "registry") else f"beyin {world.brain.label}"
+        if hasattr(world, "civ"):
+            label = f"SANDBOX {getattr(world, 'condition_name', '')}"
         text = f"{label}   seed {world.cfg.seed}   t = {world.time:.1f} s   adım {world.step_count}   hız {ui.speed:g}×"
         img = self.font.render(text, True, theme.TEXT_DIM)
         scr.blit(img, (self.VIEW.right - img.get_width() - 140, 14))
@@ -230,8 +258,11 @@ class Renderer:
             m = self.font.render(ui.message, True, theme.ACCENT)
             scr.blit(m, (self.PANEL.x, 14))
 
-    def _draw_bottom_bar(self, evo: bool = False) -> None:
-        if evo:
+    def _draw_bottom_bar(self, evo: bool = False, civ: bool = False) -> None:
+        if civ:
+            text = ("SPACE duraklat  ↑↓ hız  R/N  tık/TAB seç  G beyin/evrim/medeniyet  I iletişim  9/0 gürültü  "
+                    "M hafıza sıfırla  5/6 besin  [/] η  Y döngü  C bağlantılar  K renk  X filtre  S kaydet")
+        elif evo:
             text = ("SPACE duraklat  ↑↓ hız  R/N yeniden/yeni seed  tık/TAB seç  G inceleyici  L soy rengi  "
                     "F ısı haritası  1-8 parametre  V görüş  S kaydet  Q çıkış")
         else:

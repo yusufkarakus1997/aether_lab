@@ -67,7 +67,7 @@ class BrainInspector:
     def draw(self, surf, world, ui, per: Perception) -> None:
         self._tooltip = None
         i = ui.selected if ui.selected is not None and ui.selected < world.population.n else None
-        if world.brain.kind == "genome":  # V0.3: her canlının kendi genomu → kendi beyni
+        if world.brain.kind in ("genome", "social"):  # V0.3/V0.4: her canlının kendi genomu → kendi beyni
             view = world.brain.slot_view(i) if i is not None else None
             if view is None:
                 card(surf, self.r_header, "BEYİN İNCELEYİCİ", self.font_small)
@@ -140,15 +140,19 @@ class BrainInspector:
                     pygame.draw.line(self.edge_layer, (*color, int(alpha)), (x0 - ox, y0 - oy), (x1 - ox, y1 - oy), width)
         surf.blit(self.edge_layer, r.topleft)
 
-        in_labels = ENCODINGS[b.encoding]
+        in_labels = getattr(b, "input_labels", None) or ENCODINGS[b.encoding]
+        out_labels = getattr(b, "output_labels", OUTPUT_LABELS)
         out_vals = None
         if acts:
             y = acts[-1]
-            out_vals = (
+            out_vals = [
                 (2 * sigmoid(y[0]) - 1, f"{100 * sigmoid(y[0]):.0f}%"),
                 (math.tanh(y[1]), f"{cfg.max_turn_rate * math.tanh(y[1]):+.1f} r/s"),
                 (math.tanh(y[2]), "EVET" if y[2] > 0 else "hayır"),
-            )
+            ]
+            for n in range(3, len(y)):  # V0.4 sosyal çıkışlar: max(0, tanh(y)) ∈ [0, 1)
+                v = max(0.0, math.tanh(y[n]))
+                out_vals.append((2 * v - 1, f"{v:.2f}"))
         for l, layer in enumerate(pos):
             for n, (x, y) in enumerate(layer):
                 if acts is None:
@@ -165,7 +169,7 @@ class BrainInspector:
                     img = self.font_small.render(txt, True, theme.TEXT)
                     surf.blit(img, (x - 14 - img.get_width(), y - img.get_height() // 2))
                 elif l == len(pos) - 1:
-                    txt = f"{OUTPUT_LABELS[n]} {out_vals[n][1]}" if acts else OUTPUT_LABELS[n]
+                    txt = f"{out_labels[n]} {out_vals[n][1]}" if acts else out_labels[n]
                     img = self.font_small.render(txt, True, theme.TEXT)
                     surf.blit(img, (x + 14, y - img.get_height() // 2))
                 if mouse and (mouse[0] - x) ** 2 + (mouse[1] - y) ** 2 <= 11**2:
@@ -175,7 +179,7 @@ class BrainInspector:
             surf.blit(hint, (r.centerx - hint.get_width() // 2, r.bottom - 18))
 
     def _node_tooltip(self, b, l, n, acts, in_labels):
-        names = [in_labels] + [[f"h{k + 1}" for k in range(s)] for s in b.sizes[1:-1]] + [OUTPUT_LABELS]
+        names = [in_labels] + [[f"h{k + 1}" for k in range(s)] for s in b.sizes[1:-1]] + [getattr(b, "output_labels", OUTPUT_LABELS)]
         lines = [f"{names[l][n]}  (katman {l})"]
         if acts:
             lines.append(f"aktivasyon = {acts[l][n]:+.3f}" if l < len(b.sizes) - 1 else f"y (ham çıkış) = {acts[l][n]:+.3f}")

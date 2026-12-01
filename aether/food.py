@@ -26,6 +26,8 @@ from aether.config import SimConfig
 
 
 class FoodField:
+    rate_scale: float = 1.0  # V0.4 bolluk/kıtlık döngüsü çarpanı (1.0 ⇒ V0.1 değeri bit düzeyinde aynı)
+
     def __init__(self, cfg: SimConfig, rng: np.random.Generator):
         self.cfg = cfg
         self.rng = rng
@@ -46,7 +48,7 @@ class FoodField:
         K = self.cfg.food_max
         if K <= 0:
             return 0.0
-        return self.cfg.food_spawn_rate * max(0.0, 1.0 - self.count / K)
+        return self.cfg.food_spawn_rate * self.rate_scale * max(0.0, 1.0 - self.count / K)
 
     def spawn(self, dt: float) -> int:
         k = int(self.rng.poisson(self.spawn_rate() * dt))

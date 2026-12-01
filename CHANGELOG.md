@@ -3,6 +3,67 @@
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esinlidir;
 sürümler [Semantik Sürümleme](https://semver.org/lang/tr/) izler (0.x: araştırma sürümleri).
 
+## [0.4.0] — 2026-12-01 — Civilization
+
+*Yerel commit ve `v0.4` tag'i kullanıcı değerlendirmesinden sonra.*
+
+### Eklendi
+- **Yaşlanma** (`aether/aging.py`): Gompertz tehlike, adım başına kesin ölüm
+  olasılığı, analitik doğrulama. Kapalıyken rastgele sayı çekmez.
+- **İletişim** (`aether/comm.py`): 2 kanallı yerel sinyal, menzil, mesafe
+  sönümü, alıcı gürültüsü, gecikme, paket kaybı, maliyet, "karıştırılmış"
+  kontrol modu, ses yönü girdisi. Sinyallerin anlamı kodlanmadı.
+- **Enerji paylaşımı** (`aether/sharing.py`): en yakın komşuya, ağın belirlediği
+  miktarda, η kayıplı, kapasite sınırlı. Enerji yaratılamaz.
+- **Sosyal beyinler** (`aether/brain/social.py`): FeedforwardSocialBrain ve
+  RecurrentSocialBrain (Elman), parametre eşleştirilmiş FF12, V0.2 s2 gömmeli
+  kurucular, sabit anlamlı "signaler" kontrol modeli, "cheater" stratejisi,
+  SPI ve sinyal yoklamaları. Gizli durum kalıtılmaz.
+- **CivWorld** (`aether/civilization.py`): çevre senaryoları (homojen, yamalar,
+  hareketli yamalar, bolluk–kıtlık döngüsü, tehlikeli bölgeler), kontrollü
+  koşu / sandbox ayrımı, yeniden oynatılabilir müdahaleler.
+- **Sosyal ağ analizi** (`aether/social_graph.py`): zaman kutulu temas,
+  iletişim ve paylaşım grafikleri; karşılıklılık, akış ayrıştırma, yoğunluk,
+  Louvain toplulukları, mekânsal ve rastgele boş modeller, karşılıklı bilgi
+  (Miller–Madow, G-testi).
+- **KD-ağacı komşuluk araması** (`aether/spatial.py`,
+  `SimConfig.neighbor_search`): tüm çiftlerle bit düzeyinde aynı sonuç;
+  N = 1 000'de 5–8 kat hız.
+- **Civilization Inspector** (`aether/viz/civilization.py`): iletişim
+  bağlantıları, sinyal halkaları, paylaşım olayları, topluluk/soy renkleri ve
+  filtreleri, hafıza aktivasyonları, sosyal ortaklar, sosyal ağ grafiği,
+  karşılıklılık, sinyal bilgisi, kaynak zaman çizelgesi, canlı kontroller
+  (I, 9/0, M, 5/6, [/], Y). `G` tuşu: beyin → evrim → medeniyet.
+- Deneyler (`aether/experiments/civ_batch.py`, `civ_plots.py`): 21 koşul,
+  koşu sonu "fork" müdahaleleri (kanal kesme, karıştırma, hafıza sıfırlama ve
+  karıştırma, paylaşımı kapatma), Deney E bedavacı istilası.
+  `./run.sh civ …`, `./run.sh --civ KOŞUL`.
+- `scripts/v04_e_validation.py` (V0.3 Deney E'nin ortalama hız eşleştirmeli
+  doğrulaması), `v04_performance.py`, `v04_run_main.sh`, `v04_analysis.py`.
+- Belgeler: `V0.4_TEKNIK_KARAR.md` (bölüm bölüm ön kayıt), `MATEMATIK_V04.md`,
+  `V0.4_GOREVLER.md`, `V0.4_RAPOR.md`; `exercises/v04/` (16 test);
+  LEARNING_JOURNAL'a V0.3 ve V0.4 bölümleri.
+- V0.3 altın veri regresyonu (`tests/data/v03_golden.npz`, `v0.3` tag'inden).
+
+### Değişti
+- `EvoWorld`'e uzatma kancaları (`_make_food`, `_make_brain`,
+  `_founder_genomes`, `_place_offspring`, `LIFE_KEYS`). V0.3 davranışı bit
+  düzeyinde aynı (altın veri testi).
+- `EnergyLedger`: sinyal, paylaşım çıkışı/girişi/kaybı, tehlike, yaşlılık
+  terimleri (varsayılan 0).
+- `FoodField.rate_scale` (döngüler için; 1,0 iken değer aynı).
+- Brain Inspector sosyal ağların 9 girdi ve 6 çıkışını etiketliyor.
+- `genome.KIND_NAMES` += signaler, cheater.
+
+- Deney E için temiz soy ölçütü (`final_frac_new`, bedavacı türü sayımıyla
+  çapraz doğrulamalı; sonradan).
+
+### Düzeltildi
+- `reciprocity_weighted` kendine kenarları paydaya katıyordu (paylaşımda kendine
+  aktarım olmadığından sonuçları etkilemez; görev testi yakaladı).
+- Civilization Inspector'da üst üste binen tıklama alanlarında yanlış birey
+  seçiliyordu.
+
 ## [0.3.0] — 2026-11-30 — Genesis
 
 *Yerel commit ve tag `v0.3`; bildirilen sonuçları ve bilinen sınırlamalarıyla kabul edildi.*

@@ -109,7 +109,7 @@ INTERVENABLE_SIM = ("food_spawn_rate",)
 class Registry:
     """Her bireyin kalıcı kaydı (id = liste indeksi). Ölüler silinmez: soy ağacı tam kalır."""
 
-    def __init__(self):
+    def __init__(self, life_keys: tuple[str, ...] = ("eaten", "gross", "waste", "movement")):
         self.parent: list[int] = []
         self.birth: list[float] = []
         self.death: list[float] = []
@@ -122,7 +122,7 @@ class Registry:
         self.n_mutated: list[int] = []
         self.genome: list[np.ndarray] = []
         self.repro_times: list[list[float]] = []
-        self.life: dict[str, list[float]] = {k: [] for k in ("eaten", "gross", "waste", "movement")}
+        self.life: dict[str, list[float]] = {k: [] for k in life_keys}
         self.children: dict[int, list[int]] = {}
 
     def __len__(self) -> int:
@@ -266,6 +266,9 @@ def _pad_population(pop: Population, capacity: int) -> Population:
 
 
 class EvoWorld(World):
+    # Bireyin ömrü boyunca biriktirilen defter alanları (V0.4 CivWorld genişletir)
+    LIFE_KEYS: tuple[str, ...] = ("eaten", "gross", "waste", "movement")
+
     def __init__(self, cfg: SimConfig, eco: EcoConfig | None = None, founders=(FounderSpec(),),
                  layout: GenomeLayout | None = None):
         eco = eco or EcoConfig()
@@ -282,12 +285,8 @@ class EvoWorld(World):
 
         C = eco.capacity
         self.population = _pad_population(Population.spawn(cfg, np.random.default_rng(init_seq)), C)
-        food_rng = np.random.default_rng(food_seq)
-        if eco.food_pattern == "patches":
-            self.food = PatchFoodField(cfg, food_rng, eco.n_patches, eco.patch_sigma, eco.patch_background)
-        else:
-            self.food = FoodField(cfg, food_rng)
-        self.brain = GenomeBrain(C, cfg, np.random.default_rng(brain_seq), self.layout)
+        self.food = self._make_food(cfg, np.random.default_rng(food_seq))
+        self.brain = self._make_brain(C, cfg, np.random.default_rng(brain_seq))
         self.rng_repro = np.random.default_rng(repro_seq)
         self.rng_mut = np.random.default_rng(mut_seq)
 
@@ -301,13 +300,13 @@ class EvoWorld(World):
         self.genomes = np.zeros((C, self.layout.size))
         self.slot_id = np.full(C, -1, dtype=np.int64)
         self.last_repro = np.full(C, -np.inf)
-        self.registry = Registry()
+        self.registry = Registry(self.LIFE_KEYS)
         self.events = EventLog()
         self.ledger = EnergyLedger(self.population.energy)
-        self.life_start = {k: np.zeros(C) for k in ("eaten", "gross", "waste", "movement")}
+        self.life_start = {k: np.zeros(C) for k in self.LIFE_KEYS}
         self.living_per_root: Counter = Counter()
 
-        for i, g in enumerate(founder_genomes(founders, self.layout, self.rng_mut)):
+        for i, g in enumerate(self._founder_genomes(founders)):
             self._occupy(i, g, parent_id=-1, t=0.0, energy=float(self.population.energy[i]), n_mutated=0)
         self.n_founders = n0
 
@@ -329,6 +328,31 @@ class EvoWorld(World):
         self.evo = EvoRecorder()
         self.evo.record(self)
 
+    # ----------------------------------------------------- kancalar (V0.4)
+    def _make_food(self, cfg: SimConfig, rng: np.random.Generator):
+        eco = self.eco
+        if eco.food_pattern == "patches":
+            return PatchFoodField(cfg, rng, eco.n_patches, eco.patch_sigma, eco.patch_background)
+        return FoodField(cfg, rng)
+
+    def _make_brain(self, C: int, cfg: SimConfig, rng: np.random.Generator):
+        return GenomeBrain(C, cfg, rng, self.layout)
+
+    def _founder_genomes(self, founders) -> list[Genome]:
+        return founder_genomes(founders, self.layout, self.rng_mut)
+
+    def _place_offspring(self, ps: int) -> tuple[float, float, float]:
+        """Yavru konumu ve yönü: ebeveynden 2r uzakta rastgele yön (V0.3)."""
+        pop, r = self.population, self.population.radius
+        ang = self.rng_repro.uniform(-np.pi, np.pi)
+        head = self.rng_repro.uniform(-np.pi, np.pi)
+        x = np.clip(pop.pos[ps, 0] + 2 * r * np.cos(ang), r, self.cfg.world_width - r)
+        y = np.clip(pop.pos[ps, 1] + 2 * r * np.sin(ang), r, self.cfg.world_height - r)
+        return float(x), float(y), float(head)
+
+    def _ledger_array(self, key: str) -> np.ndarray:
+        return getattr(self.ledger, key)
+
     # ------------------------------------------------------------ slotlar
     def _occupy(self, slot: int, genome: Genome, parent_id: int, t: float, energy: float, n_mutated: int) -> int:
         self.genomes[slot] = genome.values
@@ -336,9 +360,8 @@ class EvoWorld(World):
         i = self.registry.add(parent_id, t, genome.kind, genome.values, slot, energy, n_mutated)
         self.slot_id[slot] = i
         self.living_per_root[self.registry.root[i]] += 1
-        led = self.ledger
-        for k, arr in (("eaten", led.eaten), ("gross", led.gross), ("waste", led.waste), ("movement", led.movement)):
-            self.life_start[k][slot] = arr[slot]
+        for k in self.LIFE_KEYS:
+            self.life_start[k][slot] = self._ledger_array(k)[slot]
         if self.layout.traits:
             ph = trait_phenotype(genome.values, self.layout, self.cfg)
             p = self.population
@@ -347,9 +370,7 @@ class EvoWorld(World):
         return i
 
     def _life_stats(self, slot: int) -> dict[str, float]:
-        led = self.ledger
-        cur = {"eaten": led.eaten[slot], "gross": led.gross[slot], "waste": led.waste[slot], "movement": led.movement[slot]}
-        return {k: float(v - self.life_start[k][slot]) for k, v in cur.items()}
+        return {k: float(self._ledger_array(k)[slot] - self.life_start[k][slot]) for k in self.LIFE_KEYS}
 
     def _vacate(self, slot: int, t: float) -> None:
         i = int(self.slot_id[slot])
@@ -392,7 +413,6 @@ class EvoWorld(World):
         order = idx[self.rng_repro.permutation(idx.size)]
         free = list(np.flatnonzero(~pop.alive & (self.slot_id < 0)))
         sigma = self.layout.sigma_vector(eco.mutation_sigma, eco.theta_sigma, eco.trait_sigma)
-        r = pop.radius
         for k, ps in enumerate(order):
             if not free:
                 self.cap_blocked += idx.size - k
@@ -408,11 +428,8 @@ class EvoWorld(World):
             parent_id = int(self.slot_id[ps])
             child_vals, mask = mutate(self.genomes[ps], eco.mutation_prob, sigma, self.rng_mut)
             clip_genes(child_vals, self.layout)
-            # yerleşim: ebeveynden 2r uzakta rastgele yön
-            ang = self.rng_repro.uniform(-np.pi, np.pi)
-            head = self.rng_repro.uniform(-np.pi, np.pi)
-            x = np.clip(pop.pos[ps, 0] + 2 * r * np.cos(ang), r, self.cfg.world_width - r)
-            y = np.clip(pop.pos[ps, 1] + 2 * r * np.sin(ang), r, self.cfg.world_height - r)
+            # yerleşim (V0.3: ebeveynden 2r uzakta rastgele yön; V0.4 Deney D: rastgele konum)
+            x, y, head = self._place_offspring(ps)
             pop.pos[cs] = (x, y)
             pop.heading[cs] = head
             pop.speed[cs] = 0.0

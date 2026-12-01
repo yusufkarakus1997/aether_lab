@@ -40,6 +40,11 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | V0.3 test | 30 000–30 029 | Ana evrim deneyleri A–E, kapasite, keşif | V0.3 |
 | V0.3 pilot | 31 000–31 009 | Süre seçimi, k* kalibrasyonu | V0.3 |
 | V0.3 görev testleri | 40 900–40 901 | exercises/v03 testleri | V0.3 |
+| V0.4 test | 32 000–32 029 | Ana deneyler (yaşlanma, A–F), keşif S (ilk 10) | V0.4 |
+| V0.4 E doğrulaması | 32 100–32 129 | V0.3 Deney E'nin ortalama hız eşleştirmesiyle tekrarı | V0.4 |
+| V0.4 pilot | 33 000–33 009 | Süre/örneklem seçimi, performans | V0.4 |
+| Kullanıcı (V0.4) | 41 000–41 899 | V0.4 görevleri B1–B3 | V0.4 |
+| V0.4 görev ve birim testleri | 41 900–41 916 | exercises/v04 ve tests/ | V0.4 |
 
 **Kurallar:**
 
@@ -64,6 +69,9 @@ altına tarihli bir "sonradan not" olarak eklenir.
 | Oranlar | Yok oluş gibi oranlar için Wilson %95 GA |
 | Etki büyüklüğü | Eşleştirilmiş farklarda d_z = d̄/s_d |
 | Tavan ve taban etkileri | Ölçüt doyuyorsa (ör. F ≈ 1) açıkça not edilir |
+| Nedensel müdahale (V0.4) | Evrimleşmiş bir yeteneğin katkısı, koşu sonundaki dünyanın kopyasında ölçülür (ortak rastgele sayılar). Bir girdiyi SIFIRLAMAK dağılım dışı bir müdahaledir. Bilgi ya da hafıza testi için dağılımı koruyan **karıştırma** kolu kullanılır |
+| Kontrollü koşu ve sandbox (V0.4) | Bilimsel koşular müdahale kabul etmez (`mode="controlled"`). Arayüz koşuları sandbox'tır ve `runs/sandbox/` altına kaydedilir; rapora girmez |
+| Davranış kavramları (V0.4) | "Topluluk", "lider", "aile", "medeniyet" gibi kelimeler ancak operasyonel tanım + boş modele karşı ölçüm varsa kullanılır |
 
 ## 5. Determinizm ve yeniden üretim
 

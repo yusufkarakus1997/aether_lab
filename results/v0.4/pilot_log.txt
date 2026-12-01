@@ -1,0 +1,10 @@
+[civ] 7 koşul × 3 seed = 21 koşu, 7200 s/koşu
+[civ] bitti: 696 s
+FULL           yok oluş 0.00  pop   36.8  RMST   192  nesil 43.3  paylaşım/s 0.0438  sinyal 0.101  I_besin 0.1020
+NONE           yok oluş 0.00  pop   38.8  RMST   232  nesil 39.7  paylaşım/s 0.0000  sinyal 0.153  I_besin 0.0974
+SCRAMBLED      yok oluş 0.00  pop   33.4  RMST   171  nesil 57.3  paylaşım/s 0.0491  sinyal 0.169  I_besin 0.1582
+SIGNALER       yok oluş 0.00  pop   24.6  RMST   101  nesil 65.7  paylaşım/s 0.0000  sinyal nan  I_besin 0.8399
+SIGNALER-DEAF  yok oluş 0.00  pop   32.8  RMST   133  nesil 59.3  paylaşım/s 0.0000  sinyal nan  I_besin 0.6170
+B-RNN          yok oluş 0.00  pop   34.8  RMST   152  nesil 64.3  paylaşım/s 0.0000  sinyal 0.053  I_besin 0.0133
+AG-K60-acik    yok oluş 0.00  pop   60.0  RMST   536  nesil 30.0  paylaşım/s 0.0000  sinyal 0.000  I_besin nan
+[civ] çıktılar → results/v0.4/pilot

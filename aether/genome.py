@@ -41,7 +41,10 @@ from aether.brain.neural import init_params, layer_sizes, load_model, param_coun
 from aether.config import SimConfig
 
 KIND_INSTINCT, KIND_LOGIC, KIND_NEURAL = 0, 1, 2
-KIND_NAMES = ("instinct", "logic", "neural")
+# V0.4: "signaler" = sabit anlamlı besin sinyali veren kural tabanlı KONTROL modeli;
+# "cheater" = sosyal ağı olan ama ASLA enerji paylaşmayan strateji (Deney E).
+KIND_SIGNALER, KIND_CHEATER = 3, 4
+KIND_NAMES = ("instinct", "logic", "neural", "signaler", "cheater")
 TRAITS = ("vision", "motor", "metabolism")
 THETA_BOUNDS = (0.0, 1.5)
 TRAIT_BOUNDS = (-1.0, 1.0)

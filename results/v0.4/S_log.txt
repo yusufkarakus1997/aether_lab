@@ -1,0 +1,7 @@
+[civ] 4 koşul × 10 seed = 40 koşu, 7200 s/koşu
+[civ] bitti: 1348 s
+S-patches      yok oluş 0.00  pop   32.1  RMST   143  nesil 63.4  paylaşım/s 0.1166  sinyal 0.123  I_besin 0.0691
+S-moving       yok oluş 0.00  pop   34.1  RMST   144  nesil 64.9  paylaşım/s 0.1224  sinyal 0.107  I_besin 0.0561
+S-cycles       yok oluş 0.00  pop   33.6  RMST   169  nesil 51.8  paylaşım/s 0.0660  sinyal 0.088  I_besin 0.0838
+S-hazard       yok oluş 0.00  pop   31.9  RMST   166  nesil 50.4  paylaşım/s 0.0531  sinyal 0.082  I_besin 0.0399
+[civ] çıktılar → results/v0.4/S

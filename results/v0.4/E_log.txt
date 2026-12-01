@@ -1,0 +1,3 @@
+[civ-E] 30 istila koşusu (7200 s evrim + 1800 s izleme)
+[civ-E] bitti: 1326 s
+[civ-E] bedavacı − işaretli son pay: {'n': 30, 'mean': -0.13077203647117422, 'sd': 0.47594981684367604, 'ci95_lo': -0.308474663852216, 'ci95_hi': 0.04693059090986754}

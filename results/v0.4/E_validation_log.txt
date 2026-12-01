@@ -1,0 +1,13 @@
+hedef (neural-s2, pilot) ortalama hız: 14.975 birim/s
+  iter  0: k = 0.5250 → 20.091
+  iter  1: k = 0.2875 → 11.662
+  iter  2: k = 0.4062 → 15.814
+  iter  3: k = 0.3469 → 13.730
+  iter  4: k = 0.3766 → 14.777
+  iter  5: k = 0.3914 → 15.315
+  iter  6: k = 0.3840 → 15.088
+  iter  7: k = 0.3803 → 14.924
+k_v = 0.3821  (V0.3 maliyet eşleştirmesi k* = 0.3654)
+factorial_speed_matched: hız +96.0 [+81.6, +110.4]  kısıtlama +181.5 [+168.4, +194.7]  kısıtlama−hız +85.5 [+65.3, +105.7]  artık +30.9
+factorial_cost_matched: hız +91.0 [+76.4, +105.6]  kısıtlama +175.5 [+159.6, +191.3]  kısıtlama−hız +84.4 [+63.4, +105.5]  artık +42.0
+[E-doğrulama] → /home/yusuf/aether_lab/results/v0.4/E_validation

@@ -8,17 +8,18 @@ algoritmalar ve robotik.
 | V0.1 — Origin of Life | Deterministik 2B dünya, enerji ekonomisi, kural tabanlı canlılar | ✓ (`git tag v0.1`) |
 | V0.2 — The First Brain | Üç beyin, enerji muhasebesi, evrim stratejisiyle öğrenme, Brain Inspector, karşılaştırmalı deneyler | ✓ (`git tag v0.2`) |
 | V0.3 — Genesis | Bireysel genomlar, enerji maliyetli üreme, doğal seçilim, soy ağacı, Evolution Inspector | ✓ (`git tag v0.3`) |
-| V0.4 — Civilization | İletişim, hafıza, iş birliği, çoklu ajan öğrenmesi | ⏸ |
+| **V0.4 — Civilization** | İletişim, hafıza (Elman RNN), enerji paylaşımı, yaşlanma, sosyal ağ analizi, Civilization Inspector | ✓ (değerlendirme bekliyor) |
 | V0.5 — Morphogenesis | Gövde ve beynin birlikte evrimi | ⏸ |
 | V0.6 — Embodiment | ROS 2 / Gazebo, Sim2Real, gömülü inference | ⏸ |
 
 Tam program, kurallar ve sürüm kapısı: **[docs/ROADMAP.md](docs/ROADMAP.md)**
 
-**V0.3 araştırma sorusu:** Canlılar ortak bir ağ yerine bireysel genomlara ve
-doğal seçilime sahip olduğunda enerji kısıtlaması korunur mu, yoksa bencil
-beslenme mi baskın hale gelir? → **[docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md)**
+**V0.4 araştırma sorusu:** Bireysel doğal seçilim altında iletişim, hafıza ve
+enerji paylaşımı kapasitesi, sürdürülebilir iş birliğinin ortaya çıkmasına
+yardımcı olabilir mi? → **[docs/V0.4_RAPOR.md](docs/V0.4_RAPOR.md)**
 
-V0.2 sorusu (israfı öğrenebilirler mi?) → [docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md)
+Önceki sorular: V0.3 (kısıtlama korunur mu?) → [docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md) ·
+V0.2 (israfı öğrenebilirler mi?) → [docs/V0.2_RAPOR.md](docs/V0.2_RAPOR.md)
 
 ## Hızlı başlangıç
 
@@ -30,6 +31,8 @@ cd ~/aether_lab
 ./run.sh --evo A-v --seed 30000           # V0.3 ekosistem: bireysel genomlar, üreme, evrim
 ./run.sh --evo B                          # stratejilerin rekabeti (instinct / logic / neural)
 ./run.sh --evo P-yama                     # bölgesel besin yoğunluğu (F: ısı haritası)
+./run.sh --civ F-V04                      # V0.4 sandbox: RNN + iletişim + paylaşım (G ×2: Civilization Inspector)
+./run.sh --civ SIGNALER                   # sabit anlamlı besin çağrısı (pozitif kontrol)
 ./test.sh                                 # tüm testler
 ```
 
@@ -42,6 +45,10 @@ cd ~/aether_lab
 | `./run.sh evolve-run --condition A-v --duration 14400 --checkpoint-every 600 --out runs/evo/uzun` | Uzun evrim koşusu, periyodik checkpoint |
 | `./run.sh evolve-run --resume runs/evo/uzun/checkpoint.pkl --duration 28800 --out runs/evo/uzun` | Kaldığı yerden devam |
 | `./scripts/v03_run_main.sh` ve `.venv/bin/python scripts/v03_analysis.py` | V0.3 raporunu yeniden üret (~2,5 saat, 16 iş parçacığı) |
+| `./run.sh civ --exp A --seeds 10 --duration 3600 --out results/benim_civ` | V0.4 deney grubu (`AG`, `A`, `B`, `C`, `D`, `F`, `S`, `main`, `pilot`) |
+| `./run.sh civ --invasion --conditions FULL --seeds 10 --duration 3600 --out results/benim_E` | Deney E: bedavacı istilası |
+| `./scripts/v04_run_main.sh` ve `.venv/bin/python scripts/v04_analysis.py` | V0.4 raporunu yeniden üret (~5 saat, 16 iş parçacığı) |
+| `.venv/bin/python scripts/v04_performance.py` | N = 30…1 000 performans (makine boşken) |
 | `.venv/bin/python -m aether.experiments.probe --model models/neural_v02.npz --out results/probe` | Yeme kararı enerjiye bağlı mı? |
 | `.venv/bin/python scripts/v02_logic_sweep.py` | LogicBrain eşik taraması |
 | `./scripts/v02_train_main.sh`, `./scripts/v02_train_ablation.sh` | Rapordaki eğitimleri birebir yeniden üret |
@@ -62,6 +69,9 @@ cd ~/aether_lab
 | **`G`** (ekosistem) | sağ sütun: Brain Inspector ↔ Evolution Inspector |
 | **`L`** / **`F`** (ekosistem) | soy renkleri ↔ enerji renkleri / besin yoğunluğu ısı haritası |
 | **`1`–`8`** (ekosistem) | mutasyon p, σ, besin λ, üreme eşiği −/+ (her müdahale zaman damgalı olay günlüğüne yazılır) |
+| **`G`** (medeniyet) | beyin → evrim → medeniyet görünümü |
+| **`I` · `9`/`0` · `M` · `[`/`]` · `Y`** (medeniyet) | iletişim açık/kapalı/karışık · gürültü −/+ · hafıza sıfırla · paylaşım verimi η −/+ · bolluk–kıtlık döngüsü (hepsi günlüğe yazılır, `replay_civ` ile yeniden oynatılır) |
+| **`C` · `K` · `X`** (medeniyet) | bağlantılar · renk (soy/topluluk/enerji) · grup filtresi (yalnızca görünüm) |
 
 **Brain Inspector** (sağ sütun): görüş konisi ve algılanan besin/komşu
 (dünyada), sinir ağı topolojisi ve gerçek zamanlı aktivasyonlar (düğümün
@@ -96,6 +106,12 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 | `aether/evolution_stats.py` | Kısıtlama indeksi, çeşitlilik, Shannon, Gini, Wilson, Price |
 | `aether/viz/evolution.py` | Evolution Inspector ve ekosistem paneli |
 | `aether/experiments/evo_batch.py` | V0.3 deney koşulları ve toplu koşucu |
+| `aether/civilization.py` | V0.4 `CivWorld`: yaşlanma, iletişim, paylaşım, senaryolar, sandbox |
+| `aether/comm.py`, `sharing.py`, `aging.py`, `spatial.py` | İletişim kanalı, enerji paylaşımı, Gompertz yaşlanması, KD-ağacı |
+| `aether/brain/social.py` | FF / Elman RNN sosyal ağlar, signaler ve bedavacı türleri |
+| `aether/social_graph.py` | Sosyal ağ ölçümleri, boş modeller, karşılıklı bilgi |
+| `aether/viz/civilization.py` | Civilization Inspector |
+| `aether/experiments/civ_batch.py` | V0.4 koşulları, fork müdahaleleri, Deney E |
 | `models/neural_v02.npz` | Seçilen NeuralBrain (doğrulama seed'leriyle seçildi) |
 | `results/v0.2/` | Rapordaki tüm ham sonuçlar (CSV, JSON) ve grafikler |
 
@@ -119,15 +135,20 @@ dalı, itki/dönüş/yeme kararı, enerji geçmişi, öğrenme skoru.
 | [docs/MATEMATIK_V03.md](docs/MATEMATIK_V03.md) | Bernoulli/Gauss, mutasyon, Price denklemi, doğal/yapay seçilim, popülasyon dinamiği, Shannon, çeşitlilik, evrimsel oyun teorisi, genotip/fenotip |
 | [docs/V0.3_RAPOR.md](docs/V0.3_RAPOR.md) | V0.3 deney raporu |
 | [docs/V0.3_GOREVLER.md](docs/V0.3_GOREVLER.md) | V0.3 görevleri: mutasyon, çeşitlilik, soy ağacı (`exercises/v03/`) + 3 bilimsel deney |
+| [docs/V0.4_TEKNIK_KARAR.md](docs/V0.4_TEKNIK_KARAR.md) | V0.4 ön kayıt (bölüm bölüm, deneylerden önce): hipotezler, karar kuralları, pilot |
+| [docs/MATEMATIK_V04.md](docs/MATEMATIK_V04.md) | RNN, POMDP, entropi, karşılıklı bilgi, oyun teorisi, Hamilton, sosyal ağlar, graf teorisi, çoklu ajan |
+| [docs/V0.4_RAPOR.md](docs/V0.4_RAPOR.md) | V0.4 deney raporu |
+| [docs/V0.4_GOREVLER.md](docs/V0.4_GOREVLER.md) | V0.4 görevleri: RNN, karşılıklı bilgi, karşılıklılık (`exercises/v04/`) + 3 bilimsel deney |
 
 ## Öğrenme görevleri
 
 ```bash
 ./test.sh exercises/v02 -v     # başlangıçta 25 test kırmızı; fonksiyonları sen yazınca yeşile döner
 ./test.sh exercises/v03 -v     # V0.3: 16 test
+./test.sh exercises/v04 -v     # V0.4: 16 test
 ```
 
-Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1–V0.3 testlerini çalıştırır.
+Görev testleri ana pakete dahil değil: `./test.sh` (argümansız) her zaman V0.1–V0.4 testlerini çalıştırır.
 
 ## Ortam
 

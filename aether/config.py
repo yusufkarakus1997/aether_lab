@@ -71,6 +71,10 @@ class SimConfig:
     # israfsız en yüksek eşik (bkz. docs/MATEMATIK_V02.md §2). Instinct ve
     # NeuralBrain bu parametreyi KULLANMAZ.
     hunger_threshold: float = 0.75
+    # ------------------------------------------------------- V0.4 performans
+    # "brute": tüm çiftler (V0.1–V0.3 yolu). "kdtree": KD-ağacıyla yalnızca menzil
+    # içi çiftler; sonuçlar bit düzeyinde aynı (aether/spatial.py, tests/test_spatial.py).
+    neighbor_search: str = "brute"
 
     def __post_init__(self) -> None:
         if self.dt <= 0:
@@ -91,3 +95,5 @@ class SimConfig:
             raise ValueError("vision_fov (0, 2π] aralığında olmalı")
         if self.hunger_threshold <= 0:
             raise ValueError("hunger_threshold pozitif olmalı (>1 ⇒ her zaman aç)")
+        if self.neighbor_search not in ("brute", "kdtree"):
+            raise ValueError("neighbor_search: brute | kdtree")

@@ -1,0 +1,20 @@
+[civ] 17 koşul × 30 seed = 510 koşu, 7200 s/koşu
+[civ] bitti: 14281 s
+AG-K60-kapali  yok oluş 0.00  pop   60.0  RMST   597  nesil  3.0  paylaşım/s 0.0000  sinyal 0.000  I_besin nan
+AG-K60-acik    yok oluş 0.00  pop   60.0  RMST   531  nesil 26.4  paylaşım/s 0.0000  sinyal 0.000  I_besin nan
+AG-Av-kapali   yok oluş 0.00  pop   38.0  RMST   217  nesil 41.0  paylaşım/s 0.0000  sinyal 0.000  I_besin nan
+AG-Av-acik     yok oluş 0.00  pop   36.6  RMST   205  nesil 46.1  paylaşım/s 0.0000  sinyal 0.000  I_besin nan
+FULL           yok oluş 0.00  pop   34.1  RMST   175  nesil 49.9  paylaşım/s 0.0493  sinyal 0.118  I_besin 0.1014
+COMM-OFF       yok oluş 0.00  pop   36.3  RMST   193  nesil 49.7  paylaşım/s 0.0427  sinyal 0.157  I_besin 0.1088
+SCRAMBLED      yok oluş 0.00  pop   34.5  RMST   181  nesil 48.5  paylaşım/s 0.0364  sinyal 0.105  I_besin 0.0760
+SIGNALER       yok oluş 0.00  pop   24.7  RMST   100  nesil 69.9  paylaşım/s 0.0000  sinyal nan  I_besin 0.8362
+SIGNALER-DEAF  yok oluş 0.00  pop   32.8  RMST   137  nesil 54.9  paylaşım/s 0.0000  sinyal nan  I_besin 0.6182
+B-FF           yok oluş 0.00  pop   37.1  RMST   170  nesil 59.3  paylaşım/s 0.0000  sinyal 0.145  I_besin 0.0961
+B-RNN          yok oluş 0.00  pop   34.4  RMST   151  nesil 63.3  paylaşım/s 0.0000  sinyal 0.144  I_besin 0.1072
+B-FF12         yok oluş 0.00  pop   36.0  RMST   162  nesil 60.3  paylaşım/s 0.0000  sinyal 0.155  I_besin 0.0814
+SHARE-OFF      yok oluş 0.00  pop   34.4  RMST   180  nesil 50.3  paylaşım/s 0.0000  sinyal 0.122  I_besin 0.0734
+ETA-50         yok oluş 0.00  pop   33.7  RMST   170  nesil 54.5  paylaşım/s 0.0457  sinyal 0.096  I_besin 0.0720
+NONE           yok oluş 0.00  pop   36.6  RMST   202  nesil 47.0  paylaşım/s 0.0000  sinyal 0.152  I_besin 0.0941
+RANDOM-BIRTH   yok oluş 0.00  pop   35.3  RMST   182  nesil 48.8  paylaşım/s 0.0395  sinyal 0.079  I_besin 0.0736
+F-V04          yok oluş 0.00  pop   33.8  RMST   160  nesil 50.7  paylaşım/s 0.0469  sinyal 0.104  I_besin 0.0573
+[civ] çıktılar → results/v0.4/main

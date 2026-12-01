@@ -101,8 +101,12 @@ def sense(pop: Population, food_pos: np.ndarray, cfg: SimConfig) -> Perception:
     origins, headings = pop.pos[alive_idx], pop.heading[alive_idx]
     # V0.3: genetik algılama geni açıksa her gözlemcinin kendi menzili var (A,1) → yayınlama
     R = cfg.vision_range if pop.vision_range is None else pop.vision_range[alive_idx][:, None]
-    sub_f = nearest_visible(origins, headings, food_pos, R, fov)
-    sub_n = nearest_visible(origins, headings, origins, R, fov, exclude_self=True)
+    if cfg.neighbor_search == "kdtree":  # V0.4: aynı sonuç, yalnızca menzil içi çiftler
+        from aether.spatial import nearest_visible_sparse as nv
+    else:
+        nv = nearest_visible
+    sub_f = nv(origins, headings, food_pos, R, fov)
+    sub_n = nv(origins, headings, origins, R, fov, exclude_self=True)
 
     out = []
     for (seen, dist, ang, idx), remap in ((sub_f, None), (sub_n, alive_idx)):

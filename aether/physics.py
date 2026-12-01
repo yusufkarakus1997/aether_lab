@@ -94,7 +94,7 @@ def resolve_walls(pop: Population, cfg: SimConfig) -> None:
     pop.heading[:] = wrap_angle(pop.heading)
 
 
-def resolve_creature_collisions(pop: Population, iterations: int = 2) -> None:
+def resolve_creature_collisions(pop: Population, iterations: int = 2, method: str = "brute") -> None:
     """Daire–daire çarpışmalarını konum projeksiyonu ile çözer.
 
     Kısıt: her (i, j) çifti için  C_ij = |p_i − p_j| − 2r ≥ 0.
@@ -113,6 +113,11 @@ def resolve_creature_collisions(pop: Population, iterations: int = 2) -> None:
     idx = np.flatnonzero(pop.alive)
     m = idx.size
     if m < 2:
+        return
+    if method == "kdtree":  # V0.4: aynı Jacobi adımı, seyrek çiftlerle (bit düzeyinde aynı)
+        from aether.spatial import collisions_sparse
+
+        pop.pos[idx] = collisions_sparse(pop.pos[idx], 2.0 * pop.radius, iterations, _EPS)
         return
     p = pop.pos[idx].copy()
     min_dist = 2.0 * pop.radius

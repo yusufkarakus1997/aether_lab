@@ -30,6 +30,9 @@ def _probe_outputs(brains: np.ndarray, layout, cfg: SimConfig, energies, angles_
     M = len(brains)
     if M == 0:
         return np.zeros((0, len(energies), len(angles_deg), 3))
+    social = getattr(layout, "encoding", "") == "social"  # V0.4: 9 girdi, 6 çıkış; sosyal girdiler 0, h = 0
+    if social:
+        brains = np.asarray(brains)[:, : layout.n_mlp]
     W, b = _unpack_many(brains, layout.brain_sizes)
     E, A = np.meshgrid(np.asarray(energies), np.radians(angles_deg), indexing="ij")
     n = E.size
@@ -43,11 +46,13 @@ def _probe_outputs(brains: np.ndarray, layout, cfg: SimConfig, energies, angles_
         energy = E.ravel() * cfg.energy_max
         speed = np.full(n, speed_frac * cfg.max_speed)
 
-    x = encode_inputs(per, _P, cfg, layout.encoding)  # (n, D) — tüm genomlar için aynı yoklama
+    x = encode_inputs(per, _P, cfg, "proximity" if social else layout.encoding)  # (n, D) — tüm genomlar için aynı yoklama
+    if social:
+        x = np.column_stack([x, np.zeros((n, 3))])
     X = np.broadcast_to(x, (M, n, x.shape[1])).reshape(M * n, x.shape[1])
     Wr = [np.repeat(w, n, axis=0) for w in W]
     br = [np.repeat(v, n, axis=0) for v in b]
-    y = forward_batched(X, Wr, br)[-1]
+    y = forward_batched(X, Wr, br)[-1][:, :3]
     return y.reshape(M, len(energies), len(angles_deg), 3)
 
 

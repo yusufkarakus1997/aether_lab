@@ -52,6 +52,28 @@ birey kalıcı ve benzersiz bir kimlik alır. Soy bilgisi kimlik üzerinden
 `Registry`de tutulur. Arayüz seçimi de kimliğe bağlıdır, çünkü slotlar yeniden
 kullanılır.
 
+### 2.2 Medeniyet adımı (V0.4, `CivWorld`)
+
+`CivWorld(EvoWorld)` adımı baştan yazar ama bütün V0.4 özellikleri kapalıyken
+ve V0.3 genom düzeniyle **EvoWorld ile bit düzeyinde aynıdır**
+(`tests/test_v03_regression.py`, `v0.3` tag'inden üretilmiş altın veri):
+
+```
+iletişim alımı (adım t−1−gecikme'nin sinyalleri; gürültü, kayıp, karıştırma)
+→ sense() → act_social(algı, alınan sinyal, ses yönü) → (itki, dönüş, ye, sinyal×2, paylaş)
+→ hareket → çarpışma → duvar → beslenme → paylaşım (artan slot sırası)
+→ metabolizma + sinyal maliyeti + tehlikeli bölge → step_count += 1
+→ açlık ölümleri → yaşlılık ölümleri (Gompertz) → çevre (hareketli yama / döngü)
+→ besin doğumu → sinyal yayını → _post_step (slot boşalt, yok oluş, üreme, kayıt)
+→ sosyal kayıt (1 s'de bir: temas, iletişim, sinyal–durum histogramı)
+```
+
+**Kontrollü koşu ≠ sandbox:** `CivConfig.mode = "controlled"` (toplu deneyler)
+`intervene()`'i reddeder. Nedensel testler koşu sonunda dünyanın **kopyası**
+üzerinde yapılır (`civ_batch.fork_metrics`). Arayüz her zaman
+`mode = "sandbox"` kullanır: müdahaleler olay günlüğüne yazılır,
+`replay_civ` ile yeniden oynatılır, kayıtlar `runs/sandbox/` altına gider.
+
 ## 3. Modüller
 
 | Modül | Sorumluluk | Önemli tasarım kararı |
@@ -74,6 +96,15 @@ kullanılır.
 | `ecosystem.py` (V0.3) | EvoWorld, Registry, EventLog, müdahale, checkpoint, yeniden oynatma | Üreme enerji yaratmaz (defterde `repro_cost`) |
 | `evolution_stats.py` (V0.3) | RI, ER, RMS çeşitlilik, Shannon, Gini, Wilson, Price, Spearman | Saf fonksiyonlar; çekirdek deney katmanına bağımlı değil |
 | `viz/evolution.py` (V0.3) | Evrim paneli ve Evolution Inspector, soy renkleri, ısı haritası | Tıklanabilir öğeler `hitboxes`; çizim salt-okur |
+| `spatial.py` (V0.4) | KD-ağacı aday çiftleri; seyrek algı, çarpışma, besin | `neighbor_search="kdtree"` ile bit düzeyinde aynı sonuç; varsayılan "brute" |
+| `aging.py` (V0.4) | Gompertz tehlike, adım başına kesin ölüm olasılığı | Kapalıyken rastgele sayı çekmez |
+| `comm.py` (V0.4) | Yerel 2 kanallı sinyal; gecikme, gürültü, kayıp, karıştırma, maliyet | Bütün alımlar tek anlık görüntüden; anlam kodlanmaz |
+| `sharing.py` (V0.4) | Enerji aktarımı (en yakın komşu, η, kapasite) | Enerji yaratılamaz; kendine aktarım yok |
+| `brain/social.py` (V0.4) | FF/RNN sosyal ağlar, s2 gömmesi, signaler kontrolü, bedavacı, SPI yoklaması | Gizli durum kalıtılmaz (doğumda 0) |
+| `civilization.py` (V0.4) | CivWorld, senaryolar, CivRecorder, sandbox müdahaleleri, `replay_civ` | Özellikler kapalıyken = EvoWorld |
+| `social_graph.py` (V0.4) | Zaman kutulu etkileşim grafikleri, karşılıklılık, Louvain, boş modeller, karşılıklı bilgi | Kimlikler kalıcı birey kimliği |
+| `experiments/civ_batch.py` (V0.4) | Koşullar, ölçümler, fork kolları, Deney E istilası | Analiz birimi koşu |
+| `viz/civilization.py` (V0.4) | Civilization Inspector: bağlantılar, paylaşım, hafıza, sosyal ağ, kontroller | Çizim salt-okur (`test_civ_ui.py`) |
 
 ## 4. Değişmezler (testlerle korunur)
 
@@ -93,6 +124,13 @@ kullanılır.
 | Checkpoint'ten devam = kesintisiz koşu | `test_checkpoint_resume_is_bitwise_identical` |
 | Müdahale günlüğü yeniden oynatılınca aynı sonuç | `test_interventions_are_logged_and_replayable` |
 | Ekosistem arayüzü durumu değiştirmez | `test_rendering_never_mutates_ecosystem` |
+| V0.3 davranışı (EvoWorld ve özellikleri kapalı CivWorld) `v0.3` koduyla aynı | `test_v03_regression.py` |
+| KD-ağacı = tüm çiftler (algı, çarpışma, besin, uzun koşular) | `test_spatial.py` |
+| Tam V0.4 korunumu: `ΣE = ΣE₀ + U − B − M − C − S − L − Z − A + D` | `test_full_world_conserves_energy_and_food` |
+| Yaşlanma = analitik Gompertz (kohort, 4 ss) | `test_cohort_matches_analytic_survival` |
+| Checkpoint'ten devam, gizli durum dahil | `test_checkpoint_resume_bitwise_including_hidden_state` |
+| Sandbox müdahaleleri (arayüz tuşları dahil) yeniden oynatılınca aynı | `test_controlled_mode_rejects_interventions_and_sandbox_replays`, `test_view_keys_do_not_log_but_controls_do_and_replay` |
+| Medeniyet arayüzü durumu değiştirmez | `test_rendering_never_mutates_world` (test_civ_ui) |
 
 ## 5. Rastgelelik akışları
 
@@ -105,6 +143,10 @@ SeedSequence(seed)
 
 V0.3 ekosistemi `spawn(5)` kullanır: … + `spawn[3]` üreme (sıra, yerleşim) +
 `spawn[4]` mutasyon (ve rastgele kurucu genomları).
+
+V0.4 `CivWorld` `spawn(7)` kullanır: … + `spawn[5]` iletişim (gürültü, kayıp,
+karıştırma) + `spawn[6]` yaşlanma. Fork kollarındaki hafıza karıştırma kendi
+yerel üretecini kullanır (ana koşuya dokunmaz).
 
 **Genişleme kuralı:** yeni bir akış **sona** eklenmeli. `spawn(n)`'in ilk k çocuğu `spawn(k)` ile aynıdır (doğrulandı),
 bu yüzden eski deneyler bit düzeyinde aynı kalır. Var olan bir akışın tüketim
@@ -144,9 +186,16 @@ diziler + slot yeniden kullanımı, `Registry`'de kimlik ve soy, slot başına �
 | Doğum zamanları farklı | `birth_time` dizisi ve KM sansürleme zaten var | — (hazır) |
 | Farklı çevreler | Tek `SimConfig` | Çevre ön ayarları (config varyantları) |
 
-### V0.4 — Civilization
+### V0.4 — Civilization ✅ (uygulandı)
 
-V0.3'ten gelen yeni notlar:
+Aşağıdaki tablo V0.3 sonunda yazılmıştı. Gerçekleşen: `Action` alt sınıfı
+`SocialAction(signals, share)`; algıya alınan sinyal + ses yönü girdileri
+(`encode_social`); Elman RNN (GRU yerine, ölçülmüş gereksinim yokken);
+deftere S, L, Z, A terimleri; KD-ağacı komşuluk araması (ızgara yerine; aynı
+sonuç, ölçümle seçildi). Çoklu ajan RL (PPO) **uygulanmadı**: öğrenme yalnızca
+evrimle.
+
+V0.3'ten gelen notlar:
 
 - Üreme kararı şimdilik otomatik (eşik). V0.4'te bir "üre" çıkışı eklenirse
   `Action`'a yeni bir alan gerekir.
@@ -189,7 +238,9 @@ V0.3'ten gelen yeni notlar:
 2. Global fiziksel parametreler → V0.3'te isteğe bağlı bireysel diziler eklendi
    (`vision_range`, `accel_limit`, `speed_limit`, `basal_rate`). V0.5'te
    gövde genleri için genişletilecek.
-3. O(A²) algı ve çarpışma (V0.4'te ölçek gerektiğinde).
+3. ~~O(A²) algı ve çarpışma~~ → V0.4'te KD-ağacı (isteğe bağlı; N = 1 000'de 5–8 kat). Sosyal kayıttaki temas
+   örneklemesi ve iletişim "brute" yolunda hâlâ O(A²).
+7. Sosyal kayıt kenar sözlüklerini Python döngüleriyle güncelliyor; N ≈ 1 000'de arayüz ~10 kare/s.
 4. ~~Klon NeuralBrain~~ → V0.3'te `GenomeBrain` ile bireysel ağırlıklar.
 5. Arayüz tek bir dünyayı ve tek beyin türünü gösteriyor; karşılaştırma için
    bölünmüş ekran yok.
